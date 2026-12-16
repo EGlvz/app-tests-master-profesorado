@@ -1,5 +1,5 @@
 // Cambia VERSION cada vez que publiques una versión nueva de la app.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'tests-master-' + VERSION;
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', e => {

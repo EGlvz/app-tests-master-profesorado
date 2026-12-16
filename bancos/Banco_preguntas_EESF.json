@@ -1,7 +1,7 @@
 {
   "asignatura": "EESF",
   "nombre": "Educación y entorno social y familiar",
-  "version": 1,
+  "version": 2,
   "preguntas": [
     {
       "id": "EESF-001",
@@ -841,6 +841,876 @@
       ],
       "correcta": 2,
       "explicacion": "El tema la señala como riesgo emergente.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-057",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "Según la clasificación sociológica del tema, ¿cuál de los siguientes se considera un agente socializador secundario?",
+      "opciones": [
+        "Los cuidadores de las primeras etapas.",
+        "El grupo de pares en la infancia.",
+        "Las organizaciones laborales.",
+        "La familia."
+      ],
+      "correcta": 2,
+      "explicacion": "Los agentes primarios actúan en la infancia (familia, pares); los secundarios, como la escuela, los medios o las organizaciones laborales, influyen en fases posteriores.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-058",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "¿Cuál de los siguientes es un ejemplo de proceso de socialización formal citado en el tema?",
+      "opciones": [
+        "Los programas de bienvenida (onboarding) de una empresa que socializan en su cultura organizativa.",
+        "Los juegos infantiles no dirigidos que fomentan la negociación.",
+        "El consumo de series y plataformas que modela percepciones sobre el éxito.",
+        "Las comidas compartidas en familia que transmiten cohesión grupal."
+      ],
+      "correcta": 0,
+      "explicacion": "Los procesos formales son transmisiones intencionales y estructuradas, previsibles y evaluables; el entrenamiento laboral es un ejemplo, mientras que los otros tres son informales.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-059",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "Según el tema, ¿qué ilustra el hecho de que el Real Decreto 157/2022 establezca la educación emocional como eje transversal?",
+      "opciones": [
+        "El traspaso de la educación emocional exclusivamente a las familias.",
+        "La sustitución de los valores cívicos por competencias técnicas.",
+        "La desaparición de la socialización informal en la escuela.",
+        "Una formalización de aspectos que antes se consideraban informales."
+      ],
+      "correcta": 3,
+      "explicacion": "El tema lo presenta como muestra de que hoy se están formalizando aspectos de la socialización que antes eran informales.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-060",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "Cuando se afirma que la relación entre socialización formal e informal es \"dialéctica\", se quiere decir que:",
+      "opciones": [
+        "la socialización formal siempre anula a la informal cuando ambas entran en contacto.",
+        "ambas operan de forma aislada y sin influencia mutua.",
+        "la informal es una versión simplificada de la formal que desaparece con la edad.",
+        "es una interacción dinámica y recíproca en la que ambas se influyen, complementan y transforman mutuamente."
+      ],
+      "correcta": 3,
+      "explicacion": "El tema subraya que los procesos formales e informales se retroalimentan y que su relación varía según contextos culturales, históricos y socioeconómicos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-061",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "Cuando las instituciones formales imponen normas que contradicen lo internalizado informalmente, el tema señala que puede surgir una \"innovación social\". ¿En qué consiste?",
+      "opciones": [
+        "En la reformulación de prácticas informales únicamente para ajustarse a lo formal.",
+        "En el surgimiento de nuevas normas que integran elementos de ambos sistemas.",
+        "En la desaparición de las prácticas informales heredadas.",
+        "En el rechazo activo o pasivo de las normas formales."
+      ],
+      "correcta": 1,
+      "explicacion": "Frente a la resistencia (rechazo) y la adaptación creativa (reformulación), la innovación social crea normas nuevas e híbridas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-062",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "¿Qué aportan los estudios neurológicos de Blasi et al. (2011) citados en el tema sobre la socialización primaria?",
+      "opciones": [
+        "Que el apego seguro depende de la estructura familiar nuclear.",
+        "Que las interacciones verbales ricas en matices afectivos estimulan el desarrollo de la corteza prefrontal, asociada a la empatía y la autorregulación.",
+        "Que la socialización primaria es reversible si se modifican los estímulos en la adolescencia.",
+        "Que la exposición a pantallas antes de los tres años mejora el desarrollo del lenguaje."
+      ],
+      "correcta": 1,
+      "explicacion": "El tema cita a Blasi et al. al explicar la transmisión del lenguaje y los sistemas simbólicos como función de la familia.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-063",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "En la formación de la identidad subjetiva, ¿qué mecanismo describe el tema como central en la familia?",
+      "opciones": [
+        "La imitación exclusiva de los compañeros de aula.",
+        "La memorización de normas explícitas escritas en el reglamento familiar.",
+        "La evaluación objetiva del rendimiento académico por parte del docente.",
+        "La identificación con los \"otros significantes\" (padres, cuidadores), que lleva al niño a construir un autoconcepto alineado con las valoraciones sociales."
+      ],
+      "correcta": 3,
+      "explicacion": "Si los padres refuerzan la cooperación o la curiosidad, el niño las incorpora; si recibe críticas constantes, interioriza una autoimagen de ineptitud.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-064",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "En la teoría de Bronfenbrenner, ¿a qué se refiere el cronosistema?",
+      "opciones": [
+        "A los cambios y transiciones vitales a lo largo del tiempo y a los acontecimientos históricos que afectan al desarrollo.",
+        "A los contextos en los que la persona no participa directamente pero que le influyen.",
+        "A las interrelaciones entre los distintos entornos en que participa la persona.",
+        "A los valores, creencias y leyes de la cultura en la que vive la persona."
+      ],
+      "correcta": 0,
+      "explicacion": "El cronosistema introduce la dimensión temporal; macrosistema, exosistema y mesosistema corresponden a las otras opciones.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-065",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "¿Qué son los \"andamiajes culturales\" que, según el tema, se construyen en el microsistema familiar?",
+      "opciones": [
+        "Estructuras de apoyo social y simbólico que guían al niño en lo permitido, lo prohibido y las expectativas sociales, como las comidas o las rutinas.",
+        "Programas escolares de refuerzo diseñados por el profesorado.",
+        "Redes de contactos profesionales de los padres que benefician al menor.",
+        "Normas legales que regulan la patria potestad."
+      ],
+      "correcta": 0,
+      "explicacion": "Rituales, juegos y rutinas funcionan como andamiajes: enseñan cortesía, turnos de palabra, cooperación, responsabilidad y previsibilidad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-066",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "El caso de los hijos de migrantes con identidades híbridas se utiliza en el tema para mostrar que:",
+      "opciones": [
+        "la socialización primaria se completa exclusivamente en el país receptor.",
+        "la familia no es un mero reproductor pasivo de cultura, sino un espacio de creación y resistencia simbólica.",
+        "los menores migrantes rechazan siempre las tradiciones domésticas.",
+        "la identidad cultural se pierde en la segunda generación."
+      ],
+      "correcta": 1,
+      "explicacion": "Estos jóvenes conservan lengua y gastronomía familiares y adoptan prácticas del país receptor, negociando los mandatos familiares.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-067",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "¿Qué sostuvo Schneider (1984) sobre las definiciones clásicas de familia y parentesco?",
+      "opciones": [
+        "Que el parentesco se explica únicamente por las reglas de intercambio matrimonial.",
+        "Que asumían que los lazos familiares se basan sobre todo en la biología y que lo \"normal\" eran las estructuras occidentales de padre, madre e hijos biológicos.",
+        "Que la familia es una institución exclusivamente económica.",
+        "Que la familia nuclear es universal porque responde a una necesidad biológica."
+      ],
+      "correcta": 1,
+      "explicacion": "Schneider mostró que en muchas culturas la biología no marca la configuración familiar: lo que une es lo que se hace juntos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-068",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "¿Cómo explica el tema la poliandria del Tíbet, donde los hermanos comparten esposa?",
+      "opciones": [
+        "Como un efecto de la exogamia impuesta por el tabú del incesto.",
+        "Como una consecuencia de la esclavitud colonial y la venta de hombres.",
+        "Como una respuesta funcional a la escasez de tierra cultivable, que evita la fragmentación de las heredades.",
+        "Como una estrategia para acumular ganado mediante alianzas matrimoniales."
+      ],
+      "correcta": 2,
+      "explicacion": "La poliandria es extremadamente rara pero funcional en entornos de escasez; la acumulación de ganado se asocia a la poliginia entre los masái.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-069",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "¿Cómo define el tema a la familia reconstruida o ensamblada?",
+      "opciones": [
+        "Familia cuyos miembros residen en distintos países pero mantienen vínculos a distancia.",
+        "Pareja en la que, al menos, uno de los miembros aporta hijos de relaciones anteriores, además de, en su caso, descendencia común.",
+        "Hogar de una sola persona, por elección, viudedad o separación.",
+        "Pareja del mismo sexo que convive con hijos biológicos, adoptados o por reproducción asistida."
+      ],
+      "correcta": 1,
+      "explicacion": "Las otras opciones corresponden a la familia unipersonal, la transnacional y la homoparental.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-070",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "¿Qué cambio introduce el Real Decreto 9/2025 respecto a la \"familia numerosa\"?",
+      "opciones": [
+        "Equipara las familias numerosas con las unipersonales a efectos fiscales.",
+        "Restringe las ayudas a las familias con cuatro o más hijos.",
+        "Elimina el término y lo sustituye por \"familias con mayores necesidades de apoyo a la crianza\", ampliando los supuestos que dan acceso a ayudas.",
+        "Suprime los permisos parentales para favorecer la custodia compartida."
+      ],
+      "correcta": 2,
+      "explicacion": "Ahora pueden beneficiarse también, por ejemplo, las monoparentales con dos hijos o las familias con hijos con discapacidad; además se contempla un permiso parental de 8 semanas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-071",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "En la etapa demográfica primitiva, ¿por qué la alta natalidad era una estrategia para las familias extensas?",
+      "opciones": [
+        "Porque la mortalidad infantil era baja y los hijos eran un coste reducido.",
+        "Porque el control de la natalidad estaba prohibido por la legislación civil.",
+        "Porque las pensiones públicas dependían del número de hijos.",
+        "Porque, ante la elevada mortalidad infantil, aseguraba que algunos hijos sobrevivieran para trabajar la tierra y mantener a los mayores."
+      ],
+      "correcta": 3,
+      "explicacion": "Tener muchos hijos garantizaba mano de obra y sustento en la vejez en una economía agraria con mortalidad alta.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-072",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "¿Qué efecto tuvo la legalización del divorcio (Ley 30/1981) en los modelos familiares españoles?",
+      "opciones": [
+        "Contribuyó a la aparición y visibilización de las familias monoparentales y reconstituidas.",
+        "Provocó la desaparición de la familia nuclear tradicional.",
+        "Redujo los hogares unipersonales entre la población anciana.",
+        "Impulsó el regreso de la familia extensa troncal en las ciudades."
+      ],
+      "correcta": 0,
+      "explicacion": "El tema la cita entre los factores legales de la etapa demográfica evolucionada, junto con el matrimonio igualitario.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-073",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "¿Qué señala el informe de la Fundación FOESSA (2019) citado en el tema sobre la pobreza?",
+      "opciones": [
+        "Que la pobreza infantil desaparece al alcanzar la edad adulta.",
+        "Que las familias con mayor capital social transmiten desventajas a sus hijos.",
+        "Que existe transmisión intergeneracional de la pobreza y que los hogares con menores a su cargo son más sensibles a padecerla.",
+        "Que la estructura familiar no influye en el riesgo de pobreza."
+      ],
+      "correcta": 2,
+      "explicacion": "El origen familiar condiciona el acceso a recursos educativos, culturales y económicos, por lo que la igualdad de oportunidades queda más como aspiración que como realidad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-074",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "Según el tema, ¿por qué la mediación parental en el uso de dispositivos digitales se considera una función educativa de primer orden?",
+      "opciones": [
+        "Porque exige que los adultos equilibren la protección frente a riesgos (ciberacoso, desinformación) con el fomento de habilidades tecnológicas, con una actitud activa y dialogante.",
+        "Porque sustituye por completo la función de la escuela en la alfabetización digital.",
+        "Porque implica prohibir el acceso de los menores a internet hasta la mayoría de edad.",
+        "Porque limita la socialización a los entornos presenciales."
+      ],
+      "correcta": 0,
+      "explicacion": "La digitalización ofrece oportunidades y riesgos; las familias deben protegerse del ciberacoso o la sobreexposición sin renunciar a competencias necesarias para la empleabilidad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-075",
+      "tema": 2,
+      "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+      "enunciado": "Según el tema, ¿qué implica realmente la corresponsabilidad educativa entre familia y escuela?",
+      "opciones": [
+        "Delegar en la escuela la educación en valores.",
+        "Evitar que los padres intervengan en la toma de decisiones pedagógicas.",
+        "Establecer un diálogo permanente basado en la confianza y el respeto, y no solo asistir a reuniones o actividades escolares.",
+        "Limitar la participación familiar a las decisiones administrativas del centro."
+      ],
+      "correcta": 2,
+      "explicacion": "Familia y escuela comparten objetivos y afrontan juntas retos como el uso responsable de tecnologías, la prevención del acoso o la educación en igualdad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-076",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "¿Qué característica de las instituciones se refiere a que tienen una existencia prolongada en el tiempo que trasciende la vida de las personas que las integran?",
+      "opciones": [
+        "Función reguladora.",
+        "Legitimidad social.",
+        "Durabilidad.",
+        "Normatividad."
+      ],
+      "correcta": 2,
+      "explicacion": "El tema enumera normatividad, durabilidad, arquitectura organizacional, legitimidad social y función reguladora.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-077",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "¿Cuál de los siguientes es un ejemplo de institución informal, según el tema?",
+      "opciones": [
+        "Las normas de cortesía y etiqueta social, respetadas por costumbre sin estar en ningún reglamento.",
+        "Los sistemas de acreditación o certificación académica.",
+        "Los bootcamps tecnológicos y talleres de formación laboral.",
+        "Los tribunales y juzgados que aplican las leyes."
+      ],
+      "correcta": 0,
+      "explicacion": "Las instituciones informales son normas, valores y prácticas no escritas, transmitidas generacionalmente y reguladas por la aceptación o el rechazo del grupo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-078",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "Cuando el tema afirma que las instituciones son \"endógenas\" a la sociedad, quiere decir que:",
+      "opciones": [
+        "funcionan al margen de las normas y valores de su contexto.",
+        "son inmutables y no responden a los cambios sociales.",
+        "nacen de procesos históricos y sociales propios de su sociedad, pero a la vez regulan y pueden modificar la acción social.",
+        "se crean desde organismos internacionales ajenos a cada sociedad."
+      ],
+      "correcta": 2,
+      "explicacion": "La digitalización escolar ejemplifica la doble relación: responde a una demanda social y a la vez transforma cómo se aprende y se relaciona el alumnado.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-079",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "Según North (1996), ¿por qué los \"jugadores\" aceptan las reglas del juego institucional?",
+      "opciones": [
+        "Porque las reglas son impuestas únicamente por el Estado mediante sanciones.",
+        "Porque las instituciones dan estabilidad y previsibilidad y reducen los costos de transacción, protegiendo del fraude, la violencia y la inestabilidad.",
+        "Porque las instituciones construyen significados e identidades compartidas.",
+        "Porque la \"lógica de lo apropiado\" les hace asumir las normas como naturales."
+      ],
+      "correcta": 1,
+      "explicacion": "Para North las relaciones sociales generan costos y las instituciones los reducen, lo que compensa sobradamente aceptar las reglas comunes.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-080",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "¿Qué se entiende por \"lógica de lo apropiado\" en el neoinstitucionalismo sociológico?",
+      "opciones": [
+        "Que las instituciones se justifican únicamente por su eficiencia técnica.",
+        "Que los agentes eligen siempre la opción más rentable económicamente.",
+        "Que las normas escritas prevalecen sobre las costumbres.",
+        "Que el comportamiento de los agentes está guiado por normas, valores y expectativas compartidas que se asumen como naturales en un contexto dado."
+      ],
+      "correcta": 3,
+      "explicacion": "Frente al agente racional del NIE, aquí el uniforme o las fórmulas de trato se mantienen porque encarnan valores que la comunidad asume como correctos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-081",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "¿Por qué se define a las instituciones educativas modernas como \"mitos racionalizados\"?",
+      "opciones": [
+        "Porque carecen de cualquier fundamento normativo.",
+        "Porque proyectan una imagen de eficiencia y neutralidad, aunque muchas prácticas se mantienen por costumbre, tradición o necesidad de legitimidad.",
+        "Porque solo existen en el plano simbólico y no gestionan recursos reales.",
+        "Porque se basan exclusivamente en cálculos de coste-beneficio."
+      ],
+      "correcta": 1,
+      "explicacion": "Un centro puede adoptar un modelo innovador por el prestigio que da hablar de innovación y no por su eficacia comprobada.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-082",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "En la expresión \"escaparate racional\", utilizada en el tema, ¿qué se critica?",
+      "opciones": [
+        "Que las escuelas oculten sus resultados académicos a las familias.",
+        "Que las funciones implícitas sean más importantes que las explícitas.",
+        "Que los centros privados sean más eficientes que los públicos.",
+        "Que ciertas prácticas, como incorporar competencias digitales por presión de la OCDE, se exhiben como técnicas o modernas para dar legitimidad social más que para resolver problemas reales."
+      ],
+      "correcta": 3,
+      "explicacion": "Muchas funciones explícitas actúan como rituales institucionales: se mantienen por su aceptación social y el prestigio que otorgan.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-083",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "¿Qué efecto puede tener la función implícita de presentar la educación como vía de igualdad de oportunidades?",
+      "opciones": [
+        "Eliminar la influencia del origen socioeconómico en los resultados.",
+        "Reducir la brecha digital entre el alumnado.",
+        "Sustituir la función reguladora de las normas formales.",
+        "Generar una apariencia de meritocracia que perpetúa desigualdades preexistentes en lugar de corregirlas."
+      ],
+      "correcta": 3,
+      "explicacion": "El nivel de origen socioeconómico influye decisivamente y la escuela no siempre puede ejercer de igualadora de oportunidades.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-084",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "Dentro de los pilares de Scott, ¿qué elementos de una institución educativa corresponden al pilar normativo?",
+      "opciones": [
+        "La obligación legal de asistir a clase y sus sanciones.",
+        "La ética profesional del profesorado y los valores de responsabilidad y respeto que generan sentimiento de deber moral.",
+        "La idea extendida de que la educación es la llave para ascender socialmente.",
+        "Las certificaciones académicas reconocidas por el Estado."
+      ],
+      "correcta": 1,
+      "explicacion": "El pilar normativo agrupa valores, normas sociales y expectativas que guían el comportamiento, aunque no estén en ninguna ley.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-085",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "¿Qué cuestiona Francesco Tonucci en su obra La maquinaria escolar (2008), mencionada en el tema?",
+      "opciones": [
+        "El isomorfismo mimético entre centros privados y públicos.",
+        "El papel del confucianismo en el sistema educativo.",
+        "Las estructuras tradicionales de la escuela, proponiendo una educación más centrada en las necesidades, intereses y desarrollo integral del alumnado.",
+        "La eficacia de los exámenes estandarizados en Finlandia."
+      ],
+      "correcta": 2,
+      "explicacion": "Se trata de una reflexión crítica sobre el funcionamiento de la institución escolar y los mecanismos que condicionan la enseñanza y el aprendizaje.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-086",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "¿Cómo se relaciona la financiación con la desigualdad en el sistema educativo estadounidense, según el tema?",
+      "opciones": [
+        "La dependencia de impuestos locales hace que los centros de comunidades desfavorecidas carezcan de capacidad para afrontar desigualdades, pese al discurso meritocrático.",
+        "La financiación federal uniforme elimina las diferencias entre distritos.",
+        "La financiación depende exclusivamente de matrículas privadas.",
+        "Los distritos más ricos reciben menos recursos para compensar a los pobres."
+      ],
+      "correcta": 0,
+      "explicacion": "El caso del distrito de Highland Park (Dallas) muestra cómo la alta recaudación local ofrece más oportunidades que en barrios menos favorecidos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-087",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "¿En qué raíces históricas sitúa el tema el individualismo estadounidense?",
+      "opciones": [
+        "En las ideas de los primeros colonos protestantes, que valoraban la responsabilidad personal, el esfuerzo propio y la autonomía, unidas luego al \"sueño americano\".",
+        "En la centralización del Estado tras la independencia.",
+        "En la tradición confuciana de respeto a la jerarquía.",
+        "En el modelo del Estado del bienestar escandinavo."
+      ],
+      "correcta": 0,
+      "explicacion": "La desconfianza hacia el poder centralizado y la autosuficiencia refuerzan la descentralización y el autogobierno local.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-088",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "¿Por qué el sistema educativo surcoreano es muy centralizado, según el tema?",
+      "opciones": [
+        "Porque las familias financian y diseñan el currículo de cada distrito.",
+        "Porque la OCDE impuso un currículo común desde 1945.",
+        "Porque tras la dominación japonesa y la guerra, el Estado asumió la educación como herramienta clave de reconstrucción, con políticas de acceso universal y fuerte centralización.",
+        "Porque la tradición protestante exige uniformidad curricular."
+      ],
+      "correcta": 2,
+      "explicacion": "A este factor se suma el confucianismo: obediencia a la autoridad, respeto a los mayores, disciplina y esfuerzo intelectual como vía de movilidad social.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-089",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "¿Por qué en Finlandia no existen rankings oficiales de \"prestigio\" entre escuelas públicas?",
+      "opciones": [
+        "Porque las escuelas cuentan con recursos y niveles de calidad comparables entre sí.",
+        "Porque las evaluaciones externas están prohibidas por la Constitución.",
+        "Porque las escuelas privadas dominan el sistema.",
+        "Porque los resultados no se registran en ningún nivel."
+      ],
+      "correcta": 0,
+      "explicacion": "La equidad es un rasgo distintivo: todas las escuelas cuentan con recursos similares y servicios de apoyo integral (sanitarios, psicólogos, trabajadores sociales).",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-090",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "¿Cuándo comenzaron las reformas educativas finlandesas orientadas a crear una sociedad más igualitaria y cohesionada, según el tema?",
+      "opciones": [
+        "Inmediatamente después de la independencia, en 1917.",
+        "Tras la publicación de los primeros informes PISA.",
+        "En la década de 1990, con la entrada en la Unión Europea.",
+        "A partir de la década de 1970, tras consolidarse el Estado del bienestar."
+      ],
+      "correcta": 3,
+      "explicacion": "Finlandia logró su independencia en 1917 y, tras décadas de pobreza y guerras, apostó por el Estado del bienestar y una democracia inclusiva.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-091",
+      "tema": 3,
+      "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+      "enunciado": "Ante el debate sobre importar \"buenas prácticas\" de otros países, ¿qué plantea el tema en su apartado final?",
+      "opciones": [
+        "Que el modelo finlandés debe implantarse tal cual en España.",
+        "Que más que copiar modelos de forma acrítica, conviene analizar la realidad propia y construir un sistema que parta de las necesidades y aspiraciones de la sociedad.",
+        "Que las comparaciones internacionales carecen de todo valor.",
+        "Que España debería adoptar el sistema surcoreano por sus resultados."
+      ],
+      "correcta": 1,
+      "explicacion": "Los sistemas educativos son reflejo de su sociedad y las lecciones de otros países no son recetas universales.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-092",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "Según Porcher (1976), la escuela paralela se distingue de la escuela tradicional porque ofrece:",
+      "opciones": [
+        "una formación reglada y certificada.",
+        "un discurso más sencillo, con contenidos menos abstractos, más visuales, directos y entretenidos.",
+        "contenidos de mayor complejidad conceptual.",
+        "un currículo estructurado con evaluación obligatoria."
+      ],
+      "correcta": 1,
+      "explicacion": "Para Porcher es el conjunto de vías mediante las cuales, al margen de la escuela, llegan al alumnado informaciones, conocimientos y cierta formación cultural.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-093",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué rasgo del consumo mediático señala el tema como distintivo de los medios como agentes de socialización secundaria?",
+      "opciones": [
+        "Su uso está regulado por el currículo escolar.",
+        "Solo actúan durante la socialización primaria.",
+        "Sustituyen por completo a la familia en la infancia.",
+        "No son obligatorios: se puede elegir qué periódico leer o qué programas ver, aunque exista presión social hacia ciertos patrones de consumo."
+      ],
+      "correcta": 3,
+      "explicacion": "Los medios actúan como \"tercer educador\" en la educación informal, con relaciones más formales y racionales y una influencia muy poderosa.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-094",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "Según el tema, ¿qué aspecto de la función socializadora de los medios destaca Aparici (2005)?",
+      "opciones": [
+        "Que los medios carecen de influencia en patrones éticos o estéticos.",
+        "Que los medios solo transmiten conocimientos escolares.",
+        "Que la identidad se forma exclusivamente en el grupo familiar.",
+        "Que el consumo cultural mediático permite definir conjuntos poblacionales con formas particulares de conectarse con los circuitos de la cultura."
+      ],
+      "correcta": 3,
+      "explicacion": "La tercera función es la influencia en comportamientos sociales y consumo cultural: patrones de consumo, éticos y estéticos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-095",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué periodo se conoce como la Edad de oro del periodismo, según el tema?",
+      "opciones": [
+        "Entre 1810 y 1850, tras la libertad de imprenta de Cádiz.",
+        "Entre 1950 y 2000, con la expansión de la televisión.",
+        "Entre 1870 y 1914, cuando los periódicos alcanzaron una influencia sin precedentes como actores políticos.",
+        "Entre 1920 y 1970, con el auge de la radio."
+      ],
+      "correcta": 2,
+      "explicacion": "En esas décadas la prensa movilizaba la opinión pública, influía en los procesos electorales y contribuía a crear la realidad social.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-096",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué factores tecnológicos y sociales potenciaron la influencia socializadora de la prensa decimonónica?",
+      "opciones": [
+        "La aparición de las redes sociales y el streaming.",
+        "La rotativa y la linotipia, la expansión de la alfabetización y la lectura colectiva en cafés y tertulias.",
+        "La obligatoriedad de suscripción a periódicos estatales.",
+        "La difusión del cinematógrafo y la radiodifusión."
+      ],
+      "correcta": 1,
+      "explicacion": "Las nuevas técnicas de impresión permitieron tiradas más amplias y costes menores; la lectura colectiva convertía cada ejemplar en multiplicador de influencia.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-097",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué supuso la transición del cine documental de los Lumière a la ficción de Georges Méliès para su función socializadora?",
+      "opciones": [
+        "Limitarla a las élites alfabetizadas.",
+        "Sustituirla por la función informativa de la prensa.",
+        "Ampliarla, al crear mundos imaginarios con personajes que encarnaban valores y deseos, con gran poder de persuasión y modelado social.",
+        "Reducirla, pues la ficción carecía de influencia sobre el público."
+      ],
+      "correcta": 2,
+      "explicacion": "A diferencia de la literatura, que requería alfabetización, o del teatro, limitado geográficamente, el cine ofrecía narrativas visuales accesibles para todos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-098",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué visión del mundo difundió Hollywood en las décadas de 1920 y 1930 tras consolidar una distribución internacional?",
+      "opciones": [
+        "Un cine documental de culturas remotas.",
+        "Una propaganda religiosa de alcance mundial.",
+        "Una crítica social de la posguerra basada en el neorrealismo.",
+        "Una visión particular del progreso y la modernidad, con valores sobre individualismo, consumismo, relaciones amorosas, familia y éxito profesional."
+      ],
+      "correcta": 3,
+      "explicacion": "Los espectadores absorbían estos valores de forma inconsciente, lo que configuró las aspiraciones de varias generaciones.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-099",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué caracterizó al llamado \"Nuevo Hollywood\" (1967-1980)?",
+      "opciones": [
+        "La aplicación estricta del código Hays.",
+        "El protagonismo del director, la atención al público joven y la búsqueda de un cine menos convencional, reflejando Vietnam, los derechos civiles y la revolución sexual.",
+        "El control vertical de los estudios sobre producción y exhibición.",
+        "El predominio del cine documental de posguerra."
+      ],
+      "correcta": 1,
+      "explicacion": "La crisis de los grandes estudios coincidió con el fin de la vigencia del código Hays y con cambios sociales que el cine recogió.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-100",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Quién realizó en 1906, desde la Brant Rock Station, la primera radiodifusión de audio según el tema?",
+      "opciones": [
+        "Georges Méliès.",
+        "Reginald Aubrey Fessenden.",
+        "Joseph Goebbels.",
+        "Guglielmo Marconi."
+      ],
+      "correcta": 1,
+      "explicacion": "Este hito marcó el nacimiento de un medio que pronto trascendió las fronteras nacionales; Marconi construyó después Radio Vaticano por encargo de Pío XI.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-101",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Cómo se utilizó la radio en los territorios coloniales de África Occidental desde 1936, según el tema?",
+      "opciones": [
+        "Como herramienta de alfabetización controlada por misioneros italianos.",
+        "Como medio de entretenimiento privado sin finalidad política.",
+        "Como canal exclusivo de la prensa local.",
+        "Como instrumento de educación y control de las poblaciones nativas, expandido por la administración británica."
+      ],
+      "correcta": 3,
+      "explicacion": "Los sistemas iniciales usaron servicios cableados dirigidos a colonos europeos y pequeñas élites africanas educadas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-102",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Cómo operó la radio española como \"dispositivo cultural\" entre 1920 y 1970?",
+      "opciones": [
+        "Limitándose a emitir información política sin influencia doméstica.",
+        "Dirigiéndose exclusivamente a audiencias extranjeras.",
+        "Sustituyendo a la escuela en la enseñanza reglada.",
+        "Reproduciendo e interiorizando mensajes discursivos e interviniendo en la socialización intrafamiliar y en los roles de género, con una programación ajustada a los horarios domésticos."
+      ],
+      "correcta": 3,
+      "explicacion": "Programas matutinos para amas de casa, espacios infantiles tras el colegio, seriales vespertinos y programas familiares nocturnos modulaban los ritmos domésticos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-103",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué ejemplo se cita de serie televisiva que obligó a los hogares a confrontar sus propios prejuicios?",
+      "opciones": [
+        "Dallas, que globalizó la codicia y la intriga empresarial.",
+        "Un, dos, tres, concurso de Televisión Española.",
+        "Leave It to Beaver, que vendía el ideal del vecindario blanco y ordenado.",
+        "All in the Family, que mostraba a un padre de mentalidad cerrada discutiendo con su yerno liberal."
+      ],
+      "correcta": 3,
+      "explicacion": "Leave It to Beaver difundía un ideal doméstico; All in the Family agitó ese decorado y forzó a millones de hogares a cuestionarse.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-104",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "Según el tema, ¿cómo cambió la publicidad en el contexto de la televisión?",
+      "opciones": [
+        "Pasó de describir las prestaciones del producto a escenificar un estilo de vida, fusionando ficción y consumo.",
+        "Dejó de integrarse en programas y series.",
+        "Fue sustituida por la programación educativa.",
+        "Se centró exclusivamente en información técnica del producto."
+      ],
+      "correcta": 0,
+      "explicacion": "Un detergente garantizaba armonía familiar y un coche otorgaba identidad masculina o femenina; los productos aparecían dentro de sitcoms y telenovelas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-105",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué transformación introdujo Internet entre 1990 y 2010 respecto a la televisión?",
+      "opciones": [
+        "La fragmentación y personalización del consumo: cada persona podía construir su propia \"dieta informativa\" sin depender de decisiones editoriales de terceros.",
+        "La consolidación de la \"audiencia nacional\" con programas simultáneos.",
+        "El regreso de la radio como medio doméstico central.",
+        "La desaparición de las recomendaciones automáticas."
+      ],
+      "correcta": 0,
+      "explicacion": "El consumo \"a la carta\" y \"bajo demanda\" sustituyó al \"fuego común\" televisivo; Amazon (1994) introdujo las recomendaciones algorítmicas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-106",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué ilustra la rápida adhesión a Facebook (4 de febrero de 2004) según el tema?",
+      "opciones": [
+        "Que la socialización digital sustituyó de inmediato al comercio electrónico.",
+        "Que el crecimiento se basaba en decisiones empresariales como en la prensa.",
+        "La demanda social de plataformas para mantener contacto permanente con iguales, compartir experiencias de forma inmediata y construir una identidad pública; en un mes, el 50 % de los estudiantes de Harvard ya tenía perfil.",
+        "Que las redes sociales dependían de campañas publicitarias masivas."
+      ],
+      "correcta": 2,
+      "explicacion": "La plataforma se difundía por el boca a boca entre conocidos, un modelo de crecimiento \"viral\" distinto al de los medios tradicionales.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-107",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué ofrecía MySpace, según el tema, como espacio de socialización digital?",
+      "opciones": [
+        "Mensajes limitados a 140 caracteres sin reciprocidad.",
+        "Perfiles totalmente personalizables (colores, música, elementos gráficos) que funcionaban como una \"habitación virtual\" de experimentación identitaria.",
+        "Un servicio de alquiler de DVD por correo.",
+        "Un modelo centrado en la imagen y adquirido por Facebook en 2012."
+      ],
+      "correcta": 1,
+      "explicacion": "Lanzado en 2003, alcanzó su máxima popularidad entre 2005 y 2008, con fuerte componente de expresión personal y cultura musical.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-108",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Cuál de las siguientes fue una característica de la socialización entre iguales en las redes sociales durante 2004-2014?",
+      "opciones": [
+        "La validación social mediante métricas cuantificables (likes, comentarios, seguidores) que influían en la autoestima y la identidad.",
+        "La comunicación formal y unidireccional propia de los medios tradicionales.",
+        "El consumo pasivo sin participación de los usuarios.",
+        "La ausencia de interacción con personas del mismo grupo de edad."
+      ],
+      "correcta": 0,
+      "explicacion": "Los nativos digitales combinaban elementos presenciales y virtuales y su entretenimiento integraba participación activa.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-109",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué variables analiza el algoritmo For You Page de TikTok, según el tema?",
+      "opciones": [
+        "Solo las compras realizadas en tiendas asociadas.",
+        "Únicamente el número de seguidores de cada creador.",
+        "Cuánto tiempo se dedica a cada vídeo, si se comparte, se comenta o se desliza rápidamente.",
+        "La edad y el nivel de estudios declarados en el registro."
+      ],
+      "correcta": 2,
+      "explicacion": "A partir de señales muy sutiles crea flujos de contenido altamente personalizados que mantienen a los usuarios enganchados.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-110",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Por qué los influencers pueden tener una influencia especialmente intensa en la adolescencia, según el tema?",
+      "opciones": [
+        "Porque establecen relaciones parasociales (vínculos emocionales unidireccionales) y la búsqueda de modelos y referentes forma parte del desarrollo psicosocial.",
+        "Porque están sometidos a los mismos marcos regulatorios que los medios tradicionales.",
+        "Porque sustituyen formalmente a los docentes en el currículo.",
+        "Porque conocen personalmente a cada seguidor."
+      ],
+      "correcta": 0,
+      "explicacion": "Combinan la cercanía de un amigo con la notoriedad de una celebridad y se convierten en factor decisivo en valores y metas vitales.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-111",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué mecánicas de diseño adictivo señala el tema en los servicios digitales?",
+      "opciones": [
+        "Recompensas intermitentes, sistemas de niveles, notificaciones estratégicas y objetivos compartidos tomados de los videojuegos.",
+        "Eliminación de métricas de interacción.",
+        "Programación fija con horarios comunes.",
+        "Contenidos extensos sin notificaciones."
+      ],
+      "correcta": 0,
+      "explicacion": "Estas técnicas explotan el estímulo-recompensa y pueden derivar en uso compulsivo, sobre todo en cerebros en desarrollo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-112",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "Según el informe de Save the Children (2024) citado en el tema, ¿qué porcentaje de niños y adolescentes no sabría identificar cuándo una noticia es falsa?",
+      "opciones": [
+        "El 33 %.",
+        "El 51 %.",
+        "El 90 %.",
+        "El 15 %."
+      ],
+      "correcta": 1,
+      "explicacion": "El mismo informe señala que el 60 % de los adolescentes considera las redes sociales su principal medio para informarse.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-113",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "¿Qué se entiende por \"identidades fragmentadas\" (Kimmons y Veletsianos, 2014) en el contexto de los adolescentes?",
+      "opciones": [
+        "La ausencia de identidad en los jóvenes sin redes sociales.",
+        "La pérdida de la identidad nacional por la prensa decimonónica.",
+        "Las discrepancias entre la personalidad online y offline derivadas de la experimentación identitaria digital, que dificultan consolidar una identidad coherente.",
+        "La adopción de una única identidad en todas las plataformas."
+      ],
+      "correcta": 2,
+      "explicacion": "Los adolescentes crean identidades multifacéticas adaptadas a cada red y usan las plataformas para experimentar con quiénes quieren ser.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "EESF-114",
+      "tema": 4,
+      "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+      "enunciado": "Según los datos de UNICEF (2019) citados en el tema, ¿qué proporción de jóvenes ha sido víctima de ciberacoso?",
+      "opciones": [
+        "Uno de cada tres, y uno de cada cinco ha faltado a la escuela por esta forma de violencia.",
+        "Uno de cada veinte, concentrado en la educación primaria.",
+        "La mitad, y uno de cada tres ha abandonado los estudios.",
+        "Uno de cada diez, sin consecuencias en la asistencia escolar."
+      ],
+      "correcta": 0,
+      "explicacion": "El ciberacoso evoluciona hacia formas sofisticadas que explotan las características de cada plataforma.",
       "origen": "Banco generado"
     }
   ]

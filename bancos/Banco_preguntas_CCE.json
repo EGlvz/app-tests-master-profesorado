@@ -1,7 +1,7 @@
 {
   "asignatura": "CCE",
   "nombre": "Currículos y complementos disciplinares en Economía",
-  "version": 1,
+  "version": 2,
   "preguntas": [
     {
       "id": "CCE-001",
@@ -541,21 +541,6 @@
       ],
       "correcta": 2,
       "explicacion": "Sus documentos fundamentales son la programación didáctica y las unidades didácticas.",
-      "origen": "Banco generado"
-    },
-    {
-      "id": "CCE-037",
-      "tema": 4,
-      "tema_titulo": "La concreción curricular",
-      "enunciado": "¿Quién coordina la elaboración del PEC?",
-      "opciones": [
-        "La inspección educativa en solitario.",
-        "El equipo directivo, con participación de todos los sectores de la comunidad educativa.",
-        "El departamento de orientación.",
-        "La administración local."
-      ],
-      "correcta": 1,
-      "explicacion": "Sigue las directrices del consejo escolar y las propuestas del claustro y de las asociaciones de familias y alumnado.",
       "origen": "Banco generado"
     },
     {

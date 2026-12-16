@@ -1,7 +1,7 @@
 {
   "asignatura": "PCE",
   "nombre": "Procesos y Contextos Educativos",
-  "version": 1,
+  "version": 2,
   "preguntas": [
     {
       "id": "PCE-001",
@@ -841,6 +841,666 @@
       ],
       "correcta": 3,
       "explicacion": "Los seis indicadores son rendimiento, competencia docente, infraestructura y recursos, clima y convivencia, equidad e inclusión e implicación de la comunidad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-057",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "Según la UNESCO (2014), si el docente no cambia ni se adapta a las situaciones actuales, corre el riesgo de:",
+      "opciones": [
+        "perder la titularidad de su plaza en el centro",
+        "ser sustituido progresivamente por herramientas de inteligencia artificial",
+        "dejar de percibir las evaluaciones de diagnóstico como una amenaza",
+        "quedar anclado en la queja de que los alumnos de antes eran diferentes"
+      ],
+      "correcta": 3,
+      "explicacion": "El tema recoge que, sin adaptación, el docente queda anclado en la queja nostálgica sobre el alumnado de otras épocas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-058",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "¿Qué argumento fisiológico se aduce en el tema contra la jornada partida en la adolescencia?",
+      "opciones": [
+        "La concentración de las asignaturas instrumentales en las últimas horas de la tarde reduce la memoria a largo plazo",
+        "El retraso de la fase de inicio del sueño y de la zona de mantenimiento de la vigilia (WMZ) desajusta el horario biológico y el escolar",
+        "El comedor escolar altera los ritmos metabólicos del alumnado de forma irreversible",
+        "La menor exposición a la luz solar durante la mañana impide la producción de melatonina"
+      ],
+      "correcta": 1,
+      "explicacion": "En la adolescencia se retrasa la fase en que se puede empezar a dormir (WMZ), lo que genera desajuste entre horario biológico y escolar.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-059",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "Cuando la realidad familiar del alumno interfiere negativamente en su desarrollo, el docente, en su función de mediador en situaciones de conflicto, debe:",
+      "opciones": [
+        "actuar como intermediario e incluso orientar a la familia para resolver esas dificultades",
+        "derivar de inmediato el caso a los servicios sociales sin intervenir personalmente",
+        "limitarse a registrar la incidencia y comunicarla a la jefatura de estudios",
+        "centrarse exclusivamente en la transmisión de los contenidos de su materia"
+      ],
+      "correcta": 0,
+      "explicacion": "El tema señala que el tutor ha de conocer la realidad familiar y, si interfiere, actuar como intermediario llegando a orientar a la familia.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-060",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "Según el tema, una de las principales causas de la inseguridad del docente es:",
+      "opciones": [
+        "la sustitución de sus funciones tradicionales por otras completamente nuevas",
+        "la excesiva autonomía pedagógica que le otorga la legislación vigente",
+        "la distancia entre las exigencias que se le imponen y los recursos o apoyos que recibe",
+        "la falta de interés del alumnado por las materias de carácter técnico"
+      ],
+      "correcta": 2,
+      "explicacion": "Se destaca el desfase entre exigencias y recursos; además, las funciones tradicionales apenas han cambiado.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-061",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "Ante las conductas disruptivas del alumnado desmotivado, el tema (García Garrido, 2006) defiende que la escuela:",
+      "opciones": [
+        "debe priorizar el régimen sancionador para preservar la autoridad del profesor",
+        "debe atender también las condiciones sociales, familiares y emocionales, y no solo sancionar",
+        "queda eximida de responsabilidad cuando carece de recursos suficientes",
+        "ha de trasladar la gestión del problema a las familias del alumnado afectado"
+      ],
+      "correcta": 1,
+      "explicacion": "Las carencias de recursos no eximen a la escuela; se exige un abordaje integral con apoyo, contención y seguimiento, no solo punitivo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-062",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "En la elaboración del PEC, el planteamiento «recurrente» (Antúnez Marcos y Gairín Sallán) consiste en:",
+      "opciones": [
+        "repetir cada año el mismo proceso de elaboración sin introducir cambios",
+        "ceñirse a un único modelo desde el inicio hasta la aprobación final",
+        "tomar un modelo de partida e ir incorporando elementos de los otros enfoques a medida que avanza el proceso",
+        "elaborar solo planes específicos a corto plazo y revisarlos anualmente"
+      ],
+      "correcta": 2,
+      "explicacion": "El planteamiento recurrente combina los enfoques deductivo, inductivo y por planes específicos, sin ceñirse a uno solo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-063",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "El planteamiento deductivo del PEC se caracteriza por:",
+      "opciones": [
+        "responder a cuestiones concretas curriculares, administrativas u organizativas que surgen en el centro",
+        "basarse en acciones planificadas a corto plazo orientadas a un centro idealizado",
+        "partir de la normativa autonómica y copiar el modelo de otros centros",
+        "definir primero las señas de identidad, evolucionar hacia los propósitos y después ajustar al marco curricular"
+      ],
+      "correcta": 3,
+      "explicacion": "Es un proceso de construcción de acuerdos que parte de la identidad institucional y llega a los propósitos; el inductivo parte de cuestiones concretas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-064",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "En la fase de diagnosis de la elaboración del PEC se debe:",
+      "opciones": [
+        "analizar el contexto y determinar las necesidades reales, incluido el nivel socioeconómico y cultural de las familias",
+        "convencer a los miembros reticentes de la necesidad de cambio",
+        "consensuar las líneas estratégicas mediante grupos de discusión",
+        "dar a conocer el documento a la comunidad en la web del centro"
+      ],
+      "correcta": 0,
+      "explicacion": "La diagnosis analiza el marco legal, el contexto sociocultural y los puntos fuertes y débiles; las otras opciones son fases distintas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-065",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "Respecto a la fase de aprobación del PEC, el tema indica que:",
+      "opciones": [
+        "la aprobación lo cierra definitivamente y solo puede modificarse en el siguiente ciclo legislativo",
+        "el documento se ratifica por el órgano colegiado, pero su aprobación inicial solo marca las pautas de partida",
+        "corresponde en exclusiva al director, que lo aprueba tras consultar a las familias",
+        "se omite en los centros públicos, al tratarse de un documento meramente informativo"
+      ],
+      "correcta": 1,
+      "explicacion": "El PEC es un proyecto dinámico que nunca se da por cerrado; la aprobación fija las pautas iniciales y el centro evoluciona con su entorno.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-066",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "¿Qué aporta el liderazgo compartido y distribuido a la sostenibilidad de la mejora del centro?",
+      "opciones": [
+        "Al no depender del carisma de un director concreto, las señas de identidad y la cultura de innovación perduran pese a la movilidad de las plantillas",
+        "Concentra las decisiones estratégicas en el equipo directivo para ganar rapidez",
+        "Elimina la necesidad de órganos colegiados y de coordinación pedagógica",
+        "Garantiza que el profesorado no participe en la revisión del PEC"
+      ],
+      "correcta": 0,
+      "explicacion": "El liderazgo distribuido reparte la capacidad de decisión y evita depender de una sola figura, asegurando la continuidad del proyecto.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-067",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "En la teoría de la organización escolar, la cultura escolar actúa como un «filtro invisible» porque:",
+      "opciones": [
+        "establece de forma automática los contenidos del currículo de cada etapa",
+        "sustituye a la estructura formal en la toma de decisiones del Consejo Escolar",
+        "solo afecta a los centros privados y concertados con ideario propio",
+        "determina cómo se acoge un nuevo PEC: el individualismo o la resistencia al cambio pueden paralizar lo aprobado en el Claustro"
+      ],
+      "correcta": 3,
+      "explicacion": "La cultura (significados, rutinas y supuestos tácitos) condiciona la implantación real de cualquier innovación formalmente aprobada.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-068",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "¿Qué incorporó la LOMCE (2013) en relación con el proyecto educativo?",
+      "opciones": [
+        "La obligatoriedad de incluir un plan de mejora con revisión periódica",
+        "La eliminación del carácter público del PEC en los centros concertados",
+        "La coordinación entre los PEC de primaria y de secundaria para que la incorporación a la ESO sea gradual y positiva",
+        "La sustitución del Claustro por el Consejo Escolar en la concreción curricular"
+      ],
+      "correcta": 2,
+      "explicacion": "La LOMCE encomienda a las Administraciones favorecer la coordinación entre proyectos de primaria y ESO y permite singularidades curriculares; el plan de mejora es de la LOMLOE.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-069",
+      "tema": 4,
+      "tema_titulo": "Programas en la escuela",
+      "enunciado": "En la fase de premediación de un proceso de mediación escolar:",
+      "opciones": [
+        "se redacta el acuerdo escrito y se programa la sesión de seguimiento",
+        "se emplean la escucha activa y el parafraseo para eliminar descalificaciones",
+        "las partes proponen soluciones y las evalúan conjuntamente",
+        "se valora si el conflicto es mediable, quedando excluidos el acoso grave y los delitos, y se obtiene el consentimiento voluntario"
+      ],
+      "correcta": 3,
+      "explicacion": "La premediación comprueba que el conflicto puede mediarse y que las partes participan voluntariamente; lo demás corresponde a fases posteriores.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-070",
+      "tema": 4,
+      "tema_titulo": "Programas en la escuela",
+      "enunciado": "En un Plan de Mejora Continua, ¿qué significa que un objetivo SMART sea «temporalmente definido»?",
+      "opciones": [
+        "Que se evalúa únicamente al final del ciclo escolar sin seguimiento intermedio",
+        "Que puede modificarse libremente cada trimestre según la disponibilidad del profesorado",
+        "Que tiene un plazo establecido para su consecución, como incrementar un 15 % la comprensión lectora en un curso",
+        "Que depende de la vigencia de la ley educativa en cada momento"
+      ],
+      "correcta": 2,
+      "explicacion": "Los criterios SMART son específicos, medibles, alcanzables, relevantes y temporalmente definidos; el ejemplo del tema fija un curso como plazo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-071",
+      "tema": 4,
+      "tema_titulo": "Programas en la escuela",
+      "enunciado": "Dentro de las medidas específicas de atención educativa del PAD, la flexibilización consiste en:",
+      "opciones": [
+        "prolongar la escolarización un curso adicional cuando las necesidades del alumnado lo aconsejen",
+        "dividir los grupos para ofrecer una atención más personalizada",
+        "organizar agrupamientos variables según las necesidades del alumnado",
+        "distribuir el horario lectivo de autonomía del centro entre las opciones previstas"
+      ],
+      "correcta": 0,
+      "explicacion": "Las otras opciones son medidas generales (desdoblamiento, agrupamientos flexibles, distribución horaria).",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-072",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "Según González Benito (2018), ¿cuál es el orden de los niveles de planificación del PAT y quién responde en el primero?",
+      "opciones": [
+        "Alumnado, curso, ciclo, etapa y centro; responde el tutor del grupo-clase",
+        "Centro, etapa, ciclo, curso y alumnado; en el nivel de centro responde el equipo directivo",
+        "Centro, curso, etapa, alumnado y ciclo; responde el departamento de orientación",
+        "Etapa, centro, curso, ciclo y alumnado; responde el Consejo Escolar"
+      ],
+      "correcta": 1,
+      "explicacion": "El PAT se concreta en cinco niveles, de lo general a lo individual; el equipo directivo diseña las líneas generales a nivel de centro.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-073",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "¿Cuál de los siguientes es uno de los cuatro ejes del plan de orientación académica y profesional (POAP) para una toma de decisiones acertada?",
+      "opciones": [
+        "Dominar las técnicas de elaboración de la programación didáctica",
+        "Conocer los procedimientos de reclamación de calificaciones",
+        "Disponer de estrategias para resolver dilemas, valorando alternativas y sopesando la decisión final",
+        "Acreditar la formación en mediación escolar"
+      ],
+      "correcta": 2,
+      "explicacion": "Los ejes son autoconocimiento, conocimiento académico y laboral, realidad del mercado de trabajo y estrategias para resolver dilemas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-074",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "Según Loizaga Latorre (2005), el profesorado de apoyo a las necesidades educativas especiales de un departamento de orientación debe poseer titulación de:",
+      "opciones": [
+        "magisterio de educación especial o de audición y lenguaje",
+        "psicología, pedagogía o psicopedagogía",
+        "licenciatura en áreas relacionadas con la formación y orientación laboral",
+        "trabajo social o educación social"
+      ],
+      "correcta": 0,
+      "explicacion": "El responsable del DO es psicólogo, pedagogo o psicopedagogo; el profesorado de apoyo a las NEE es maestro de educación especial o de AL.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-075",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "Si el equipo docente propone la incorporación a un ciclo formativo de grado básico al finalizar tercero de ESO, esa propuesta se formula:",
+      "opciones": [
+        "en el consejo orientador entregado al finalizar la etapa de ESO",
+        "mediante un nuevo consejo orientador emitido con esa única finalidad",
+        "a través del informe psicopedagógico del departamento de orientación",
+        "en la memoria anual del centro enviada a la Administración"
+      ],
+      "correcta": 1,
+      "explicacion": "El tema señala que esta propuesta se hace a través de un nuevo consejo orientador específico, distinto del de final de segundo y de final de etapa.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-076",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "En la técnica de dinámica de grupo conocida como Phillips 6x6:",
+      "opciones": [
+        "seis alumnos representan una situación real asumiendo distintos roles",
+        "el grupo aporta el mayor número posible de ideas sobre un tema sin valorarlas",
+        "se forman parejas en las que uno ejerce de tutor y otro de tutorado",
+        "la clase se divide en grupos de seis alumnos que resuelven un problema y luego se llega a una conclusión común del grupo-clase"
+      ],
+      "correcta": 3,
+      "explicacion": "Phillips 6x6 combina trabajo en grupos de seis con una puesta en común; las otras opciones describen role playing, torbellino de ideas y tutoría entre iguales.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-077",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "El sociograma o test sociométrico, como técnica de la acción tutorial, sirve para:",
+      "opciones": [
+        "registrar de forma anecdótica los hechos significativos de cada alumno",
+        "recopilar los trabajos del alumnado a lo largo de su trayectoria escolar",
+        "analizar las relaciones socioafectivas del grupo a partir de las elecciones y rechazos de sus miembros",
+        "valorar el grado de dominio de una conducta mediante listas de control"
+      ],
+      "correcta": 2,
+      "explicacion": "El sociograma describe la estructura interna del grupo pidiendo a los alumnos que señalen a quién elegirían o no para determinadas cuestiones.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-078",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "Según el tema, al aplicar consecuencias a los comportamientos inadecuados en la acción tutorial es imprescindible que estas:",
+      "opciones": [
+        "se apliquen de forma sorpresiva para reforzar su efecto disuasorio",
+        "eviten cualquier reparación del daño causado a otras personas",
+        "mantengan el control exclusivamente en manos del profesor",
+        "sean conocidas de antemano por el alumno y no cambien según el estado de ánimo del educador"
+      ],
+      "correcta": 3,
+      "explicacion": "La consecuencia debe ser previsible y estable, suponer reparación del daño si afecta a otros y favorecer el traspaso progresivo del control al alumno.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-079",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "Según Hargreaves (1998), las rutinas de colaboración entre docentes deben ser:",
+      "opciones": [
+        "espontáneas, voluntarias y orientadas al desarrollo",
+        "prescritas, evaluables y orientadas a la inspección",
+        "obligatorias, uniformes y orientadas al control",
+        "puntuales, jerárquicas y orientadas a la rendición de cuentas"
+      ],
+      "correcta": 0,
+      "explicacion": "La colaboración docente surge del profesorado, no puede imponerse administrativamente y busca potenciar la profesión y el centro.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-080",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "En la tipología de estilos disciplinarios de Gotzens Busquets (1997), la «disciplina aceptada» es aquella en la que:",
+      "opciones": [
+        "profesor y alumnos deciden conjuntamente las normas",
+        "el profesor establece las normas unilateralmente y permite intervenir a los alumnos, pero sin comprometerse a modificarlas",
+        "el profesor aplica las reglas sin posibilidad de réplica",
+        "el profesor entrena al alumnado en estrategias de autocontrol"
+      ],
+      "correcta": 1,
+      "explicacion": "La opción de decidir juntos es la disciplina consensuada; la sin réplica es la impuesta; el autocontrol corresponde a la autodisciplina.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-081",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "Dentro de los factores presagio del modelo 3P de Biggs, respecto al profesor el tema recomienda centrar la atención en:",
+      "opciones": [
+        "los rasgos de personalidad del docente, por ser los más determinantes",
+        "lo que el docente hace, porque es más fácil de cambiar que lo que es",
+        "la antigüedad y la titulación académica del profesorado",
+        "los resultados obtenidos por el alumnado en pruebas externas"
+      ],
+      "correcta": 1,
+      "explicacion": "Se advierte contra una visión reduccionista que ponga el énfasis en lo que el profesor es; lo que hace sí permite incorporar aprendizajes.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-082",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "¿Cuál es la consigna del enfoque disciplinario de «enganchar a todos a la dinámica de la clase»?",
+      "opciones": [
+        "«Que se porten bien para poder dar mi clase»",
+        "«O nos salvamos todos o no se salva nadie»",
+        "«Que cada cual asuma las consecuencias de su conducta»",
+        "«Que se comporten y aprendan todos, los que quieren y los que no»"
+      ],
+      "correcta": 3,
+      "explicacion": "Este enfoque pone la disciplina al servicio del aprendizaje; la consigna de «que se porten bien» corresponde al control exclusivamente disciplinario.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-083",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "El liderazgo transformacional (Bass) en la dirección escolar se centra en:",
+      "opciones": [
+        "la mejora directa de los procesos de enseñanza y aprendizaje mediante supervisión del aula",
+        "la solidaridad activa en contextos de alta vulnerabilidad o alumnado inmigrante",
+        "el desarrollo profesional de los docentes, la estimulación intelectual y la promoción del cambio metodológico y organizativo",
+        "la gestión burocrática y el cumplimiento estricto de la normativa"
+      ],
+      "correcta": 2,
+      "explicacion": "Es un liderazgo carismático e inspirador; la opción sobre vulnerabilidad corresponde al liderazgo compasivo y la de mejora de la enseñanza al instructivo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-084",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "El liderazgo resonante (Goleman y Boyatzis) se basa en:",
+      "opciones": [
+        "la inteligencia emocional como motor de la motivación, con autorregulación de las emociones del propio líder",
+        "la delegación total de las decisiones pedagógicas en los departamentos",
+        "la planificación estratégica de los recursos y la estructura organizativa",
+        "la rendición de cuentas basada en resultados de evaluaciones externas"
+      ],
+      "correcta": 0,
+      "explicacion": "Prioriza el liderazgo afectivo frente a la gestión puramente burocrática o autoritaria, para crear un clima positivo y estimulante.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-085",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "En la estructura de una clase expositiva, el cierre consiste en:",
+      "opciones": [
+        "la presentación del tema poniendo en contexto al alumnado",
+        "la explicación detallada del elemento más importante de la lección",
+        "la propuesta de tareas de estudio autónomo para la sesión siguiente",
+        "un pequeño repaso de lo explicado, reforzando las ideas más importantes y comprobando que el contenido se ha entendido"
+      ],
+      "correcta": 3,
+      "explicacion": "Introducción, desarrollo y cierre: el cierre repasa y refuerza lo esencial.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-086",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "En la técnica de la demostración, ante procedimientos complejos, la estrategia ideal es:",
+      "opciones": [
+        "fragmentar la enseñanza en pequeñas unidades y presentar un único camino lineal, sin desvíos ni alternativas",
+        "mostrar simultáneamente varias vías posibles para que el alumno elija la suya",
+        "evitar las repeticiones para no cansar al alumnado",
+        "dejar que el alumnado descubra el procedimiento sin modelado previo"
+      ],
+      "correcta": 0,
+      "explicacion": "Según De Miguel (2006), se fragmenta el procedimiento y se omiten alternativas que puedan generar confusión.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-087",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "Las técnicas de aprendizaje cooperativo informal se caracterizan por:",
+      "opciones": [
+        "una larga duración, metas a largo plazo y roles asignados por el alumnado",
+        "una baja estructuración y libertad total en la organización del trabajo",
+        "una alta estructuración, metas a corto plazo, brevedad y baja complejidad social en equipos reducidos",
+        "una elevada complejidad social y evaluación exclusivamente grupal"
+      ],
+      "correcta": 2,
+      "explicacion": "Se ejecutan en parejas, tríos o cuartetos, entre pocos minutos y una sesión, por lo que son ideales para introducir el trabajo en equipo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-088",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "Entre los mediadores del efecto Pigmalión, ¿cómo suele ser el feedback que reciben los alumnos catalogados de bajo rendimiento?",
+      "opciones": [
+        "Orientativo y centrado en la estrategia de aprendizaje",
+        "Superficial o centrado únicamente en la sanción",
+        "Basado en elogios concretos sobre el esfuerzo",
+        "Más extenso y detallado que el de sus compañeros"
+      ],
+      "correcta": 1,
+      "explicacion": "Según Harris y Rosenthal (1985) y Vaello (2011), con expectativas altas el feedback es correctivo y orientador; con bajas, superficial o sancionador.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-089",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "¿En qué consiste el liderazgo relacional dentro de las tres dimensiones del liderazgo directivo?",
+      "opciones": [
+        "En definir estrategias, establecer estructuras de trabajo y distribuir los recursos",
+        "En cultivar la confianza, generar consenso, promover el diálogo y cuidar el clima social y emocional de la institución",
+        "En centrarse en la calidad de la enseñanza y fomentar altas expectativas en docentes y alumnos",
+        "En representar al centro ante la Administración y la inspección"
+      ],
+      "correcta": 1,
+      "explicacion": "Las tres dimensiones son pedagógica o instructiva, organizativa y relacional; la relacional atiende a la confianza y al clima.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-090",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "En la terminología del tema, ¿qué es un instrumento de evaluación?",
+      "opciones": [
+        "La evidencia o prueba que permite recabar información, como una exposición oral",
+        "La condición que el objeto debe cumplir para considerarse de calidad",
+        "La herramienta real y física utilizada para valorar si el objeto evaluado cumple los criterios, como una lista de cotejo",
+        "La estrategia para recoger información de forma organizada, como la observación directa"
+      ],
+      "correcta": 2,
+      "explicacion": "Los medios son las evidencias, las técnicas las estrategias de recogida y los instrumentos las herramientas; los criterios definen la calidad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-091",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "¿Qué caracteriza a la evaluación referenciada en la norma?",
+      "opciones": [
+        "Compara el rendimiento del estudiante con el promedio de un grupo de referencia, como en las pruebas PISA",
+        "Mide el cumplimiento de las competencias fijadas en la programación docente",
+        "Compara el rendimiento actual del estudiante con sus propios resultados previos",
+        "La realizan personas o entidades ajenas al centro educativo"
+      ],
+      "correcta": 0,
+      "explicacion": "Según el parámetro de medición se distinguen la basada en objetivos, la referenciada en la norma y la ipsativa.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-092",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "En el modelo de retroalimentación, el «feed up» responde a la pregunta:",
+      "opciones": [
+        "¿Cómo lo estoy haciendo?, al informar sobre la distancia respecto a la meta",
+        "¿Cuál es el siguiente paso?, al ofrecer pautas concretas de mejora",
+        "¿Qué calificación obtendré?, al comunicar la nota final",
+        "¿Hacia dónde voy?, al clarificar los objetivos de aprendizaje y los criterios de evaluación"
+      ],
+      "correcta": 3,
+      "explicacion": "Feed up, feedback y feed forward corresponden a las preguntas hacia dónde voy, cómo lo estoy haciendo y cuál es el siguiente paso.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-093",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "El portafolio como medio de evaluación se define como:",
+      "opciones": [
+        "una herramienta gráfica para interrelacionar las ideas clave de una materia",
+        "una colección estructurada de trabajos seleccionados por el estudiante que evidencian su aprendizaje según criterios previos",
+        "un examen cronometrado de respuesta escrita con palabras propias",
+        "un registro anecdótico de incidencias elaborado por el docente"
+      ],
+      "correcta": 1,
+      "explicacion": "Fomenta la autoevaluación, la reflexión crítica y el diálogo continuo entre profesor y estudiante.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-094",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "Las «preguntas abiertas en el aula» como medio de evaluación consisten en:",
+      "opciones": [
+        "realizar un examen oral individual al final de cada trimestre",
+        "proponer proyectos de investigación de larga duración en grupo",
+        "pedir al alumnado que elabore un diario de aprendizaje semanal",
+        "plantear una o dos cuestiones minutos antes de finalizar la clase sobre lo trabajado, para obtener feedback inmediato"
+      ],
+      "correcta": 3,
+      "explicacion": "Permiten reforzar aprendizajes y detectar dificultades en grupos numerosos de forma rápida.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-095",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "El pilar de los «criterios públicos y transparentes» de la evaluación competencial implica:",
+      "opciones": [
+        "comunicar las calificaciones finales públicamente en el tablón del centro",
+        "utilizar siempre el mismo instrumento para todas las competencias",
+        "compartir y negociar con el alumnado las rúbricas y escalas de apreciación antes de la ejecución de la tarea",
+        "reservar los criterios de evaluación al profesorado para evitar sesgos"
+      ],
+      "correcta": 2,
+      "explicacion": "Los tres pilares son autenticidad de las tareas, diversificación de medios e instrumentos y criterios públicos y transparentes.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-096",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "Según el tema, la evaluación del profesorado persigue un triple objetivo, que es:",
+      "opciones": [
+        "ofrecer retroalimentación formativa, brindar reconocimiento profesional y valorar la competencia técnica del docente",
+        "sancionar el incumplimiento, comparar centros y determinar la plantilla",
+        "clasificar al profesorado, premiar resultados y seleccionar directivos",
+        "controlar la asistencia, revisar la programación y evaluar al alumnado"
+      ],
+      "correcta": 0,
+      "explicacion": "La evaluación docente tiene fines formativos, de reconocimiento y de acreditación de la competencia, como en la fase de prácticas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-097",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "En los usos de la evaluación de programas e instituciones, la «recapitulación» se caracteriza por:",
+      "opciones": [
+        "optimizar la calidad del servicio y orientar al profesorado en la toma de decisiones",
+        "contrastar hipótesis y fundamentar teorías educativas",
+        "diagnosticar los conocimientos previos del alumnado al inicio del curso",
+        "analizar retrospectivamente proyectos ya concluidos y dirigir sus hallazgos a promotores, responsables políticos y público general"
+      ],
+      "correcta": 3,
+      "explicacion": "Los tres usos son perfeccionamiento, recapitulación y ejemplificación.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-098",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "Respecto a la memoria de centro, el tema señala que actualmente tiende a percibirse como:",
+      "opciones": [
+        "un mero trámite administrativo rutinario que enumera actividades sin propiciar la reflexión crítica ni la innovación",
+        "la principal herramienta de innovación pedagógica del profesorado",
+        "un instrumento de evaluación externa elaborado por la inspección",
+        "un documento sin valor para el equipo directivo"
+      ],
+      "correcta": 0,
+      "explicacion": "La rigidez burocrática genera desmotivación y «pactos implícitos» de silencio; el equipo directivo la valora sobre todo como legitimación institucional.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-099",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "En el modelo de «ausencia de problemas» para valorar la eficacia del docente:",
+      "opciones": [
+        "la eficacia se mide por el grado de discrepancia entre resultados y objetivos previos",
+        "se asume que si el profesor cumple unos mínimos de calidad no se enfrenta a problemas, de modo que menos problemas implica mayor eficacia",
+        "se valora la capacidad de adaptarse a los cambios mediante el desarrollo profesional",
+        "la calidad se vincula a la satisfacción de alumnos y familias"
+      ],
+      "correcta": 1,
+      "explicacion": "Las otras opciones corresponden a los modelos de tarea y objetivos, de aprendizaje continuo y de satisfacción de los electores.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-100",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "En un sistema de gestión de calidad (SGC) en un centro educativo, el manual de calidad sirve para:",
+      "opciones": [
+        "sustituir el proyecto educativo de centro en la planificación anual",
+        "calificar el rendimiento individual de cada alumno",
+        "estipular la política institucional, los objetivos operativos y las metodologías del SGC",
+        "regular las normas de convivencia y las sanciones aplicables"
+      ],
+      "correcta": 2,
+      "explicacion": "Se aconseja formalizar un manual de calidad y mantener acceso a la documentación y a los registros que acrediten las actuaciones.",
       "origen": "Banco generado"
     }
   ]

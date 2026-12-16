@@ -1,7 +1,7 @@
 {
   "asignatura": "ADP",
   "nombre": "Aprendizaje y desarrollo de la personalidad",
-  "version": 1,
+  "version": 2,
   "preguntas": [
     {
       "id": "ADP-001",
@@ -841,6 +841,1446 @@
       ],
       "correcta": 0,
       "explicacion": "Estos momentos no tienen por qué ser lineales.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-057",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "Según el tema, la adolescencia se entiende como:",
+      "opciones": [
+        "Un periodo exclusivamente biológico que termina con la finalización de la pubertad",
+        "Una etapa de estabilidad emocional en la que el desarrollo de la personalidad se detiene",
+        "Un proceso de cambios físicos y psicológicos posterior a la pubertad que se prolonga hasta los 18 o 21 años aproximadamente",
+        "Un periodo que abarca solo de los 10 a los 12 años, previo a la madurez sexual"
+      ],
+      "correcta": 2,
+      "explicacion": "El tema la define como el tránsito de la infancia a la vida adulta, con cambios físicos y psicológicos tras la pubertad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-058",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "Según Luna (2013), el autoconcepto puede dividirse en los siguientes tipos:",
+      "opciones": [
+        "Académico, laboral, moral y corporal",
+        "Académico, social, familiar y personal",
+        "Físico, intelectual, afectivo y espiritual",
+        "Personal, ideal, real y social"
+      ],
+      "correcta": 1,
+      "explicacion": "Luna distingue autoconcepto académico, social, familiar y personal.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-059",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "Según Harter (2011), ¿qué ocurre con la autoestima a lo largo de la adolescencia?",
+      "opciones": [
+        "La autoestima se mantiene constante, ya que depende solo de rasgos heredados",
+        "El adolescente se vuelve más crítico consigo mismo y su autoestima se muestra más inestable que en épocas anteriores",
+        "El adolescente deja de cuestionarse y su autoestima se vuelve más rígida",
+        "La autoestima depende exclusivamente de la valoración de los padres"
+      ],
+      "correcta": 1,
+      "explicacion": "Por su mayor capacidad crítica y su dependencia del juicio de padres, profesores y compañeros, la autoestima es más inestable.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-060",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "¿Cuál de los siguientes problemas se relaciona, según el tema, con una autoestima desajustada?",
+      "opciones": [
+        "Miedo a la intimidad, bajo rendimiento escolar y propensión al abandono",
+        "Mayor creatividad en el trabajo y facilidad para establecer relaciones",
+        "Tolerancia elevada a la frustración y amplitud de emociones",
+        "Mayor capacidad para afrontar adversidades y respeto hacia los demás"
+      ],
+      "correcta": 0,
+      "explicacion": "La autoestima desajustada se asocia a depresión, angustia, miedo a la intimidad, bajo rendimiento escolar o abandono; las otras opciones son rasgos de autoestima ajustada.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-061",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "En el modelo de Erikson, el periodo de búsqueda y dudas en el que el adolescente explora opciones y roles antes de comprometerse se denomina:",
+      "opciones": [
+        "Exclusión",
+        "Moratoria",
+        "Individuación",
+        "Despersonalización definitiva"
+      ],
+      "correcta": 1,
+      "explicacion": "Erikson habla de una moratoria o espera en la que el adolescente trata de encontrar su lugar en la sociedad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-062",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "En la clasificación de Marcia, ¿qué estado de identidad corresponde a quien ha resuelto una crisis y ha establecido un fuerte compromiso?",
+      "opciones": [
+        "Logro o adquisición de la identidad",
+        "Moratoria",
+        "Exclusión de la identidad",
+        "Difusión de la identidad"
+      ],
+      "correcta": 0,
+      "explicacion": "El logro de identidad implica crisis resuelta que ha llevado a un compromiso.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-063",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "¿Cómo se caracteriza, según Marcia, la difusión o dispersión de la identidad?",
+      "opciones": [
+        "Compromiso con valores elegidos por los padres sin crisis previa",
+        "Crisis activa con exploración de alternativas sin decisión",
+        "Ausencia de compromiso y de crisis, con desorientación sobre quién se es y qué se quiere",
+        "Crisis resuelta mediante la reconsideración de las elecciones vitales"
+      ],
+      "correcta": 2,
+      "explicacion": "Es el estado sin compromiso y sin crisis, marcado por desorientación y confusión.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-064",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "Según Palacios (2009), respecto a la maduración precoz en la pubertad:",
+      "opciones": [
+        "Las chicas la reciben mejor porque se sienten más seguras de su cuerpo",
+        "Afecta igual a chicos y chicas, sin diferencias de vivencia",
+        "Es siempre perjudicial para el autoconcepto de ambos sexos",
+        "Los chicos suelen recibirla mejor por la fuerza y superioridad física que conlleva, mientras que en las chicas suele ser más compleja"
+      ],
+      "correcta": 3,
+      "explicacion": "El tema señala que para los chicos la maduración precoz suele ser una ventaja y para las chicas es más compleja.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-065",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "¿Qué se recomienda para favorecer una actitud positiva ante los cambios corporales de la pubertad (Muñoz, 2000)?",
+      "opciones": [
+        "Ofrecer información veraz, clara y concreta, enfatizando la flexibilidad en el momento de aparición de los cambios",
+        "Evitar hablar del tema para no aumentar su preocupación",
+        "Informar solo a quienes ya han iniciado los cambios",
+        "Transmitir que los cambios ocurren a la misma edad en todos"
+      ],
+      "correcta": 0,
+      "explicacion": "El conocimiento previo y la información veraz permiten aceptar los cambios como normales, teniendo en cuenta la diversidad individual.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-066",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "Según Ryan y Lynch (1989), una elevada autonomía emocional respecto a los padres puede reflejar:",
+      "opciones": [
+        "Una relación afectiva muy cálida que impulsa la individuación",
+        "Falta previa de apoyo y aceptación en la familia, asociada a un apego inseguro-evitativo",
+        "Un apego seguro que favorece la identidad y la autoestima",
+        "Un estilo parental democrático con control moderado"
+      ],
+      "correcta": 1,
+      "explicacion": "Desde la teoría del apego, la alta autonomía emocional indicaría frialdad afectiva en la infancia y puede interferir en la identidad y la autoestima.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-067",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "Según Castellana (2003), el conflicto cotidiano en las familias con adolescentes:",
+      "opciones": [
+        "Debe evitarse siempre, porque impide la autonomía del adolescente",
+        "Es un signo inequívoco de estilo parental negligente",
+        "Solo aparece en las familias de estilo autoritario",
+        "Ayuda a construir la autonomía personal, pero provoca en los padres un sentimiento de pérdida e incertidumbre"
+      ],
+      "correcta": 3,
+      "explicacion": "El conflicto cotidiano favorece la autonomía, aunque genera sentimientos de pérdida e incertidumbre en los padres.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-068",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "Según Miranda (2005), ¿qué favorece el desarrollo psicosocial del adolescente en el conflicto con sus padres?",
+      "opciones": [
+        "Afrontar los conflictos mediante diálogo, negociación y compromiso, sin evitarlos ni imponer la sumisión de una parte",
+        "Eliminar el conflicto mediante la sumisión del adolescente",
+        "Evitar cualquier discrepancia para mantener el clima familiar",
+        "Delegar la resolución del conflicto en otras personas del entorno"
+      ],
+      "correcta": 0,
+      "explicacion": "Que padres e hijos discrepen no es grave; lo grave es no resolver las discrepancias dialogando.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-069",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "¿Qué consecuencia es característica de los adolescentes de familias con estructura de tipo autoritario?",
+      "opciones": [
+        "Alta autoestima pero inseguridad ante situaciones sociales nuevas",
+        "Elevada confianza en sí mismos y grados altos de responsabilidad",
+        "Bajo rendimiento escolar por ausencia total de normas",
+        "Poca seguridad y autonomía, y actitudes de miedo, rechazo y rebeldía"
+      ],
+      "correcta": 3,
+      "explicacion": "Los padres poco receptivos y muy exigentes dificultan la comunicación y la autonomía; pueden surgir miedo, rechazo y rebeldía.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-070",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "¿Qué estilo familiar se caracteriza por la ausencia de normas, la evitación de conflictos y la delegación de la educación de los hijos en otros?",
+      "opciones": [
+        "Indiferente o negligente",
+        "Democrático",
+        "Permisivo",
+        "Autoritario"
+      ],
+      "correcta": 0,
+      "explicacion": "El estilo indiferente o negligente se define por el 'dejar hacer', la falta de normas y la indiferencia, con consecuencias como baja tolerancia a la frustración.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-071",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "En relación con la amistad en la adolescencia, el tema señala que:",
+      "opciones": [
+        "Los amigos pierden importancia porque la familia vuelve a ser el referente principal",
+        "Las amistades se basan sobre todo en actividades compartidas, sin intimidad",
+        "El comportamiento prosocial hacia los amigos disminuye con la edad",
+        "Las relaciones se marcan por la reciprocidad y aumenta la intimidad, siendo las amistades íntimas típicas de la adolescencia temprana y media"
+      ],
+      "correcta": 3,
+      "explicacion": "La maduración cognitiva favorece la comprensión mutua, la reciprocidad, el apoyo y la intimidad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-072",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "Según Sullivan (1953), las amistades durante la adolescencia son críticas para:",
+      "opciones": [
+        "La adquisición del razonamiento moral posconvencional",
+        "La consolidación del apego seguro con los padres",
+        "La maduración de la corteza prefrontal",
+        "El desarrollo de una alta autoestima y una mejor comprensión de los demás"
+      ],
+      "correcta": 3,
+      "explicacion": "Sullivan resaltó el papel de las amistades en la autoestima y la comprensión de los demás.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-073",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "Según Piaget, la evolución del juicio moral va de una moralidad heterónoma a una autónoma. ¿Qué caracteriza a esta última?",
+      "opciones": [
+        "Se basa en la autoridad de padres y educadores, entre los 5 y los 10 años",
+        "Se basa en el miedo al castigo y la obediencia ciega",
+        "Se basa en las propias reflexiones y criterios personales, a partir de los 10 años aproximadamente",
+        "Se basa en el intercambio de favores y beneficios mutuos"
+      ],
+      "correcta": 2,
+      "explicacion": "La moral autónoma es racionalista y sustituye a la heterónoma, basada en la autoridad adulta.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-074",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "En el estadio 1 de Kohlberg, 'moralidad heterónoma', el bien se define como:",
+      "opciones": [
+        "Obediencia a la autoridad y evitación del castigo",
+        "Obtención de recompensas y devolución de favores",
+        "Aprobación de las personas significativas",
+        "Cumplimiento del deber para mantener el orden social"
+      ],
+      "correcta": 0,
+      "explicacion": "En el estadio 1 se respetan las normas por miedo al castigo y la moralidad depende de la autoridad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-075",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "¿Qué estadio de Kohlberg se conoce como 'hedonismo instrumental' y se caracteriza por una reciprocidad simple movida por el beneficio?",
+      "opciones": [
+        "El estadio 1, moralidad heterónoma",
+        "El estadio 2, moralidad del intercambio",
+        "El estadio 3, moralidad de la normativa interpersonal",
+        "El estadio 5, contrato social"
+      ],
+      "correcta": 1,
+      "explicacion": "En el estadio 2 las normas se respetan para obtener recompensas o devolución de favores.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-076",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "El estadio 3 de Kohlberg, la moralidad del 'buen chico', se caracteriza porque:",
+      "opciones": [
+        "Se obedece para evitar el castigo físico",
+        "Se cumplen las normas por responsabilidad hacia el sistema social",
+        "La buena conducta es la que agrada o ayuda a los demás y es aprobada por ellos",
+        "Se actúa guiándose por principios éticos universales"
+      ],
+      "correcta": 2,
+      "explicacion": "En este estadio se respetan las normas para agradar y ser aceptado; es dominante en la infancia tardía y la primera adolescencia.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-077",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "Según el tema, ¿qué ocurre en el estadio 5 de Kohlberg, 'moralidad de los derechos humanos y del bienestar social'?",
+      "opciones": [
+        "Las normas se aceptan sin cuestionarlas porque proceden de la autoridad",
+        "Las normas se cumplen para obtener un beneficio personal inmediato",
+        "La buena conducta es la aprobada por el grupo de iguales",
+        "Las normas se conciben como un contrato social y, si una norma va contra la vida o la libertad, se impone la obligación moral de enfrentarse a ella"
+      ],
+      "correcta": 3,
+      "explicacion": "El estadio 5 es el de la moralidad del contrato social y de la ley democráticamente establecida.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-078",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "El estadio 6 de Kohlberg se refiere a:",
+      "opciones": [
+        "Una conducta basada en el miedo a la censura de los otros significativos",
+        "Una conducta gobernada por un ideal interiorizado de justicia basado en principios éticos universales",
+        "Un respeto de la ley por sí misma para mantener el orden social",
+        "Una orientación hacia la obtención de recompensas mutuas"
+      ],
+      "correcta": 1,
+      "explicacion": "El estadio 6 invoca principios éticos universales (Gandhi, M. L. King), aunque muchas personas nunca alcanzan el nivel posconvencional.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-079",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "En una reunión con las familias para informar sobre las calificaciones, ¿qué pauta aconseja el tema (Payne, citado en Santrock, 2012)?",
+      "opciones": [
+        "Comparar al alumno con la media del grupo para que los padres entiendan su nivel",
+        "Centrarse solo en lo negativo para motivar el cambio",
+        "No comparar al alumno ni dar información sobre otros alumnos, y ser objetivo y honesto sin dar falsas expectativas",
+        "Evitar mencionar aspectos mejorables para no desmotivar a la familia"
+      ],
+      "correcta": 2,
+      "explicacion": "Las pautas son: ser positivo, objetivo y honesto, comunicarse bien y no hablar de otros alumnos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-080",
+      "tema": 1,
+      "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+      "enunciado": "Según Cortés (2002), ¿qué estrategias sirven para desarrollar la perspectiva social y la empatía en el centro?",
+      "opciones": [
+        "Los diálogos clarificadores y las frases inacabadas",
+        "El aprendizaje de técnicas de control frente a situaciones de imposición",
+        "El estudio de casos y el juego de roles",
+        "La memorización de normas de convivencia"
+      ],
+      "correcta": 2,
+      "explicacion": "Los diálogos clarificadores y las frases inacabadas trabajan el autoconocimiento; el estudio de casos y el juego de roles, la empatía.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-081",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Respecto a las críticas al posible sobrediagnóstico del TDAH, el tema parte de la premisa de que:",
+      "opciones": [
+        "Se trata de un problema exclusivamente educativo sin base biológica",
+        "Se resuelve únicamente con medicación, sin intervención educativa",
+        "Solo aparece en familias sin límites ni normas",
+        "El trastorno existe desde el punto de vista psicobiológico y conductual y responde a tratamientos farmacológico, psicológico, educativo y familiar"
+      ],
+      "correcta": 3,
+      "explicacion": "Tras la valoración de un experto, el tratamiento combinado da buenos resultados.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-082",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "¿Cuál de las siguientes afirmaciones sobre el TDAH es un mito desmentido en el tema?",
+      "opciones": [
+        "Que puede darse en familias estructuradas y desestructuradas",
+        "Que suele diagnosticarse en edad infantil, aunque a veces más tarde",
+        "Que está reñido con la inteligencia, ya que no pueden darse alumnos superdotados con TDAH",
+        "Que el diagnóstico debe hacerlo un equipo multidisciplinar"
+      ],
+      "correcta": 2,
+      "explicacion": "Inteligencia y TDAH son variables independientes: hay alumnos con discapacidad intelectual y superdotados con TDAH.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-083",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Los síntomas del TDAH se asocian con la falta de maduración de:",
+      "opciones": [
+        "El cerebelo, responsable de la coordinación motora",
+        "El hipocampo, relacionado con la memoria a largo plazo",
+        "El tronco encefálico, implicado en funciones vitales",
+        "El córtex prefrontal, la última parte del cerebro en madurar"
+      ],
+      "correcta": 3,
+      "explicacion": "Es un trastorno de origen psicobiológico y genético que afecta a la corteza cerebral.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-084",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "¿Qué adaptación de la evaluación se propone para el alumnado con TDAH?",
+      "opciones": [
+        "Eliminar toda evaluación escrita de forma permanente",
+        "Realizarla de forma oral mientras se le entrena para hacerla por escrito, o darle más tiempo",
+        "Aplicar las mismas condiciones que al resto para evitar favoritismos",
+        "Reducir el número de preguntas penalizando las respuestas incompletas"
+      ],
+      "correcta": 1,
+      "explicacion": "Entre las adaptaciones metodológicas se incluye adaptar la evaluación, p. ej., oral y con más tiempo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-085",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Ante el comportamiento impulsivo de un alumno con TDAH en clase, el tema aconseja:",
+      "opciones": [
+        "Confrontarlo ante el grupo para que sirva de ejemplo",
+        "Evitar la confrontación directa en clase y mantener después una charla tranquila, reforzando sus conductas positivas",
+        "Ignorar siempre su conducta, ya que es fruto del trastorno",
+        "Aplicar de inmediato el protocolo de castigos del centro sin excepciones"
+      ],
+      "correcta": 1,
+      "explicacion": "Se trata de amortiguar el impacto de la impulsividad, sin ser ni permisivos ni severos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-086",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "¿Qué nivel de gravedad del TEA presenta generalmente el alumnado que llega a las aulas de Secundaria?",
+      "opciones": [
+        "El nivel II, de apoyo sustancial",
+        "El nivel III, de apoyo muy sustancial",
+        "Cualquier nivel por igual, sin predominio",
+        "El nivel I, el de menor necesidad de apoyo externo"
+      ],
+      "correcta": 3,
+      "explicacion": "Según el tema, generalmente llegan a Secundaria quienes presentan un nivel I.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-087",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Para anticipar un cambio de rutina a un alumno con TEA, el tema propone:",
+      "opciones": [
+        "Mantener el cambio en secreto para evitar que se angustie con antelación",
+        "Introducir el cambio sin aviso para que se acostumbre a la flexibilidad",
+        "Hablarle de antemano o utilizar pictogramas que indiquen qué va a suceder de forma diferente",
+        "Aplicar el cambio solo cuando el alumno lo pida expresamente"
+      ],
+      "correcta": 2,
+      "explicacion": "La clase debe ser estructurada y predecible, anticipando los cambios.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-088",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "¿Por qué conviene evitar que haya varios estímulos simultáneos en el aula con alumnado TEA?",
+      "opciones": [
+        "Porque el alumnado TEA carece de capacidad de atención de forma general",
+        "Porque los estímulos múltiples impiden la motivación por las tareas",
+        "Porque puede tener sensibilidad sensorial y sufrir una crisis de angustia con consecuencias conductuales",
+        "Porque los demás alumnos se distraen más con ellos"
+      ],
+      "correcta": 2,
+      "explicacion": "El tema señala la sensibilidad sensorial como motivo para reducir estímulos concurrentes.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-089",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Respecto a la relación entre dislexia e inteligencia, el tema afirma que:",
+      "opciones": [
+        "No se relaciona con la inteligencia general y puede darse en alumnado con altas capacidades",
+        "Siempre se acompaña de discapacidad intelectual leve",
+        "Aparece únicamente en alumnado con bajo rendimiento académico",
+        "Desaparece cuando el cociente intelectual es superior a la media"
+      ],
+      "correcta": 0,
+      "explicacion": "La dislexia es una dificultad neuropsicológica independiente de la inteligencia general.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-090",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "¿Qué diferencia el tema entre dislexia del desarrollo y dislexia adquirida?",
+      "opciones": [
+        "La del desarrollo existe desde el nacimiento y la adquirida aparece tras un daño cerebral, incluso cuando ya se sabía leer",
+        "La del desarrollo aparece tras un daño cerebral y la adquirida es genética",
+        "La del desarrollo solo afecta a la escritura y la adquirida a la lectura",
+        "No existe diferencia: ambas son del desarrollo y de causa genética"
+      ],
+      "correcta": 0,
+      "explicacion": "La dislexia puede ser del desarrollo (desde el nacimiento) o adquirida (tras un daño cerebral).",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-091",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "¿Qué estrategia ante un alumno con dislexia propone el tema para que gane confianza y experimente éxito?",
+      "opciones": [
+        "Introducir modificaciones, como permitirle enunciar oralmente un trabajo mientras el grupo lo entrega por escrito",
+        "Exigirle realizar siempre las pruebas por escrito para entrenar su lectura",
+        "Evitar que lea en público en cualquier circunstancia",
+        "Reducir el contenido curricular de forma permanente"
+      ],
+      "correcta": 0,
+      "explicacion": "Se aconseja enunciar oralmente ejercicios y exámenes y ofrecer vías orales, de vídeo o pódcast.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-092",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "En adolescentes con depresión, lo que en adultos se denomina anhedonia puede manifestarse como:",
+      "opciones": [
+        "Aburrimiento o 'pasotismo'",
+        "Preocupación excesiva por la imagen corporal",
+        "Irritabilidad y ira hacia los seres cercanos",
+        "Hiperactividad y verbalización excesiva"
+      ],
+      "correcta": 0,
+      "explicacion": "La anhedonia adolescente aparece como aburrimiento; la preocupación por la imagen corporal sustituye a los sentimientos de inutilidad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-093",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Ante la expresión de ideas de suicidio o malestar profundo por parte de un alumno, el tema destaca la importancia de:",
+      "opciones": [
+        "Quitar importancia a sus comentarios para no reforzarlos",
+        "Evitar hablar del tema y esperar a que sea el alumno quien lo plantee",
+        "Mostrarse cercano, apoyarlo y no desdramatizar sus ideas o su malestar",
+        "Resolver la situación sin informar a la familia ni al centro"
+      ],
+      "correcta": 2,
+      "explicacion": "No desdramatizar las ideas suicidas es crucial en el trato con el alumnado.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-094",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Respecto a la ansiedad no ajustada, ¿qué estrategia sugiere el tema para el aula?",
+      "opciones": [
+        "Evitar las presentaciones orales para eliminar la fuente de ansiedad",
+        "Ignorar los síntomas para no reforzar la conducta",
+        "Instaurar momentos de calma y relajación, y validar las emociones del alumno",
+        "Aumentar la exigencia para que desarrolle tolerancia a la presión"
+      ],
+      "correcta": 2,
+      "explicacion": "Se recomiendan espacios de relajación, educación en regulación emocional y asertividad, y validación de emociones.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-095",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "¿Con qué problemas se relaciona el perfeccionismo según el tema (Rice, 2007)?",
+      "opciones": [
+        "Con altas capacidades y mejor rendimiento en todos los casos",
+        "Con TDAH y dislexia exclusivamente",
+        "Con una autoestima elevada y estable",
+        "Con ansiedad, depresión y trastornos de la conducta alimentaria"
+      ],
+      "correcta": 3,
+      "explicacion": "El perfeccionismo se relaciona con ansiedad, depresión y TCA, por lo que hay que detectarlo y coordinarse con la familia y orientación.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-096",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Además de la obsesión por el cuerpo, los TCA se acompañan de:",
+      "opciones": [
+        "Una percepción siempre correcta del propio cuerpo",
+        "Distorsiones sobre la silueta o el peso y restricciones alimentarias inadecuadas, con posibles purgas",
+        "Exclusivamente trastornos de la atención",
+        "Un aumento del interés por la dieta sin consecuencias físicas"
+      ],
+      "correcta": 1,
+      "explicacion": "El tema destaca la distorsión de la autopercepción, las restricciones y las purgas (vómito, laxantes, ejercicio excesivo).",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-097",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "¿Qué aproximación aconseja el tema ante los TCA en el centro educativo?",
+      "opciones": [
+        "Una aproximación interdisciplinar desde distintas asignaturas y la tutoría, junto con familias y orientación",
+        "Abordarlos únicamente desde la asignatura de ciencias",
+        "Dejar su gestión exclusivamente a la familia",
+        "Tratarlos solo mediante educación nutricional en la tutoría"
+      ],
+      "correcta": 0,
+      "explicacion": "En ciencias se enseña la dieta ideal, pero no se aborda el hambre emocional; por eso se aconseja un abordaje interdisciplinar.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-098",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Ante conductas disruptivas de gravedad moderada, el tema propone:",
+      "opciones": [
+        "Emplear señales no verbales y acercarse al alumno",
+        "Posponer siempre la conversación sin imponer consecuencias",
+        "Retirar una actividad deseada, aislar al alumno (time-out) o utilizar un mediador",
+        "Ignorar la conducta hasta que se extinga sola"
+      ],
+      "correcta": 2,
+      "explicacion": "Las señales no verbales y la redirección corresponden a gravedad menor; el time-out, la retirada de actividades y el mediador, a la moderada.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-099",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Ante una actitud desafiante u hostilidad hacia el profesorado, es adecuado:",
+      "opciones": [
+        "Ignorarla esperando que se solucione sola",
+        "No ignorarla, evitar la lucha de poder posponiendo la resolución y tratarla después en privado, sancionando la conducta",
+        "Discutirla de inmediato delante del grupo para mantener la autoridad",
+        "Evitar cualquier sanción para no deteriorar la relación"
+      ],
+      "correcta": 1,
+      "explicacion": "Debe actuarse con contundencia pero evitando entrar en una lucha de poder.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-100",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "¿Qué estrategia ineficaz utiliza el alumnado de bajo rendimiento que protege su autoestima?",
+      "opciones": [
+        "Pedir ayuda al profesor ante las primeras dificultades",
+        "Establecer metas inalcanzables o procrastinar para atribuir el fracaso a factores distintos de su capacidad",
+        "Fijar objetivos específicos, próximos y desafiantes",
+        "Estudiar de forma constante para evitar el fracaso"
+      ],
+      "correcta": 1,
+      "explicacion": "Estos alumnos evitan el fracaso para proteger su autoestima: metas imposibles o dejar el estudio para el último momento.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-101",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "¿Qué se recomienda para ayudar al alumnado que procrastina?",
+      "opciones": [
+        "Aumentar la carga de tareas para que aprenda a priorizar",
+        "Retirar las fechas de entrega para reducir la presión",
+        "Comparar su rendimiento con el de sus compañeros",
+        "Que reconozca el problema, identifique sus valores y metas, gestione mejor su tiempo y divida las tareas en partes más pequeñas"
+      ],
+      "correcta": 3,
+      "explicacion": "Esas son las pautas del tema para el alumnado que procrastina.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-102",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Para mejorar la autoeficacia del alumnado de bajo rendimiento, se aconseja enseñarle a:",
+      "opciones": [
+        "Fijar únicamente metas a muy largo plazo y generales",
+        "Evitar tareas difíciles hasta que mejoren sus notas",
+        "Compararse con los mejores de la clase para motivarse",
+        "Establecer objetivos específicos, próximos y desafiantes, y esforzarse para comprobar que puede alcanzarlos"
+      ],
+      "correcta": 3,
+      "explicacion": "Observar que se alcanzan los objetivos mejora la percepción de autoeficacia.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-103",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "Siguiendo el modelo de Renzulli, ¿cuáles son los rasgos que caracterizan a los adolescentes con altas capacidades?",
+      "opciones": [
+        "Alto cociente intelectual, buen rendimiento académico y sociabilidad elevada",
+        "Capacidad intelectual superior a la media, gran capacidad de trabajo y altos niveles de creatividad",
+        "Perfeccionismo, ansiedad y baja autoestima",
+        "Capacidad intelectual media, perseverancia y alta sensibilidad social"
+      ],
+      "correcta": 1,
+      "explicacion": "Martín Lobo (2004), siguiendo a Renzulli, destaca esos tres rasgos, sin limitarse a la puntuación de un test.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-104",
+      "tema": 2,
+      "tema_titulo": "Diversidad del desarrollo",
+      "enunciado": "¿Qué se entiende por disincronía en el alumnado con altas capacidades?",
+      "opciones": [
+        "Diferencias de maduración entre distintas facetas de la persona, o entre sus necesidades y el entorno",
+        "Una desmotivación crónica hacia las tareas escolares",
+        "Una dificultad específica en la lectura y la escritura",
+        "La imposibilidad de trabajar de forma cooperativa"
+      ],
+      "correcta": 0,
+      "explicacion": "Terrassier señala disincronías entre capacidad intelectual y afectivo-social, psicomotriz, o entre necesidades intelectuales y entorno.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-105",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según Reinert (1976), el estilo de aprendizaje se define como:",
+      "opciones": [
+        "La aptitud o talento para el que un aprendiz se encuentra mejor 'preconfigurado' a la hora de recibir y manejar la información",
+        "El conjunto de técnicas de estudio que el profesor enseña al alumnado",
+        "El nivel de motivación hacia una materia concreta",
+        "La inteligencia general medida por pruebas estandarizadas"
+      ],
+      "correcta": 0,
+      "explicacion": "Reinert fue uno de los primeros autores en definir el estilo de aprendizaje en estos términos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-106",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según Alonso, Gallego y Honey, los estilos de aprendizaje de Honey y Mumford:",
+      "opciones": [
+        "Son independientes de otras condiciones como la inteligencia o la motivación, y generalmente no se dan en estado puro",
+        "Dependen directamente del cociente intelectual del alumno",
+        "Son totalmente inmutables y no pueden mejorarse",
+        "Son excluyentes: cada alumno tiene solo uno"
+      ],
+      "correcta": 0,
+      "explicacion": "No hay estilos puros, sino combinaciones; son relativamente estables pero mejorables con esfuerzo y técnicas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-107",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según Honey y Mumford, ¿qué estilo describe a quien se caracteriza por ser experimentador, práctico, directo y por actuar rápidamente con seguridad?",
+      "opciones": [
+        "Activo",
+        "Pragmático",
+        "Reflexivo",
+        "Teórico"
+      ],
+      "correcta": 1,
+      "explicacion": "Los pragmáticos descubren el aspecto positivo de las ideas nuevas y las ponen en práctica rápidamente.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-108",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Un alumno tiende a buscar altas calificaciones y a destacar, con un aprendizaje superficial 'organizado'. ¿Qué enfoque de aprendizaje presenta?",
+      "opciones": [
+        "Profundo",
+        "Estratégico",
+        "Reflexivo",
+        "Superficial puro"
+      ],
+      "correcta": 1,
+      "explicacion": "El aprendizaje estratégico busca obtener calificaciones altas y destacar; es un aprendizaje superficial organizado.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-109",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según la Tabla 3, ¿cuándo les resulta más difícil aprender a los alumnos de estilo teórico?",
+      "opciones": [
+        "Cuando tienen que trabajar solos",
+        "Cuando se les proponen actividades que implican ambigüedad e incertidumbre o actúan sin fundamento teórico",
+        "Cuando se les apresura de una actividad a otra",
+        "Cuando lo que aprenden no se relaciona con sus necesidades inmediatas"
+      ],
+      "correcta": 1,
+      "explicacion": "A los teóricos les cuesta la ambigüedad, el énfasis en las emociones y actuar sin fundamento teórico.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-110",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según la Tabla 3, ¿cuándo les resulta más difícil aprender a los alumnos de estilo pragmático?",
+      "opciones": [
+        "Cuando lo que aprenden no se relaciona con la realidad ni con sus necesidades inmediatas",
+        "Cuando tienen que asumir un papel pasivo",
+        "Cuando se les fuerza a ser el centro de atención",
+        "Cuando tienen que asimilar y analizar datos sin poder preguntar"
+      ],
+      "correcta": 0,
+      "explicacion": "Los pragmáticos necesitan finalidad aparente y relación con la realidad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-111",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según la Tabla 3, ¿qué situación dificulta el aprendizaje del alumno de estilo activo?",
+      "opciones": [
+        "Actuar sin poder planificar previamente",
+        "Tratar situaciones que enfatizan las emociones",
+        "Realizar actividades sin una finalidad aparente",
+        "Tener que adoptar un papel pasivo, asimilar e interpretar datos o trabajar solo"
+      ],
+      "correcta": 3,
+      "explicacion": "A los activos les cuesta el papel pasivo, el análisis de datos y el trabajo en solitario.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-112",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "En el modelo VAK, ¿qué caracteriza al alumno de sistema representacional visual?",
+      "opciones": [
+        "Piensa con imágenes, habla y escribe rápidamente y necesita mantener contacto visual",
+        "Piensa de forma ordenada y secuencial y hace una cosa cada vez",
+        "Necesita contacto físico y piensa de acuerdo con lo que siente",
+        "Elige palabras precisas y necesita feedback oral"
+      ],
+      "correcta": 0,
+      "explicacion": "Según Díaz (2012), los visuales piensan con imágenes y pueden hacer varias cosas a la vez.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-113",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según el ejemplo del tema, ¿qué requerirá un alumno cuyo sistema de representación dominante es el kinestésico?",
+      "opciones": [
+        "Instrucciones verbales",
+        "Imágenes o gráficos",
+        "Movimiento, experiencias que movilicen sus emociones y contacto",
+        "Textos escritos y esquemas lógicos"
+      ],
+      "correcta": 2,
+      "explicacion": "Auditivo: instrucciones verbales; visual: imágenes o gráficos; kinestésico: movimiento, emociones y contacto.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-114",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según Martínez-Geijo (2007), los estilos de enseñanza son:",
+      "opciones": [
+        "Categorías de comportamientos de enseñanza que el docente muestra habitualmente, fundamentadas en actitudes personales y no dependientes del contexto",
+        "Modelos de evaluación obligatorios fijados por el centro educativo",
+        "Métodos didácticos concretos como el aprendizaje cooperativo",
+        "Rasgos que el docente debe modificar en función del alumnado"
+      ],
+      "correcta": 0,
+      "explicacion": "Pueden aumentar o aminorar los desajustes entre enseñanza y aprendizaje.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-115",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "¿Qué se considera signo de madurez, experiencia y buena práctica docente respecto al estilo de enseñanza?",
+      "opciones": [
+        "Mantener siempre el mismo estilo para dar coherencia al grupo",
+        "El uso consciente de un estilo diferente en función de la situación educativa concreta",
+        "Adoptar el estilo que coincide con el del alumno más numeroso",
+        "Evitar cualquier cambio de estilo a lo largo del curso"
+      ],
+      "correcta": 1,
+      "explicacion": "El estilo de enseñanza es una preferencia, no una limitación estricta.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-116",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "¿En qué parte del planteamiento de Alonso, Gallego y Honey se basa la derivación de los estilos de enseñanza?",
+      "opciones": [
+        "En que el estilo de enseñanza se determina por la edad del alumnado",
+        "En que el estilo de enseñanza depende solo de la materia impartida",
+        "En que el estilo de enseñanza se elige tras un test de personalidad del grupo",
+        "En que el profesorado desarrolla su estilo de enseñanza a partir de su propio estilo de aprendizaje como alumno"
+      ],
+      "correcta": 3,
+      "explicacion": "Los cuatro estilos de enseñanza derivan de los cuatro estilos de aprendizaje de Honey y Mumford.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-117",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Un profesor planifica al detalle, avisa con antelación de los exámenes, hace pocos ejercicios pero muy elaborados y solo cambia de actividad si ha analizado completamente la anterior. ¿Qué estilo de enseñanza muestra?",
+      "opciones": [
+        "Abierto",
+        "Formal",
+        "Estructurado",
+        "Funcional"
+      ],
+      "correcta": 1,
+      "explicacion": "El estilo formal favorece el aprendizaje reflexivo, con profundidad, paciencia y sin presión de tiempo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-118",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "¿Qué caracteriza al profesor con estilo de enseñanza estructurado?",
+      "opciones": [
+        "Improvisa con frecuencia y cambia constantemente de actividades",
+        "Sustituye las explicaciones teóricas por actividades prácticas",
+        "Evita que el alumnado cuestione lo que sucede en clase",
+        "Presenta los contenidos de forma lógica y ordenada, con explicaciones sin contradicciones, clima ordenado y mínima improvisación"
+      ],
+      "correcta": 3,
+      "explicacion": "El estilo estructurado favorece el aprendizaje teórico y fomenta la lógica y la expresión sin ambigüedades.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-119",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según Santrock (2012), ¿cuál de las siguientes estrategias fomenta la autodeterminación y la elección del alumnado?",
+      "opciones": [
+        "Asignar los temas para evitar discrepancias entre grupos",
+        "Permitir que elijan el tema de un trabajo o la forma de presentarlo, y explicarles por qué es importante la actividad",
+        "Evitar explicar el motivo de las actividades para ahorrar tiempo",
+        "Controlar el aula impidiendo cualquier elección personal"
+      ],
+      "correcta": 1,
+      "explicacion": "El alumnado se motiva intrínsecamente más cuando puede elegir y asumir responsabilidad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-120",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Para que el alumno se autorresponsabilice de su aprendizaje, Perry, Turner y Meyer (2006) destacan la importancia de:",
+      "opciones": [
+        "Premios materiales por cada tarea realizada",
+        "Una estructura rígida de tareas fijadas por el profesor",
+        "Contextos de aprendizaje coherentes con situaciones de la vida real ligadas a los intereses del alumnado",
+        "Evaluaciones frecuentes de memorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La autorresponsabilidad es fuente de motivación intrínseca y requiere contextos coherentes con sus intereses.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-121",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según la Tabla 6 (Brophy), ¿qué ocurre cuando el desafío percibido es alto y la habilidad percibida es baja?",
+      "opciones": [
+        "Apatía",
+        "Aburrimiento",
+        "Afluencia (flow)",
+        "Ansiedad"
+      ],
+      "correcta": 3,
+      "explicacion": "Desafío bajo y habilidad baja: apatía; desafío bajo y habilidad alta: aburrimiento; desafío alto y habilidad alta: flow.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-122",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según Schunk (2008), ¿en qué condición los premios pueden potenciar la motivación intrínseca?",
+      "opciones": [
+        "Cuando se otorgan dando información sobre las capacidades o competencias del alumno",
+        "Cuando se entregan por la mera participación",
+        "Cuando se entregan siempre y de forma inmediata",
+        "Cuando sustituyen a la retroalimentación del profesor"
+      ],
+      "correcta": 0,
+      "explicacion": "El premio informativo sobre la competencia refuerza la motivación intrínseca.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-123",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según Stipek (2002), ¿qué tipo de crítica o castigo puede socavar la motivación intrínseca?",
+      "opciones": [
+        "El que se realiza en privado y con explicaciones",
+        "El que se centra en la conducta y no en la persona",
+        "El que se aplica de forma inmediata a toda la clase",
+        "El que transmite información sobre incompetencia, sobre todo en alumnado que duda de su capacidad"
+      ],
+      "correcta": 3,
+      "explicacion": "Las críticas que comunican incompetencia dañan especialmente a quien duda de su competencia.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-124",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según Bandura (citado en Santrock, 2012), la autoeficacia es:",
+      "opciones": [
+        "La motivación para obtener recompensas externas",
+        "El conjunto de estrategias de estudio que el alumno domina",
+        "La valoración global que cada persona hace de sí misma",
+        "La creencia de que se puede dominar una situación y obtener resultados positivos"
+      ],
+      "correcta": 3,
+      "explicacion": "Un alumno con autoeficacia alta se esfuerza más en las tareas difíciles.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-125",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "¿Cuál de las siguientes estrategias para fomentar la autoeficacia aparece en la Tabla 7?",
+      "opciones": [
+        "Otorgar premios a todo el alumnado por participar para no desmotivar",
+        "Establecer solo objetivos a largo plazo",
+        "Tener en cuenta la competencia en los premios, sin otorgarlos solo por participar",
+        "Evitar dar retroalimentación sobre las estrategias de aprendizaje"
+      ],
+      "correcta": 2,
+      "explicacion": "También se aconseja guiar en el establecimiento de objetivos, dar feedback sobre estrategias y apoyar al alumno.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-126",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "¿Qué se ha hallado respecto a la motivación intrínseca a lo largo de la escolaridad (Eccles, 2007)?",
+      "opciones": [
+        "Aumenta de forma sostenida con los cursos",
+        "Se mantiene estable porque depende solo de factores genéticos",
+        "Tiende a disminuir, y se ha explicado por el tipo de evaluación y la impersonalidad de la Secundaria",
+        "Solo disminuye en alumnado con bajo rendimiento"
+      ],
+      "correcta": 2,
+      "explicacion": "Se destaca que debería aumentar con la madurez, pero la investigación halla un descenso.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-127",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "¿Qué variables del docente favorecen un enfoque de aprendizaje profundo en el alumnado?",
+      "opciones": [
+        "Actuar como mero transmisor de contenidos y evaluar la memorización",
+        "Evitar la interacción entre estudiantes para no distraerlos",
+        "Actuar como facilitador y guía, dar retroalimentación positiva, establecer metas realistas, propiciar la interacción y evaluar niveles cognitivos altos",
+        "Fijar metas muy exigentes para motivar la competencia"
+      ],
+      "correcta": 2,
+      "explicacion": "Estas variables se citan en Behar Gutiérrez (2013) y Fasce (2007).",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-128",
+      "tema": 3,
+      "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+      "enunciado": "Según la Tabla 2, ¿en qué situación aprenden mejor los alumnos de estilo teórico?",
+      "opciones": [
+        "Cuando realizan actividades cortas de resultado inmediato",
+        "Cuando pueden adoptar la postura del observador y pensar antes de actuar",
+        "A partir de modelos, teorías y sistemas con ideas y conceptos que presenten un desafío, y cuando pueden preguntar e indagar",
+        "Cuando ven a otros hacer algo y pueden practicarlo de inmediato"
+      ],
+      "correcta": 2,
+      "explicacion": "Los teóricos buscan estructura, objetivos claros y oportunidades de preguntar.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-129",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "Sternberg y Gardner se enmarcan en las teorías sistémicas de carácter integrador porque:",
+      "opciones": [
+        "Defienden que la inteligencia es un factor general (g) heredado",
+        "Conciben la inteligencia como un concepto no unitario y tienen en cuenta el contexto además del individuo",
+        "Reducen la inteligencia al cociente intelectual",
+        "Niegan la influencia del ambiente en la inteligencia"
+      ],
+      "correcta": 1,
+      "explicacion": "Ambos formularon teorías en las que la inteligencia no es unitaria y se considera el contexto.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-130",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Qué definición de inteligencia comparten hoy diversos autores, según el tema?",
+      "opciones": [
+        "La velocidad con la que se resuelven tests de razonamiento",
+        "El conjunto de conocimientos adquiridos en la escuela",
+        "Una estructura fija e inmodificable determinada genéticamente",
+        "La capacidad para adaptarse y aprender de la experiencia o para resolver problemas del entorno"
+      ],
+      "correcta": 3,
+      "explicacion": "Sternberg la entiende como adaptación y aprendizaje de la experiencia, y Gardner como resolución de problemas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-131",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Cómo se denomina la zona de desarrollo próximo en Vygotsky?",
+      "opciones": [
+        "La diferencia entre lo que el alumno puede hacer solo y lo que puede hacer con ayuda de otras personas",
+        "La zona de conocimientos que el alumno domina por completo",
+        "El ámbito de contenidos que el alumno ha automatizado",
+        "El nivel de madurez biológica necesario para aprender"
+      ],
+      "correcta": 0,
+      "explicacion": "La actividad interpersonal profesor-alumno y alumno-alumno es lo que Vygotsky denominó ZDP.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-132",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "En la teoría triárquica, ¿qué verbos se asocian a la inteligencia práctica o contextual?",
+      "opciones": [
+        "Analizar, inferir, comparar",
+        "Aplicar, usar y utilizar",
+        "Crear, inventar, diseñar",
+        "Memorizar, repetir, recordar"
+      ],
+      "correcta": 1,
+      "explicacion": "La inteligencia práctica se relaciona con el mundo externo y con cómo se desenvuelve la inteligencia ante una situación real.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-133",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Qué verbos se asocian a la inteligencia analítica o componencial de Sternberg?",
+      "opciones": [
+        "Aplicar, usar y utilizar",
+        "Analizar, inferir, comparar, justificar y relacionar",
+        "Crear, inventar y diseñar",
+        "Observar, experimentar y concluir"
+      ],
+      "correcta": 1,
+      "explicacion": "Se relaciona con el mundo interno de la persona y sus componentes de procesamiento.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-134",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Cuáles son los subcomponentes de la inteligencia creativa o experiencial de Sternberg?",
+      "opciones": [
+        "La habilidad para analizar y comparar procesos internos",
+        "La habilidad para adaptarse a contextos favorables y adversos",
+        "La habilidad para expresar emociones y gestionarlas",
+        "La habilidad para enfrentarse a la novedad y la habilidad para automatizar lo aprendido"
+      ],
+      "correcta": 3,
+      "explicacion": "Algunas tareas inicialmente nuevas pueden pasar a automatizarse con la experiencia.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-135",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "Según Sternberg (2002), enseñar en las tres inteligencias (analítica, práctica y creativa) supone:",
+      "opciones": [
+        "Priorizar la inteligencia analítica sobre las demás",
+        "Evaluar al alumnado únicamente mediante tests de CI",
+        "Educar para una inteligencia exitosa",
+        "Renunciar a la individualización de la enseñanza"
+      ],
+      "correcta": 2,
+      "explicacion": "Las tres inteligencias trabajan en conjunto, sin jerarquía.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-136",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "Según la teoría triárquica, factores como la motivación y los déficits emocionales:",
+      "opciones": [
+        "Tienen el poder de favorecer o disminuir la inteligencia",
+        "No guardan relación con la inteligencia",
+        "Solo influyen en la inteligencia práctica",
+        "Influyen únicamente en la inteligencia de las personas con discapacidad"
+      ],
+      "correcta": 0,
+      "explicacion": "Esta relación fue constatada posteriormente por la neurociencia.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-137",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "Según Gardner, las inteligencias múltiples:",
+      "opciones": [
+        "Son dependientes de un factor general único",
+        "Son independientes entre sí y cada alumno posee una configuración propia que puede mejorar o paralizarse según el ambiente y la educación",
+        "Se fijan al nacer y no cambian con la educación",
+        "Se reducen a la lingüística y la lógico-matemática"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada alumno tendrá una puntuación en cada inteligencia, con una configuración distintiva.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-138",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "Según Gardner (2016), ¿cómo debe entenderse la relación entre inteligencia y ámbito de desarrollo?",
+      "opciones": [
+        "Cada ámbito depende de una sola inteligencia",
+        "Inteligencia y ámbito son sinónimos",
+        "Los ámbitos solo implican la inteligencia lingüística y la lógica",
+        "En cada ámbito (p. ej., la interpretación musical) suelen intervenir varias inteligencias"
+      ],
+      "correcta": 3,
+      "explicacion": "Para interpretar música se necesitan la inteligencia musical, la corporal-cinestésica, etc.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-139",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Cuál de estas inteligencias de Gardner se encuentra aún en investigación según el tema?",
+      "opciones": [
+        "La naturalista",
+        "La interpersonal",
+        "La espacial",
+        "La existencial"
+      ],
+      "correcta": 3,
+      "explicacion": "La inteligencia existencial refiere a la captación y reflexión sobre cuestiones fundamentales de la existencia.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-140",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Cuál de las siguientes es una evidencia con la que Gardner diferencia los tipos de inteligencia?",
+      "opciones": [
+        "La pérdida de cada inteligencia se relaciona con una lesión cerebral distinta",
+        "Todas las inteligencias se evalúan con un mismo test de respuestas cortas",
+        "Todas las inteligencias se localizan en la misma zona cerebral",
+        "Las inteligencias dependen exclusivamente del aprendizaje escolar"
+      ],
+      "correcta": 0,
+      "explicacion": "Entre las evidencias están las lesiones cerebrales, las poblaciones atípicas y la historia de desarrollo individual.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-141",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Por qué Gardner califica al sistema educativo de 'half-brained'?",
+      "opciones": [
+        "Porque solo atiende al hemisferio derecho del cerebro",
+        "Porque ignora la inteligencia emocional",
+        "Porque se potencian prácticamente solo las inteligencias lingüística y lógica, sin considerar otras formas de representación mental",
+        "Porque se centra en el pensamiento creativo"
+      ],
+      "correcta": 2,
+      "explicacion": "Propone alternativas flexibles e innovadoras, como el Proyecto Zero.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-142",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Qué afirma el tema sobre la inteligencia emocional (IE) y el rendimiento?",
+      "opciones": [
+        "La IE no tiene relación con el rendimiento académico",
+        "La IE es un rasgo innato que no puede entrenarse en la adolescencia",
+        "Ser inteligente cognitivamente no garantiza el éxito; la IE es un predictor eficaz del rendimiento académico y puede entrenarse",
+        "La IE solo es relevante en el ámbito laboral"
+      ],
+      "correcta": 2,
+      "explicacion": "Los programas de educación emocional mejoran la conducta y el aprendizaje.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-143",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Qué característica del pensamiento formal consiste en proponer hipótesis, deducir sus consecuencias y contrastarlas con la realidad?",
+      "opciones": [
+        "El carácter proposicional",
+        "El carácter hipotético-deductivo",
+        "La naturaleza combinatoria",
+        "La lógica concreta"
+      ],
+      "correcta": 1,
+      "explicacion": "En el estadio formal pueden descartarse mentalmente hipótesis y comprobar los resultados.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-144",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Qué significa que el pensamiento formal tenga 'carácter proposicional'?",
+      "opciones": [
+        "Que el pensamiento se limita a objetos concretos e inmediatos",
+        "Que los puntos de partida del pensamiento son enunciados verbales (proposiciones) y no solo objetos reales",
+        "Que se utilizan todas las combinaciones posibles de las variables",
+        "Que el pensamiento está regulado por la autoridad adulta"
+      ],
+      "correcta": 1,
+      "explicacion": "Esto permite utilizar operaciones lógicas como la conjunción, la disyunción y el condicional.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-145",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿A qué se refiere la 'naturaleza combinatoria' del pensamiento formal?",
+      "opciones": [
+        "A la capacidad de combinar objetos concretos para clasificarlos",
+        "A la mezcla de ideas propia de la fase de incubación",
+        "A la capacidad de utilizar todas las combinaciones posibles de las variables implicadas para resolver un problema",
+        "A la combinación de inteligencias según la teoría de Gardner"
+      ],
+      "correcta": 2,
+      "explicacion": "Es una de las características funcionales del pensamiento formal.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-146",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Cómo pueden afectar los problemas emocionales, como el maltrato infantil o el bullying, al pensamiento del adolescente?",
+      "opciones": [
+        "Pueden interferir en la capacidad de pensar de manera compleja, afectando a la concentración, la motivación y el rendimiento",
+        "No afectan al pensamiento formal, solo a las relaciones sociales",
+        "Aceleran la aparición del pensamiento formal",
+        "Solo afectan al rendimiento deportivo"
+      ],
+      "correcta": 0,
+      "explicacion": "Cantón y Cortés (2007) señalan que afecta al pensamiento formal, la concentración y la motivación.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-147",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Qué dos procesos interdependientes destaca la perspectiva de Vygotsky?",
+      "opciones": [
+        "La asimilación y la acomodación",
+        "La percepción y la memoria",
+        "El aprendizaje por ensayo-error y el refuerzo",
+        "El papel mediador de otras personas y la internalización posterior que realiza el alumno de forma individual"
+      ],
+      "correcta": 3,
+      "explicacion": "Se forma un ciclo constante entre la mediación social y la internalización.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-148",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "Según Sternberg (2010), ¿qué factores promueven el hábito de la creatividad en el aula?",
+      "opciones": [
+        "Reducir la libertad de elección y premiar la uniformidad",
+        "Corregir únicamente los errores sin valorar las ideas originales",
+        "Dar oportunidades para ser creativos, alentar al alumnado cuando las aprovecha y recompensar el pensamiento creativo",
+        "Reservar la creatividad para los alumnos con altas capacidades"
+      ],
+      "correcta": 2,
+      "explicacion": "Se necesitan los tres para establecer el hábito creativo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-149",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "¿Qué factor del pensamiento creativo se potencia, según el ejemplo del tema, mediante la lluvia de ideas?",
+      "opciones": [
+        "La fluidez, es decir, la capacidad para producir muchas ideas",
+        "La sensibilidad hacia los problemas",
+        "La flexibilidad, o cambio de enfoque",
+        "La verificación"
+      ],
+      "correcta": 0,
+      "explicacion": "La sensibilidad se trabaja reflexionando sobre un problema y sus consecuencias; la flexibilidad, analizando ventajas y desventajas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-150",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "En el proceso creativo de Csikszentmihalyi (1996), ¿qué se produce en la fase de iluminación o insight?",
+      "opciones": [
+        "La recopilación de información sobre un tema de interés",
+        "El análisis y procesamiento con mezcla y asociaciones de ideas",
+        "La evaluación de si la idea es buena o rechazada",
+        "El 'darse cuenta' de la solución o idea creativa"
+      ],
+      "correcta": 3,
+      "explicacion": "La preparación recopila información, la incubación procesa, la iluminación revela y la verificación evalúa.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-151",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "Según Paul (1992) y Langer, ¿qué implica la 'atención reflexiva' en el pensamiento crítico?",
+      "opciones": [
+        "Evitar cuestionar las fuentes para mantener la objetividad",
+        "Centrarse en los resultados y no en el proceso",
+        "Estar alerta a la información y ser flexible cognitivamente, formulando preguntas de calidad y adoptando distintos puntos de vista",
+        "Aplicar normas intelectuales según los propios intereses"
+      ],
+      "correcta": 2,
+      "explicacion": "Langer enfatiza centrarse en el proceso más que en los resultados.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "ADP-152",
+      "tema": 4,
+      "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+      "enunciado": "Según Martín-Lobo (2006), ¿en qué se diferencia el pensador efectivo del pensador natural?",
+      "opciones": [
+        "En que desarrolla el pensamiento de forma consciente, planificando y reflexionando de forma deliberada y sistemática sobre sus habilidades",
+        "En que posee un cociente intelectual superior",
+        "En que memoriza más información",
+        "En que evita la reflexión para ganar velocidad"
+      ],
+      "correcta": 0,
+      "explicacion": "El pensador efectivo observa, reorganiza, sabe aplicar y generalizar.",
       "origen": "Banco generado"
     }
   ]
