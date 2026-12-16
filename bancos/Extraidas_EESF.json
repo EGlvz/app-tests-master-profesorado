@@ -1,0 +1,781 @@
+{
+ "asignatura": "EESF",
+ "nombre": "Educación y entorno social y familiar",
+ "version": 1,
+ "preguntas": [
+  {
+   "id": "EESF-X001",
+   "tema": 1,
+   "enunciado": "¿Cuál era una finalidad principal de la formación de escribas en las edubba de Mesopotamia?",
+   "opciones": [
+    "Preparar para intervenir en las asambleas mediante el dominio de la oratoria.",
+    "Preparar para producir e interpretar documentos administrativos, económicos y culturales.",
+    "Formar para la investigación filosófica mediante el estudio de la dialéctica.",
+    "Preparar para la vida militar mediante entrenamiento físico y supervivencia."
+   ],
+   "correcta": 1,
+   "origen": "Alumnos Preguntas_Unidades_1.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X002",
+   "tema": 1,
+   "enunciado": "¿Qué finalidad destacaba en la agogé espartana descrita en la unidad?",
+   "opciones": [
+    "La preparación para el comentario de textos y la práctica jurídica.",
+    "La formación de especialistas en escritura y administración.",
+    "La formación para la investigación matemática y la dialéctica.",
+    "La disciplina y la preparación militar al servicio de la comunidad política."
+   ],
+   "correcta": 3,
+   "origen": "Alumnos Preguntas_Unidades_1.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X003",
+   "tema": 1,
+   "enunciado": "¿Qué caracteriza al método socrático presentado en clase?",
+   "opciones": [
+    "Examinar las ideas mediante el diálogo, las preguntas y la detección de contradicciones.",
+    "Reproducir textos sin someter a examen sus afirmaciones y sus conceptos.",
+    "Priorizar la persuasión del público por encima del examen de las razones.",
+    "Adquirir destrezas profesionales mediante la práctica con un maestro de oficio."
+   ],
+   "correcta": 0,
+   "origen": "Alumnos Preguntas_Unidades_1.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X004",
+   "tema": 1,
+   "enunciado": "¿Qué disciplinas componían el trivium en la organización medieval del saber?",
+   "opciones": [
+    "Aritmética, geometría y astronomía.",
+    "Gramática, música y geometría.",
+    "Gramática, retórica y dialéctica.",
+    "Retórica, aritmética y música."
+   ],
+   "correcta": 0,
+   "origen": "Alumnos Preguntas_Unidades_1.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X005",
+   "tema": 1,
+   "enunciado": "En la lectura pedagógica de la unidad, ¿con qué ideas se relaciona educare?",
+   "opciones": [
+    "Conducir hacia fuera y desarrollar la autonomía personal.",
+    "Criar, alimentar y cuidar, con atención al acompañamiento y la transmisión.",
+    "Organizar la formación profesional de acuerdo con necesidades productivas.",
+    "Desarrollar el gobierno de la comunidad mediante el debate político."
+   ],
+   "correcta": 1,
+   "origen": "Alumnos Preguntas_Unidades_1.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X006",
+   "tema": 1,
+   "enunciado": "¿Qué finalidad educativa destaca el enfoque de Kant explicado en la unidad?",
+   "opciones": [
+    "Desarrollar el juicio y la capacidad de usar la razón con autonomía.",
+    "Transmitir normas para asegurar prioritariamente la continuidad social.",
+    "Adquirir conocimientos técnicos para atender la administración del Estado.",
+    "Interiorizar respuestas de autoridad sin examinar los motivos que las sostienen."
+   ],
+   "correcta": 0,
+   "origen": "Alumnos Preguntas_Unidades_1.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X007",
+   "tema": 1,
+   "enunciado": "¿Qué relación educativa critica Freire mediante la metáfora de la visión bancaria?",
+   "opciones": [
+    "Una relación donde el docente explica contenidos y muestra sus fundamentos.",
+    "Una relación donde la experiencia del estudiante se conecta con nuevos conocimientos.",
+    "Una relación donde docente y estudiantes dialogan para comprender la realidad.",
+    "Una relación donde el docente deposita contenidos y el estudiante se limita a recibirlos y reproducirlos."
+   ],
+   "correcta": 2,
+   "origen": "Alumnos Preguntas_Unidades_1.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X008",
+   "tema": 1,
+   "enunciado": "Una enseñanza centrada en comprender las diferencias, cooperar y gestionar desacuerdos desarrolla especialmente el pilar de…",
+   "opciones": [
+    "Aprender a conocer.",
+    "Aprender a hacer.",
+    "Aprender a vivir juntos.",
+    "Aprender a ser."
+   ],
+   "correcta": 2,
+   "origen": "Alumnos Preguntas_Unidades_1.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X009",
+   "tema": 1,
+   "enunciado": "¿Cuál de estas descripciones corresponde a la función cultural de la educación?",
+   "opciones": [
+    "Transmitir, conservar y renovar conocimientos y expresiones que una comunidad considera valiosos.",
+    "Adquirir competencias para participar en actividades productivas y profesionales.",
+    "Aprender referencias y normas para incorporarse a relaciones y contextos sociales.",
+    "Formarse para comprender asuntos públicos y ejercer una ciudadanía democrática."
+   ],
+   "correcta": 0,
+   "origen": "Alumnos Preguntas_Unidades_1.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X010",
+   "tema": 1,
+   "enunciado": "¿Qué afirmación describe adecuadamente la función económica de la educación?",
+   "opciones": [
+    "La formación de cada persona elimina las barreras de acceso al empleo.",
+    "La preparación profesional desplaza las finalidades culturales y cívicas de la educación.",
+    "Los resultados laborales pueden explicarse a partir del nivel de estudios, al margen del entorno.",
+    "La formación puede ampliar oportunidades profesionales, cuyos resultados dependen también de condiciones sociales."
+   ],
+   "correcta": 3,
+   "origen": "Alumnos Preguntas_Unidades_1.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X011",
+   "tema": 2,
+   "enunciado": "¿Cuál es el nombre de las familias centradas en mujeres (madres, abuelas) como figuras de autoridad y sustento económico?",
+   "opciones": [
+    "Familias multirresidenciales o compuestas.",
+    "Familias matrifocales.",
+    "Familia tradicional.",
+    "Familia trasnacional."
+   ],
+   "correcta": 1,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X012",
+   "tema": 1,
+   "enunciado": "Según la teoría ecológica del desarrollo humano de Urie Bronfenbrenner, ¿cómo influye el entorno en el desarrollo de una persona?",
+   "opciones": [
+    "El desarrollo depende principalmente de las características individuales y biológicas de cada persona, independientemente de su entorno.",
+    "El desarrollo está condicionado por la interacción entre el isomorfismo y el etnocentrismo; sin embargo, estas dimensiones dependen siempre de aspectos culturales y biológicos.",
+    "El desarrollo está condicionado por la interacción entre la persona y los diferentes sistemas ambientales en los que participa, desde los contextos más cercanos hasta los más amplios.",
+    "El desarrollo depende fundamentalmente de la influencia de la escuela y de las experiencias educativas formales."
+   ],
+   "correcta": 2,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X013",
+   "tema": 3,
+   "enunciado": "Dentro del concepto de institución, la arquitectura organizacional se refiere a:",
+   "opciones": [
+    "Que las instituciones tienen una existencia prolongada en el tiempo.",
+    "Que las instituciones cuentan con roles, funciones y jerarquías bien definidas que les dan forma.",
+    "Que las instituciones son reconocidas y aceptadas por la comunidad, lo que les otorga autoridad.",
+    "Que las instituciones orientan y regulan las acciones tanto individuales, como colectivas, promoviendo la cohesión social."
+   ],
+   "correcta": 1,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X014",
+   "tema": 3,
+   "enunciado": "¿Cómo entiende el neoinstitucionalismo las instituciones?",
+   "opciones": [
+    "Construyen significados, identidades y valores.",
+    "Contribuyen a la diversidad de las estructuras familiares",
+    "Son acuerdos temporales entre los miembros de una sociedad.",
+    "Son todos aquellos espacios que se rigen por los principios y valores del confucianismo."
+   ],
+   "correcta": 0,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X015",
+   "tema": 1,
+   "enunciado": "Durante la adolescencia, algunos jóvenes siguen diariamente a determinados influencers y sienten que mantienen una relación cercana con ellos, aunque nunca hayan tenido contacto directo. ¿Cómo se denominan este tipo de vínculos?",
+   "opciones": [
+    "Relaciones de pertenencia.",
+    "Relaciones interpersonales de socialización primaria.",
+    "Relaciones parasociales.",
+    "Relaciones de amistad."
+   ],
+   "correcta": 2,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X016",
+   "tema": 2,
+   "enunciado": "En un aula conviven alumnos procedentes de familias monoparentales, homoparentales, reconstituidas y nucleares. ¿Qué actuación docente refleja una adecuada atención a la diversidad familiar?",
+   "opciones": [
+    "Evitar abordar las diferencias familiares para prevenir posibles conflictos.",
+    "Adaptar las actividades únicamente a las familias mayoritarias.",
+    "Tomar la familia nuclear como referencia en las actividades escolares.",
+    "Promover el reconocimiento y respeto de todos los modelos familiares."
+   ],
+   "correcta": 3,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X017",
+   "tema": 3,
+   "enunciado": "¿En qué dos grandes vías se clasificaba el conocimiento en el antiguo Egipto?",
+   "opciones": [
+    "Sacerdotal y funcionarial.",
+    "Política y sacerdotal.",
+    "Funcionarial y popular.",
+    "Filosófica y sacerdotal."
+   ],
+   "correcta": 0,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X018",
+   "tema": 3,
+   "enunciado": "¿Cuál de las siguientes opciones define correctamente el concepto de agente socializador?",
+   "opciones": [
+    "Conjunto de conocimientos académicos que se adquieren en el sistema educativo.",
+    "Capacidad individual para construir conocimientos de manera autónoma, sin influencia del entorno.",
+    "Proceso biológico mediante el cual el individuo desarrolla sus capacidades físicas y cognitivas.",
+    "Persona, grupo o institución que transmite normas, valores y pautas de comportamiento."
+   ],
+   "correcta": 3,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X019",
+   "tema": 3,
+   "enunciado": "El Isomorfismo Institucional opera ¿a través de qué mecanismo o mecanismos?:",
+   "opciones": [
+    "Mimético.",
+    "Coercitivo.",
+    "Normativo.",
+    "Las otras tres respuestas son correctas."
+   ],
+   "correcta": 3,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X020",
+   "tema": 3,
+   "enunciado": "En su acepción más amplia, se entiende como el conjunto de normas, reglas, prácticas y estructuras organizadas que regulan el comportamiento de las personas y orientan la vida colectiva. ¿A qué concepto corresponde esta definición?",
+   "opciones": [
+    "Institución.",
+    "Educación informal.",
+    "Agente socializador.",
+    "Organización social."
+   ],
+   "correcta": 0,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X021",
+   "tema": 3,
+   "enunciado": "En Corea del Sur, el éxito académico se considera no solo un logro personal, sino también una responsabilidad hacia la familia y la sociedad. ¿Qué elemento cultural ayuda a explicar esta concepción?",
+   "opciones": [
+    "La descentralización educativa y la libertad curricular de cada escuela.",
+    "La tradición confuciana y su énfasis en el esfuerzo, la disciplina y el respeto a la autoridad.",
+    "La tradición liberal y su defensa de la autonomía individual.",
+    "La influencia del individualismo en las relaciones sociales."
+   ],
+   "correcta": 1,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X022",
+   "tema": 3,
+   "enunciado": "Las instituciones formales:",
+   "opciones": [
+    "Son aquellas que cuentan con un reconocimiento oficial y están reguladas por normas escritas, como leyes o reglamentos.",
+    "Funcionan al margen del sistema oficial.",
+    "Se componen de normas, valores y prácticas que no están escritas.",
+    "Ninguna de las tres es correcta."
+   ],
+   "correcta": 0,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X023",
+   "tema": 1,
+   "enunciado": "¿Cuál de las siguientes afirmaciones refleja correctamente la diferencia entre los conceptos latinos educare y educere en el ámbito educativo?",
+   "opciones": [
+    "Educare significa alimentar, criar o instruir, mientras que educere significa guiar, conducir o sacar hacia fuera las potencialidades.",
+    "Educare hace referencia al desarrollo autónomo del individuo, mientras que educere se relaciona con la transmisión de conocimientos.",
+    "Educare se relaciona con el aprendizaje formal, mientras que educere hace referencia únicamente a la educación institucionalizada.",
+    "Ambos conceptos hacen referencia a la \"escuela paralela\"."
+   ],
+   "correcta": 0,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X024",
+   "tema": 1,
+   "enunciado": "En el contexto de la filosofía griega, Aristóteles defendía que la educación debía contribuir al desarrollo integral de la persona y a la consecución de una vida buena y plena. Por su parte, Sócrates utilizaba el diálogo y las preguntas para ayudar a las personas a descubrir conocimientos por sí mismas. ¿Cuál es la principal diferencia entre la eudaimonía y la mayéutica?",
+   "opciones": [
+    "La eudaimonía consiste en aprender mediante el trabajo colaborativo, mientras que la mayéutica busca alcanzar la felicidad a través de las virtudes.",
+    "Ambos conceptos hacen referencia a métodos de enseñanza cuyo objetivo principal es transmitir conocimientos del docente al alumno.",
+    "La eudaimonía representa la búsqueda de la felicidad y la realización plena del ser humano, mientras que la mayéutica es un método de diálogo basado en preguntas que facilita el descubrimiento del conocimiento.",
+    "La eudaimonía es un conjunto metodológico para memorizar conocimientos y habilidades con el fin de triunfar en el contexto laboral, mientras que la mayéutica es un enfoque teórico sobre la felicidad individual y colectiva."
+   ],
+   "correcta": 2,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X025",
+   "tema": 4,
+   "enunciado": "Desde una perspectiva sociológica y educativa, el concepto de escuela paralela cuestiona que la institución escolar sea el único espacio de transmisión cultural. ¿Qué implicación tiene este fenómeno para la educación?",
+   "opciones": [
+    "Los medios de comunicación no compiten con la educación familiar y escolar ni la complementan.",
+    "Los aprendizajes adquiridos fuera de la escuela carecen de relevancia en la construcción de la identidad individual.",
+    "La escuela mantiene el monopolio de la transmisión cultural, aunque comparte con otros agentes la enseñanza de contenidos académicos.",
+    "Los medios de comunicación actúan como espacios de influencia educativa que transmiten conocimientos, valores y modelos de comportamiento, a menudo sin una intención pedagógica explícita."
+   ],
+   "correcta": 3,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X026",
+   "tema": 1,
+   "enunciado": "En la antigua Grecia, la paideia y la agogé representaban dos modelos educativos vinculados a ideales diferentes de formación del individuo. ¿Cuál de las siguientes afirmaciones refleja correctamente sus diferencias?",
+   "opciones": [
+    "La paideia fomentaba la disciplina militar, mientras que la agogé impulsaba la formación artística y filosófica.",
+    "La paideia priorizaba la formación cultural y moral, mientras que la agogé destacaba la disciplina y la preparación militar.",
+    "La paideia promovía la formación individual, mientras que la agogé rechazaba la educación colectiva y ciudadana.",
+    "La paideia buscaba la preparación física, mientras que la agogé favorecía el desarrollo intelectual, artístico y matemático."
+   ],
+   "correcta": 1,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X027",
+   "tema": 2,
+   "enunciado": "Según la teoría ecológica del desarrollo humano de Bronfenbrenner, ¿qué diferencia existe entre el exosistema, el macrosistema y el cronosistema?",
+   "opciones": [
+    "El exosistema recoge los valores culturales; el macrosistema comprende los cambios históricos; y el cronosistema incluye las relaciones cotidianas de la persona.",
+    "El exosistema incluye contextos que influyen directamente en la persona; el macrosistema comprende los valores, las creencias y las normas culturales de la sociedad; y el cronosistema recoge todas las relaciones que ocurren en la comunidad.",
+    "El exosistema incluye contextos que influyen indirectamente en la persona; el macrosistema comprende los valores y las normas culturales; y el cronosistema recoge los cambios y acontecimientos que se producen a lo largo del tiempo.",
+    "El exosistema comprende las relaciones familiares directas; el macrosistema incluye las relaciones entre familia y escuela; y el cronosistema recoge las características biológicas individuales."
+   ],
+   "correcta": 2,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X028",
+   "tema": 2,
+   "enunciado": "En la escuela, el alumnado aprende a respetar las normas de convivencia, relacionarse con compañeros de diferentes entornos y asumir nuevos roles sociales. ¿Qué función desempeña la escuela en este proceso?",
+   "opciones": [
+    "Actúa como agente de socialización primaria.",
+    "Actúa como agente de socialización secundaria.",
+    "Actúa como cronosistema.",
+    "Actúa como sistema etnocéntrico."
+   ],
+   "correcta": 1,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X029",
+   "tema": 2,
+   "enunciado": "¿Qué implica considerar que una teoría sobre la familia tiene un enfoque androcéntrico y etnocéntrico?",
+   "opciones": [
+    "Considera que todas las culturas tienen las mismas estructuras y formas de organización familiar.",
+    "Explica la familia a partir de factores exclusivamente económicos y políticos.",
+    "Considera al hombre como centro de referencia y toma una cultura determinada como modelo universal de familia.",
+    "Reconoce la igualdad entre hombres y mujeres y la diversidad de modelos familiares."
+   ],
+   "correcta": 2,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X030",
+   "tema": 1,
+   "enunciado": "El Informe Delors (1996), elaborado por la UNESCO, propone un conjunto de pilares fundamentales de la educación para afrontar los retos de la sociedad. ¿Cuál de las siguientes opciones recoge correctamente estos pilares?",
+   "opciones": [
+    "Aprender a conocer, aprender a competir y aprender a trabajar.",
+    "Aprender a conocer, aprender a hacer, aprender a convivir y aprender a ser.",
+    "Aprender a pensar, aprender a ser y aprender a comunicar.",
+    "Aprender a conocer, aprender a ser, aprender a investigar y aprender a convivir."
+   ],
+   "correcta": 1,
+   "origen": "Examen Autoevaluación EESF.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X031",
+   "tema": 1,
+   "enunciado": "¿Cuál era el nombre de las primeras instituciones de enseñanza organizadas que surgieron en Mesopotamia, conocidas como las \"casas de tablillas\"?",
+   "opciones": [
+    "Scriptorium",
+    "Agogé",
+    "Per Anj",
+    "Edubba"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X032",
+   "tema": 1,
+   "enunciado": "¿Qué sistema educativo estatal y obligatorio fue desarrollado en Esparta con el objetivo principal de formar soldados disciplinados y resistentes?",
+   "opciones": [
+    "Paideia",
+    "Ludus litterarius",
+    "Scholé",
+    "Agogé"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X033",
+   "tema": 1,
+   "enunciado": "¿Qué concepto griego, compartido tanto por Atenas como por Esparta a pesar de sus diferencias, representaba la búsqueda de la excelencia integral del individuo en lo físico, intelectual y moral?",
+   "opciones": [
+    "Utilitas",
+    "Eudaimonía",
+    "Mayéutica",
+    "Areté"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X034",
+   "tema": 1,
+   "enunciado": "¿Cuál de los siguientes términos era un rasgo distintivo de la educación en la antigua Roma, representando su enfoque en la utilidad práctica del conocimiento?",
+   "opciones": [
+    "Dialéctica",
+    "Humanitas",
+    "Paideia",
+    "Utilitas"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X035",
+   "tema": 1,
+   "enunciado": "En la educación romana, el ludi magister era el responsable de la enseñanza en la etapa conocida como:",
+   "opciones": [
+    "Escuela del rhetor",
+    "Escuela del grammaticus",
+    "Ludus litterarius",
+    "Academia"
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X036",
+   "tema": 1,
+   "enunciado": "¿Qué figura de la Antigüedad Clásica defendía la búsqueda de la verdad mediante el método de la mayéutica (basado en preguntas para descubrir el conocimiento interior), criticando el saber utilitario de los sofistas?",
+   "opciones": [
+    "Platón",
+    "Aristóteles",
+    "Quintiliano",
+    "Sócrates"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X037",
+   "tema": 1,
+   "enunciado": "Según Aristóteles, ¿cuáles son los tres pilares fundamentales en los que se apoya el proceso educativo orientado a la eudaimonía (felicidad)?",
+   "opciones": [
+    "Transmisión, Cohesión y Autonomía",
+    "Gramática, Música y Gimnasia",
+    "Trivium, Quadrivium y Filosofía",
+    "Naturaleza, Hábito y Razón"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X038",
+   "tema": 1,
+   "enunciado": "Durante la Alta Edad Media, la Iglesia Católica fue la principal depositaria del saber. ¿Cuál de las siguientes instituciones no fue un centro educativo clave en este periodo?",
+   "opciones": [
+    "Monasterios (con la schola interior y exterior)",
+    "Escuelas Catedralicias",
+    "Madrasas",
+    "Escuela del rhetor"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X039",
+   "tema": 1,
+   "enunciado": "¿Qué método pedagógico predominó en las universidades de la Baja Edad Media (como Bolonia y París), que combinaba la lectura comentada de textos (lectio) con el debate de cuestiones (disputatio)?",
+   "opciones": [
+    "Humanismo",
+    "Mayéutica",
+    "Trivium",
+    "Escolástica"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X040",
+   "tema": 1,
+   "enunciado": "La educación en el Humanismo y el Renacimiento se caracterizó por:",
+   "opciones": [
+    "El método escolástico.",
+    "La formación de soldados disciplinados.",
+    "El enfoque exclusivamente teocrático.",
+    "El desarrollo integral del individuo, revalorizando letras clásicas y ciencias."
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X041",
+   "tema": 1,
+   "enunciado": "¿Qué nación fue la primera en establecer la educación obligatoria mediante \"Las Regulaciones Generales para las Escuelas de los Pueblos\" en 1763?",
+   "opciones": [
+    "Francia (durante la Ilustración)",
+    "Inglaterra",
+    "Prusia",
+    "España"
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X042",
+   "tema": 1,
+   "enunciado": "¿Qué invento del siglo XV fue identificado en la unidad como un factor que transformó profundamente la difusión y el acceso al conocimiento, multiplicando los libros de texto y facilitando la extensión de la alfabetización?",
+   "opciones": [
+    "El telégrafo",
+    "El telescopio",
+    "La máquina de vapor",
+    "La imprenta de Gutenberg"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X043",
+   "tema": 1,
+   "enunciado": "Desde el punto de vista etimológico, la raíz latina educare se relaciona con la idea de:",
+   "opciones": [
+    "Sacar, guiar o conducir hacia fuera.",
+    "Formación para la autonomía y el espíritu crítico.",
+    "Criar, alimentar y proteger, implicando la transmisión de saberes y normas.",
+    "Desarrollo de potencialidades innatas."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X044",
+   "tema": 1,
+   "enunciado": "¿Qué raíz latina asociada a la educación significa \"sacar, guiar o conducir hacia fuera\", relacionada con el desarrollo de potencialidades y la autonomía?",
+   "opciones": [
+    "Studium",
+    "Educere",
+    "Educare",
+    "Utilitas"
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X045",
+   "tema": 1,
+   "enunciado": "¿Qué pensador concibió la educación como un fenómeno \"eminentemente social\", donde las generaciones adultas transmiten a los jóvenes los valores y normas para garantizar la cohesión y la continuidad cultural?",
+   "opciones": [
+    "Immanuel Kant",
+    "Paulo Freire",
+    "Platón",
+    "Émile Durkheim"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X046",
+   "tema": 1,
+   "enunciado": "¿Qué autor propuso una educación basada en el diálogo horizontal y la construcción conjunta de conocimiento, rechazando la \"visión bancaria\" de la enseñanza?",
+   "opciones": [
+    "Émile Durkheim",
+    "Immanuel Kant",
+    "Paulo Freire",
+    "Jean Piaget"
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X047",
+   "tema": 1,
+   "enunciado": "¿Cómo se titula el documento de la UNESCO de 1996 que constituyó un hito en la reflexión pedagógica internacional al establecer los Cuatro Pilares de la Educación?",
+   "opciones": [
+    "Replantear la educación",
+    "Reimaginar juntos nuestros futuros",
+    "La República",
+    "La educación encierra un tesoro"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X048",
+   "tema": 1,
+   "enunciado": "¿Cuál de las siguientes opciones NO es uno de los Cuatro Pilares de la Educación establecidos en el Informe Delors?",
+   "opciones": [
+    "Aprender a conocer",
+    "Aprender a vivir juntos",
+    "Aprender a ser",
+    "Aprender a memorizar"
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X049",
+   "tema": 1,
+   "enunciado": "¿Cuál de las dos dimensiones de la educación contemporánea se centra en el desarrollo de la autonomía, la creatividad, el sentido crítico y la autorrealización del estudiante?",
+   "opciones": [
+    "Dimensión cultural",
+    "Dimensión política",
+    "Dimensión individual",
+    "Dimensión social"
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X050",
+   "tema": 1,
+   "enunciado": "¿Qué función de la educación se relaciona con la inserción laboral, la adaptación a cambios tecnológicos, la productividad y la movilidad social?",
+   "opciones": [
+    "Función socializadora",
+    "Función política",
+    "Función económica",
+    "Función cultural"
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real"
+  }
+ ]
+}

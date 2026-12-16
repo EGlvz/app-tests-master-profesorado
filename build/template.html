@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tests · Máster del Profesorado</title>
+<meta name="claude:search" content="Aplicación de práctica de tests tipo test por asignatura del Máster del Profesorado. Se elige asignatura, número de preguntas, temas y modo de corrección, y cada intento baraja preguntas y respuestas. Muestra nota, revisión de respuestas e historial de los últimos intentos, como un simulador de examen.">
+<style>
+:root{--bg:#F6F5F2;--surface:#FFFFFF;--ink:#1A1A1F;--muted:#5A5A66;--line:#D9D6CF;--accent:#7A2E4F;--accent-soft:#F4E6EC;--on-accent:#FFFFFF;--ok:#14663F;--ok-soft:#E2F2E9;--bad:#A4271B;--bad-soft:#FBE8E5;--warn:#8A5200;--warn-soft:#FFF1D8;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121115;--surface:#1B1A20;--ink:#EEEDF2;--muted:#A9A7B3;--line:#2F2D36;--accent:#E59BBB;--accent-soft:#3A2230;--on-accent:#1A0D14;--ok:#72D6A3;--ok-soft:#12301F;--bad:#FF9C90;--bad-soft:#3A1B18;--warn:#F3B65C;--warn-soft:#362A12;color-scheme:dark}}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+h1,h2,h3,p,ul{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.bar{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.6rem 1rem}
+.brand{font-weight:600;font-size:.98rem;line-height:1.3;cursor:pointer;background:none;border:0;color:inherit;font-family:inherit;text-align:left;padding:0}
+.brand span{display:block;font-weight:400;color:var(--muted);font-size:.82rem}
+.tools{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;justify-content:flex-end}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:.2rem .75rem;border:1.5px solid var(--line);border-radius:999px;min-width:4.8rem;text-align:center}
+.btn{font:inherit;font-size:.95rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.5rem .9rem;cursor:pointer;line-height:1.25}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+.btn.small{padding:.3rem .65rem;font-size:.85rem}
+.btn[aria-pressed="true"]{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:focus-visible,.bub:focus-visible,.rnum:focus-visible,.chip:focus-visible,.card:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sheet-toggle{display:none}
+.home{max-width:860px;margin:1.5rem auto 3rem;padding:0 1rem}
+.home h1{font-family:var(--serif);font-size:2rem;line-height:1.2;font-weight:600;margin-bottom:.4rem}
+.lead{font-size:1.05rem;color:var(--muted);margin-bottom:1.2rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.9rem}
+.card{font:inherit;text-align:left;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem;cursor:pointer;display:flex;flex-direction:column;gap:.35rem;min-height:9rem}
+.card:hover{border-color:var(--accent)}
+.card:disabled{cursor:not-allowed;opacity:.6}
+.card b{font-size:.8rem;letter-spacing:.06em;color:var(--accent)}
+.card strong{font-family:var(--serif);font-size:1.2rem;line-height:1.3;font-weight:600}
+.card span{color:var(--muted);font-size:.9rem;margin-top:auto}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin-bottom:1rem}
+.panel h2{font-size:1.05rem;margin-bottom:.15rem}
+.hint{color:var(--muted);font-size:.9rem}
+.quick{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}
+.field{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin:.5rem 0}
+.home input[type="number"]{font:inherit;width:5.5rem;padding:.4rem .55rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
+.home input[type="checkbox"]{accent-color:var(--accent);width:1.1rem;height:1.1rem;flex:none}
+.chk{display:flex;gap:.6rem;align-items:center;margin:.35rem 0;cursor:pointer}
+.chk em{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums;margin-left:auto}
+.cta{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+.exam{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:1.25rem;max-width:1140px;margin:1.25rem auto;padding:0 1rem;align-items:start}
+.qpanel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.25rem 1.5rem}
+.qmeta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;color:var(--muted);font-size:.9rem;flex-wrap:wrap}
+.qtext{font-family:var(--serif);font-size:1.25rem;line-height:1.55;font-weight:500;margin:.8rem 0 1.1rem;outline:none}
+.opt{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem .9rem;border:1px solid var(--line);border-radius:10px;margin-bottom:.55rem;cursor:pointer;position:relative}
+.opt:hover{border-color:var(--muted)}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.letter{flex:none;width:1.75rem;height:1.75rem;border-radius:50%;border:1.5px solid var(--muted);display:grid;place-items:center;font-size:.85rem;font-weight:600;background:var(--surface);color:var(--ink)}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opt.sel .letter{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.opt input:focus-visible + .letter{outline:3px solid var(--accent);outline-offset:2px}
+.otext{line-height:1.45;padding-top:.15rem}
+.qactions{display:flex;justify-content:space-between;gap:.5rem;margin-top:1.1rem;flex-wrap:wrap}
+.qactions .grp{display:flex;gap:.5rem;flex-wrap:wrap}
+.sheet{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem;position:sticky;top:4.4rem;max-height:calc(100vh - 6rem);overflow:auto}
+.sheethead{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;margin-bottom:.6rem}
+.sheethead h2{font-size:1rem;font-weight:600}
+.sheethead p{color:var(--muted);font-size:.85rem}
+.rows{display:grid;column-gap:1rem;grid-auto-flow:column;row-gap:2px}
+.row{display:flex;align-items:center;gap:.2rem;padding:2px 4px;border-radius:6px}
+.row.cur{background:var(--accent-soft)}
+.rnum{font:inherit;font-size:.85rem;font-variant-numeric:tabular-nums;width:2.1rem;text-align:right;background:none;border:0;color:var(--muted);cursor:pointer;padding:2px 4px}
+.row.cur .rnum{color:var(--ink);font-weight:700}
+.dot{display:inline-block;width:.45rem;height:.45rem;border-radius:50%;background:var(--warn);margin-right:.2rem;vertical-align:middle}
+.bub{font:inherit;font-size:.7rem;font-weight:600;width:1.45rem;height:1.45rem;border-radius:50%;border:1.5px solid var(--muted);background:var(--surface);color:var(--muted);cursor:pointer;padding:0;display:grid;place-items:center}
+.bub.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+dialog{border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);padding:1.25rem 1.4rem;max-width:min(92vw,460px)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog h2{font-size:1.15rem;margin-bottom:.5rem}
+dialog p{color:var(--muted);margin-bottom:.9rem}
+.dlgactions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;margin-top:1rem}
+.resultwrap{max-width:860px;margin:1.5rem auto 3rem;padding:0 1rem}
+.result{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.4rem 1.5rem}
+.verdict{font-weight:700;font-size:1.05rem}
+.verdict.ok{color:var(--ok)}.verdict.bad{color:var(--bad)}
+.score{display:flex;align-items:baseline;gap:.6rem;margin:.3rem 0 .8rem}
+.score span{font-size:3.4rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+.score small{color:var(--muted);font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.7rem;margin:1rem 0}
+.stat{border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums;line-height:1.2}
+.stat span{color:var(--muted);font-size:.85rem}
+.reviewhead{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1.8rem 0 .8rem}
+.reviewhead h2{font-size:1.2rem}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{font:inherit;font-size:.88rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:.3rem .8rem;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.ritem{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin-bottom:.8rem}
+.ritem header{display:flex;justify-content:space-between;gap:.5rem;align-items:center;color:var(--muted);font-size:.85rem;margin-bottom:.4rem}
+.badge{font-weight:600;padding:.1rem .6rem;border-radius:999px;font-size:.82rem;flex:none}
+.badge.ok{background:var(--ok-soft);color:var(--ok)}.badge.bad{background:var(--bad-soft);color:var(--bad)}.badge.blank{background:var(--warn-soft);color:var(--warn)}
+.rq{font-family:var(--serif);font-size:1.1rem;font-weight:500;line-height:1.5;margin-bottom:.7rem}
+.ropts{list-style:none;padding:0;display:grid;gap:.4rem;margin:0}
+.ropts li{display:flex;gap:.7rem;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem}
+.ropts li.correct{background:var(--ok-soft);border-color:var(--ok)}
+.ropts li.wrong{background:var(--bad-soft);border-color:var(--bad)}
+.ropts .letter{width:1.6rem;height:1.6rem;font-size:.8rem}
+.ropts .otext{flex:1}
+.tag{flex:none;font-size:.78rem;font-weight:600;color:var(--muted);padding-top:.2rem}
+.ropts li.correct .tag{color:var(--ok)}.ropts li.wrong .tag{color:var(--bad)}
+.origin{font-size:.78rem;font-weight:600;padding:.1rem .55rem;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.origin.real{border-color:var(--accent);color:var(--accent)}
+.feedback{margin-top:.8rem;padding:.7rem .9rem;border-radius:10px;font-size:.95rem}
+.feedback.ok{background:var(--ok-soft);color:var(--ok)}.feedback.bad{background:var(--bad-soft);color:var(--bad)}
+.opt.correct{border-color:var(--ok);background:var(--ok-soft)}.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}.opt.locked{cursor:default}
+.bub.okb{border-color:var(--ok);color:var(--ok)}.bub.badb{border-color:var(--bad);color:var(--bad)}
+.radio{display:flex;gap:.6rem;align-items:flex-start;margin:.4rem 0;cursor:pointer}.radio input{accent-color:var(--accent);margin-top:.3rem}
+table{border-collapse:collapse;width:100%;font-size:.93rem;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--line);padding:.45rem .5rem;text-align:right}th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--muted)}
+.expl{margin-top:.7rem;padding:.6rem .8rem;background:var(--bg);border-radius:8px;font-size:.93rem;color:var(--muted)}
+@media (max-width:900px){.exam{grid-template-columns:1fr}.sheet{display:none;position:static;max-height:none}.exam.sheet-open .sheet{display:block;order:-1}.sheet-toggle{display:inline-block}.qpanel{padding:1rem 1.1rem}}
+@media (max-width:480px){.home h1{font-size:1.6rem}.score span{font-size:2.8rem}.brand span{display:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<dialog id="dlg" aria-labelledby="dlgTitle"><h2 id="dlgTitle">¿Finalizar y corregir?</h2><p id="dlgMsg"></p><div class="dlgactions"><button class="btn" id="dlgCancel">Seguir respondiendo</button><button class="btn primary" id="dlgOk">Finalizar y corregir</button></div></dialog>
+<div id="live" class="sr-only" aria-live="polite"></div>
+<script>
+/* Bancos de preguntas. Formato común: {asignatura, nombre, preguntas:[{id, tema, enunciado, opciones[], correcta (índice 0), explicacion?, origen?, fijas?}]}
+   "fijas": las opciones se refieren entre sí (Todas/Ninguna/Ambas...) y no se barajan. */
+const BANCOS=/*DATA*/;
+const LETTERS='abcdefgh';
+const $=function(id){return document.getElementById(id);};
+const app=$('app');
+const store={get:function(k){try{return JSON.parse(localStorage.getItem('mprof_'+k));}catch(e){return null;}},set:function(k,v){try{localStorage.setItem('mprof_'+k,JSON.stringify(v));}catch(e){}}};
+const ORDER=['EESF','PCE','CCE','ADP'];
+const SUBJ={};
+BANCOS.forEach(function(b){
+  const s=SUBJ[b.asignatura]||(SUBJ[b.asignatura]={sigla:b.asignatura,nombre:b.nombre,qs:[]});
+  b.preguntas.forEach(function(p){
+    if(!p.opciones||p.opciones.length<2||typeof p.correcta!=='number')return;
+    const real=p.origen_tipo==='real'||(p.origen&&p.origen!=='Banco generado');
+    s.qs.push({id:p.id,t:p.tema||0,tt:p.tema_titulo||'',est:!!p.tema_estimado,q:p.enunciado,o:p.opciones,c:p.correcta,e:p.explicacion||'',src:real?p.origen:'Banco generado',real:real,fix:!!p.fijas});
+  });
+});
+ORDER.forEach(function(k){if(!SUBJ[k])SUBJ[k]={sigla:k,nombre:{EESF:'Educación y entorno social y familiar',PCE:'Procesos y contextos educativos',CCE:'Currículos y complementos disciplinares en Economía',ADP:'Aprendizaje y desarrollo de la personalidad'}[k],qs:[]};});
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function clock(ms){const s=Math.max(0,Math.round(ms/1000));const m=Math.floor(s/60);return (m<10?'0':'')+m+':'+(s%60<10?'0':'')+(s%60);}
+function fmt(x){return x.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function announce(t){$('live').textContent=t;}
+let screen='home',cur=null,ex=null,cfg=null;
+function temaLabel(q){return q.t?('Tema '+q.t+(q.tt?'. '+esc(q.tt):'')+(q.est?' (tema estimado)':'')):'Sin tema';}
+function originTag(q){return '<span class="origin'+(q.real?' real':'')+'" title="'+esc(q.src)+'">'+(q.real?'Test real':'Generada')+'</span>';}
+function temas(s){const m={};s.qs.forEach(function(q){const k=q.t||0;m[k]=m[k]||{t:k,tt:q.tt,n:0};m[k].n++;if(!m[k].tt&&q.tt)m[k].tt=q.tt;});return Object.keys(m).map(Number).sort(function(a,b){return a-b;}).map(function(k){return m[k];});}
+function hist(k){return store.get('hist_'+k)||[];}
+function header(tools){return '<header class="bar"><button class="brand" id="home">Tests del Máster<span>'+(cur?esc(cur.nombre):'Formación del profesorado')+'</span></button><div class="tools">'+tools+'</div></header>';}
+
+/* ===== MENÚ PRINCIPAL ===== */
+function renderHome(){
+  screen='home';cur=null;
+  let cards='';
+  ORDER.concat(Object.keys(SUBJ).filter(function(k){return ORDER.indexOf(k)<0;})).forEach(function(k){
+    const s=SUBJ[k],n=s.qs.length;
+    cards+='<button class="card" data-subj="'+k+'"'+(n?'':' disabled')+'><b>'+k+'</b><strong>'+esc(s.nombre)+'</strong><span>'+(n?n+' preguntas'+(hist(k).length?' · última nota '+fmt(hist(k)[0].nota):''):'Todavía sin preguntas')+'</span></button>';
+  });
+  app.innerHTML=header('')+'<main class="home"><h1>Elige asignatura</h1><p class="lead">Cada intento saca preguntas al azar de los cuestionarios de la asignatura y baraja el orden de las preguntas y de las respuestas.</p><div class="cards">'+cards+'</div></main>';
+}
+
+/* ===== CONFIGURACIÓN DEL TEST ===== */
+function sources(s){const m={};s.qs.forEach(function(q){m[q.src]=(m[q.src]||0)+1;});return Object.keys(m).sort().map(function(k){return {name:k,n:m[k]};});}
+function openSubject(k){
+  cur=SUBJ[k];
+  const saved=store.get('cfg_'+k)||{};
+  const srcs=sources(cur);
+  cfg={nq:saved.nq||20,shufQ:saved.shufQ!==false,shufO:saved.shufO!==false,mode:saved.mode||'end',toff:saved.toff||[],off:(saved.off||[]).filter(function(x){return srcs.some(function(s){return s.name===x;});})};
+  renderConfig();
+}
+function pool(){return cur.qs.filter(function(q){return cfg.off.indexOf(q.src)<0&&cfg.toff.indexOf(q.t||0)<0;});}
+function saveCfg(){store.set('cfg_'+cur.sigla,cfg);}
+function renderConfig(){
+  screen='config';
+  const srcs=sources(cur);
+  let list='';
+  srcs.forEach(function(s,i){list+='<label class="chk"><input type="checkbox" data-src="'+i+'"'+(cfg.off.indexOf(s.name)<0?' checked':'')+'> <span>'+esc(s.name)+'</span><em>'+s.n+'</em></label>';});
+  app.innerHTML=header('<button class="btn small" id="back">Asignaturas</button>')+
+  '<main class="home"><h1>'+esc(cur.nombre)+'</h1><p class="lead" id="poolinfo"></p>'+
+  '<section class="panel"><h2>Número de preguntas</h2><div class="quick">'+[10,20,30,50].map(function(v){return '<button class="btn small" data-nq="'+v+'">'+v+'</button>';}).join('')+'<button class="btn small" data-nq="all">Todas</button></div>'+
+  '<div class="field"><label for="nq">Preguntas en este intento</label><input type="number" id="nq" min="1" step="1"></div></section>'+
+  '<section class="panel"><h2>Temas</h2><div class="quick"><button class="btn small" id="tall">Todos</button><button class="btn small" id="tnone">Ninguno</button></div>'+temas(cur).map(function(t){return '<label class="chk"><input type="checkbox" data-tema="'+t.t+'"'+(cfg.toff.indexOf(t.t)<0?' checked':'')+'> <span>'+(t.t?'Tema '+t.t+'. '+esc(t.tt||''):'Sin tema')+'</span><em>'+t.n+'</em></label>';}).join('')+'<p class="hint">En las preguntas de los tests reales que no indicaban unidad, el tema se ha asignado automáticamente por su contenido.</p></section>'+
+  '<section class="panel"><h2>Corrección</h2><label class="radio"><input type="radio" name="mode" value="inst"'+(cfg.mode==='inst'?' checked':'')+'> <span>Inmediata: ves si aciertas al responder cada pregunta</span></label><label class="radio"><input type="radio" name="mode" value="end"'+(cfg.mode!=='inst'?' checked':'')+'> <span>Al terminar: corriges todo el test al final</span></label></section>'+
+  '<section class="panel"><h2>Orden</h2><label class="chk"><input type="checkbox" id="shufQ"'+(cfg.shufQ?' checked':'')+'> Barajar el orden de las preguntas</label><label class="chk"><input type="checkbox" id="shufO"'+(cfg.shufO?' checked':'')+'> Barajar el orden de las respuestas</label><p class="hint">Las preguntas cuyas respuestas se refieren entre sí ("Todas son correctas", "Ninguna...") mantienen su orden.</p></section>'+
+  '<section class="panel"><h2>Origen de las preguntas</h2><p class="hint" style="margin-bottom:.4rem">Desmarca los cuestionarios que no quieras usar.</p>'+list+'</section>'+histHtml()+
+  '<div class="cta"><button class="btn primary" id="go">Empezar el test</button>'+(store.get('last_'+cur.sigla)?'<button class="btn" id="lastres">Ver el último resultado</button>':'')+'</div></main>';
+  syncConfig();
+}
+function histHtml(){const h=hist(cur.sigla);if(!h.length)return '';return '<section class="panel"><h2>Últimos intentos</h2><div style="overflow-x:auto"><table><thead><tr><th>Fecha</th><th>Preguntas</th><th>Aciertos</th><th>Errores</th><th>Nota</th></tr></thead><tbody>'+h.map(function(x){return '<tr><td>'+new Date(x.fecha).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+'</td><td>'+x.n+'</td><td>'+x.C+'</td><td>'+x.I+'</td><td><b>'+fmt(x.nota)+'</b></td></tr>';}).join('')+'</tbody></table></div></section>';}
+function syncConfig(){
+  const n=pool().length;
+  $('poolinfo').textContent=n+' preguntas disponibles con la selección actual.';
+  $('nq').max=n;$('nq').value=Math.min(cfg.nq,n)||'';
+  $('go').disabled=n===0;
+}
+
+/* ===== EXAMEN ===== */
+function start(qs){
+  const list=cfg.shufQ?shuffle(qs):qs.slice();
+  ex={qs:list,perm:list.map(function(q){const idx=q.o.map(function(_,i){return i;});return (cfg.shufO&&!q.fix)?shuffle(idx):idx;}),
+      mode:cfg.mode,ans:list.map(function(){return -1;}),flags:list.map(function(){return false;}),cur:0,start:Date.now(),timer:null,filter:'all'};
+  renderExam();
+}
+function startNew(){
+  const p=pool(),n=Math.max(1,Math.min(cfg.nq,p.length));
+  start(shuffle(p).slice(0,n));
+}
+function corrPos(i){return ex.perm[i].indexOf(ex.qs[i].c);}
+function renderExam(){
+  screen='exam';
+  app.innerHTML=header('<button class="btn small sheet-toggle" id="sheettoggle" aria-expanded="false">Hoja de respuestas</button><span class="timer" id="timer" role="timer" aria-label="Tiempo transcurrido">00:00</span><button class="btn primary" id="finish">Finalizar</button>')+
+  '<div class="exam" id="exam"><section class="qpanel" id="qpanel" aria-label="Pregunta"></section><aside class="sheet" id="sheet" aria-label="Hoja de respuestas"></aside></div>';
+  updateQuestion();updateSheet();
+  if(ex.timer)clearInterval(ex.timer);
+  ex.timer=setInterval(function(){const t=$('timer');if(t)t.textContent=clock(Date.now()-ex.start);},1000);
+}
+function updateQuestion(){
+  const i=ex.cur,q=ex.qs[i],a=ex.ans[i],n=ex.qs.length,lock=ex.mode==='inst'&&a>=0,cp=corrPos(i);
+  let opts='';
+  ex.perm[i].forEach(function(oi,k){
+    let cls=a===k?' sel':'';
+    if(lock){cls=' locked'+(k===cp?' correct':(k===a?' wrong':''));}
+    opts+='<label class="opt'+cls+'"><input type="radio" name="opt" value="'+k+'"'+(a===k?' checked':'')+(lock?' disabled':'')+'><span class="letter" aria-hidden="true">'+LETTERS[k]+'</span><span class="otext"><span class="sr-only">Opción '+LETTERS[k]+': </span>'+esc(q.o[oi])+'</span></label>';
+  });
+  const fb=lock?'<div class="feedback '+(a===cp?'ok':'bad')+'" role="status">'+(a===cp?'Correcta.':'Incorrecta. La respuesta correcta es la '+LETTERS[cp]+'.')+(q.e?' '+esc(q.e):'')+'</div>':'';
+  $('qpanel').innerHTML='<div class="qmeta"><span>Pregunta '+(i+1)+' de '+n+' · '+temaLabel(q)+' '+originTag(q)+'</span><button class="btn small" id="flagbtn" aria-pressed="'+ex.flags[i]+'">'+(ex.flags[i]?'Marcada para revisar':'Marcar para revisar')+'</button></div>'+
+  '<h2 class="qtext" id="qtext" tabindex="-1">'+esc(q.q)+'</h2><div role="radiogroup" aria-labelledby="qtext">'+opts+'</div>'+fb+
+  '<div class="qactions"><div class="grp"><button class="btn" id="prev"'+(i===0?' disabled':'')+'>Anterior</button>'+(ex.mode==='inst'?'':'<button class="btn" id="blank">Dejar en blanco</button>')+'</div><div class="grp"><button class="btn primary" id="next">'+(i===n-1?'Revisar y finalizar':'Siguiente')+'</button></div></div>';
+}
+function updateSheet(){
+  const n=ex.qs.length,cols=n>15?2:1,rowsN=Math.ceil(n/cols);
+  let rows='';
+  for(let i=0;i<n;i++){
+    const a=ex.ans[i];
+    rows+='<div class="row'+(i===ex.cur?' cur':'')+'"><button class="rnum" data-go="'+i+'" aria-label="Ir a la pregunta '+(i+1)+'">'+(ex.flags[i]?'<i class="dot" aria-hidden="true"></i>':'')+(i+1)+'</button>';
+    for(let o=0;o<ex.qs[i].o.length;o++)rows+='<button class="bub'+(a===o?' on':'')+(ex.mode==='inst'&&a>=0?(o===corrPos(i)?' okb':''):'')+'" data-q="'+i+'" data-o="'+o+'" aria-pressed="'+(a===o)+'" aria-label="Pregunta '+(i+1)+', opción '+LETTERS[o]+'">'+LETTERS[o]+'</button>';
+    rows+='</div>';
+  }
+  const answered=ex.ans.filter(function(x){return x>=0;}).length;
+  $('sheet').innerHTML='<div class="sheethead"><h2>Hoja de respuestas</h2><p>'+answered+' de '+n+'</p></div><div class="rows" style="grid-template-columns:repeat('+cols+',1fr);grid-template-rows:repeat('+rowsN+',auto)">'+rows+'</div>';
+}
+function setAns(i,o){if(ex.mode==='inst'&&ex.ans[i]>=0)return;ex.ans[i]=o;if(i===ex.cur)updateQuestion();updateSheet();}
+function go(i){ex.cur=Math.max(0,Math.min(ex.qs.length-1,i));updateQuestion();updateSheet();const e=$('exam');if(e)e.classList.remove('sheet-open');}
+function openFinish(){
+  const b=ex.ans.filter(function(x){return x<0;}).length;
+  $('dlgMsg').textContent=(b>0?'Tienes '+b+(b===1?' pregunta':' preguntas')+' en blanco. ':'Has respondido todas las preguntas. ')+'Al finalizar se calcula la nota y ya no podrás cambiar las respuestas.';
+  $('dlg').showModal();
+}
+function finish(){
+  if(ex.timer){clearInterval(ex.timer);ex.timer=null;}
+  if($('dlg').open)$('dlg').close();
+  ex.used=Date.now()-ex.start;
+  store.set('last_'+cur.sigla,{qs:ex.qs,perm:ex.perm,ans:ex.ans,used:ex.used,mode:ex.mode});
+  let C=0,I=0;for(let i=0;i<ex.qs.length;i++){const s=status(i);if(s==='ok')C++;else if(s==='bad')I++;}
+  const h=hist(cur.sigla);h.unshift({fecha:Date.now(),n:ex.qs.length,C:C,I:I,nota:10*C/ex.qs.length});store.set('hist_'+cur.sigla,h.slice(0,5));
+  renderResult();window.scrollTo({top:0});
+}
+
+/* ===== RESULTADO ===== */
+function status(i){const a=ex.ans[i];return a<0?'blank':(a===corrPos(i)?'ok':'bad');}
+function renderResult(){
+  screen='result';
+  const n=ex.qs.length;let C=0,I=0,B=0;
+  for(let i=0;i<n;i++){const s=status(i);if(s==='ok')C++;else if(s==='bad')I++;else B++;}
+  const nota=10*C/n,pen=Math.max(0,10*(C-I/3)/n);
+  app.innerHTML=header('')+'<main class="resultwrap"><section class="result">'+
+  '<p class="verdict '+(nota>=5?'ok':'bad')+'">'+(nota>=5?'Aprobado':'Suspenso')+'</p>'+
+  '<div class="score"><span>'+fmt(nota)+'</span><small>sobre 10</small></div>'+
+  '<div class="stats"><div class="stat"><b>'+C+'</b><span>Aciertos</span></div><div class="stat"><b>'+I+'</b><span>Errores</span></div><div class="stat"><b>'+B+'</b><span>En blanco</span></div><div class="stat"><b>'+clock(ex.used||0)+'</b><span>Tiempo</span></div></div>'+
+  '<p class="hint">Si cada error restara un tercio de acierto, la nota sería '+fmt(pen)+'.</p>'+
+  '<div class="cta"><button class="btn primary" id="again">Nuevo intento</button><button class="btn" id="same">Repetir estas preguntas</button><button class="btn" id="cfg">Cambiar ajustes</button></div></section>'+
+  histHtml()+'<div class="reviewhead"><h2>Revisión</h2><div class="chips" id="chips"></div></div><div id="review"></div></main>';
+  renderReview();
+}
+function renderReview(){
+  const f=ex.filter,n=ex.qs.length,counts={all:n,bad:0,blank:0,ok:0};
+  for(let i=0;i<n;i++)counts[status(i)]++;
+  $('chips').innerHTML=[['all','Todas'],['bad','Falladas'],['blank','En blanco'],['ok','Acertadas']].map(function(d){return '<button class="chip" data-filter="'+d[0]+'" aria-pressed="'+(f===d[0])+'">'+d[1]+' ('+counts[d[0]]+')</button>';}).join('');
+  let html='';
+  for(let i=0;i<n;i++){
+    const st=status(i);if(f!=='all'&&st!==f)continue;
+    const q=ex.qs[i],a=ex.ans[i],cp=corrPos(i);
+    let opts='';
+    ex.perm[i].forEach(function(oi,k){
+      let cls='',tag='';
+      if(k===cp){cls='correct';tag=(k===a)?'Tu respuesta, correcta':'Respuesta correcta';}
+      else if(k===a){cls='wrong';tag='Tu respuesta';}
+      opts+='<li class="'+cls+'"><span class="letter" aria-hidden="true">'+LETTERS[k]+'</span><span class="otext">'+esc(q.o[oi])+'</span>'+(tag?'<span class="tag">'+tag+'</span>':'')+'</li>';
+    });
+    html+='<article class="ritem"><header><span>Pregunta '+(i+1)+' · '+temaLabel(q)+' '+originTag(q)+(q.real?' <small>'+esc(q.src)+'</small>':'')+'</span><span class="badge '+st+'">'+{blank:'En blanco',ok:'Acertada',bad:'Fallada'}[st]+'</span></header><h3 class="rq">'+esc(q.q)+'</h3><ul class="ropts">'+opts+'</ul>'+(q.e?'<p class="expl">'+esc(q.e)+'</p>':'')+'</article>';
+  }
+  $('review').innerHTML=html||'<p class="hint">No hay preguntas en esta categoría.</p>';
+}
+
+/* ===== EVENTOS ===== */
+document.addEventListener('click',function(e){
+  const b=e.target.closest('button');if(!b)return;
+  if(b.id==='dlgCancel'){$('dlg').close();return;}
+  if(b.id==='dlgOk'){finish();return;}
+  if(b.id==='home'){if(screen==='exam'&&!confirmLeave())return;if(ex&&ex.timer){clearInterval(ex.timer);ex.timer=null;}renderHome();return;}
+  if(screen==='home'&&b.dataset.subj){openSubject(b.dataset.subj);window.scrollTo({top:0});return;}
+  if(screen==='config'){
+    if(b.id==='back'){renderHome();return;}
+    if(b.dataset.nq){cfg.nq=b.dataset.nq==='all'?pool().length:+b.dataset.nq;saveCfg();syncConfig();return;}
+    if(b.id==='tall'){cfg.toff=[];saveCfg();renderConfig();return;}
+    if(b.id==='tnone'){cfg.toff=temas(cur).map(function(t){return t.t;});saveCfg();renderConfig();return;}
+    if(b.id==='go'){startNew();window.scrollTo({top:0});return;}
+    if(b.id==='lastres'){const l=store.get('last_'+cur.sigla);if(l){ex={qs:l.qs,perm:l.perm,ans:l.ans,used:l.used,mode:l.mode,flags:[],filter:'all'};renderResult();window.scrollTo({top:0});}return;}
+    return;
+  }
+  if(screen==='result'){
+    if(b.id==='again'){startNew();window.scrollTo({top:0});return;}
+    if(b.id==='same'){start(ex.qs.slice());window.scrollTo({top:0});return;}
+    if(b.id==='cfg'){renderConfig();window.scrollTo({top:0});return;}
+    if(b.dataset.filter){ex.filter=b.dataset.filter;renderReview();return;}
+    return;
+  }
+  if(screen!=='exam')return;
+  if(b.id==='prev'){go(ex.cur-1);return;}
+  if(b.id==='next'){if(ex.cur===ex.qs.length-1)openFinish();else{go(ex.cur+1);window.scrollTo({top:0});}return;}
+  if(b.id==='blank'){setAns(ex.cur,-1);return;}
+  if(b.id==='flagbtn'){ex.flags[ex.cur]=!ex.flags[ex.cur];updateQuestion();updateSheet();return;}
+  if(b.id==='finish'){openFinish();return;}
+  if(b.id==='sheettoggle'){const x=$('exam');b.setAttribute('aria-expanded',x.classList.toggle('sheet-open'));return;}
+  if(b.dataset.go!==undefined){go(+b.dataset.go);return;}
+  if(b.classList.contains('bub')){const qn=+b.dataset.q,o=+b.dataset.o;ex.cur=qn;setAns(qn,ex.ans[qn]===o?-1:o);updateQuestion();return;}
+});
+let leaveArmed=false;
+function confirmLeave(){if(leaveArmed){leaveArmed=false;return true;}leaveArmed=true;announce('Pulsa otra vez para salir sin corregir');const h=$('home');if(h){h.querySelector('span').textContent='Pulsa otra vez para salir sin corregir';}setTimeout(function(){leaveArmed=false;const h2=$('home');if(h2&&screen==='exam')h2.querySelector('span').textContent=cur.nombre;},3000);return false;}
+document.addEventListener('change',function(e){
+  const t=e.target;
+  if(screen==='config'){
+    if(t.id==='nq'){const v=parseInt(t.value,10);cfg.nq=v>0?v:1;saveCfg();syncConfig();return;}
+    if(t.id==='shufQ'){cfg.shufQ=t.checked;saveCfg();return;}
+    if(t.id==='shufO'){cfg.shufO=t.checked;saveCfg();return;}
+    if(t.dataset.tema!==undefined){const k=+t.dataset.tema;cfg.toff=cfg.toff.filter(function(x){return x!==k;});if(!t.checked)cfg.toff.push(k);saveCfg();syncConfig();return;}
+    if(t.name==='mode'){cfg.mode=t.value;saveCfg();return;}
+    if(t.dataset.src!==undefined){const name=sources(cur)[+t.dataset.src].name;cfg.off=cfg.off.filter(function(x){return x!==name;});if(!t.checked)cfg.off.push(name);saveCfg();syncConfig();return;}
+  }
+  if(screen==='exam'&&t.name==='opt'){setAns(ex.cur,+t.value);}
+});
+document.addEventListener('keydown',function(e){
+  if(screen!=='exam'||e.ctrlKey||e.metaKey||e.altKey||$('dlg').open||e.key.length!==1)return;
+  if(e.target.tagName==='INPUT'&&e.target.type!=='radio')return;
+  const o=LETTERS.indexOf(e.key.toLowerCase());
+  if(o>-1&&o<ex.qs[ex.cur].o.length)setAns(ex.cur,o);
+});
+renderHome();
+</script>
+</body>
+</html>

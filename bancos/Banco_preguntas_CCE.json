@@ -1,0 +1,907 @@
+{
+  "asignatura": "CCE",
+  "nombre": "Currículos y complementos disciplinares en Economía",
+  "version": 1,
+  "preguntas": [
+    {
+      "id": "CCE-001",
+      "tema": 1,
+      "tema_titulo": "Un recorrido historiográfico",
+      "enunciado": "Según Smith (2010), tal como se recoge en el tema, ¿qué habilidades ofrece la economía oportunidades de desarrollar?",
+      "opciones": [
+        "Exclusivamente memorización de conceptos y fórmulas.",
+        "Pensamiento crítico y razonamiento lógico-matemático.",
+        "Únicamente habilidades manuales y técnicas.",
+        "Solo competencia lingüística en lengua extranjera."
+      ],
+      "correcta": 1,
+      "explicacion": "Smith (2010) destaca que analizar problemas económicos desarrolla el pensamiento crítico y el razonamiento lógico-matemático.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-002",
+      "tema": 1,
+      "tema_titulo": "Un recorrido historiográfico",
+      "enunciado": "¿A qué autor se atribuye en el tema la idea de que comprender conceptos como presupuesto, ahorro e inversión permite decisiones financieras informadas y responsables?",
+      "opciones": [
+        "Becker y Watts (2001).",
+        "Walstad (2016).",
+        "Johnson y Johnson (2013).",
+        "Keynes (1936)."
+      ],
+      "correcta": 3,
+      "explicacion": "El tema cita a Keynes (1936) al tratar la alfabetización financiera.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-003",
+      "tema": 1,
+      "tema_titulo": "Un recorrido historiográfico",
+      "enunciado": "Según Johnson y Johnson (2013), el aprendizaje cooperativo en economía permite al alumnado:",
+      "opciones": [
+        "Resolver problemas complejos en grupo, debatir perspectivas y fortalecer comunicación y negociación.",
+        "Evitar el debate para llegar antes a una única solución.",
+        "Sustituir el razonamiento lógico-matemático por el trabajo en equipo.",
+        "Realizar sus tareas de forma aislada para evitar interferencias."
+      ],
+      "correcta": 0,
+      "explicacion": "Los autores vinculan el aprendizaje cooperativo con habilidades de comunicación, negociación y trabajo en equipo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-004",
+      "tema": 1,
+      "tema_titulo": "Un recorrido historiográfico",
+      "enunciado": "¿Qué sostienen Froyen y Larch (2015) sobre la formación especializada del profesorado de economía?",
+      "opciones": [
+        "Que permite abordar los conceptos de forma precisa y comprensible y responder con claridad a las dudas del alumnado.",
+        "Que es innecesaria si se dispone de buenos libros de texto.",
+        "Que solo es relevante en la enseñanza universitaria.",
+        "Que su único beneficio es mejorar los resultados en pruebas estandarizadas."
+      ],
+      "correcta": 0,
+      "explicacion": "Para estos autores, una sólida formación permite transmitir conocimientos eficazmente y resolver dudas con precisión.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-005",
+      "tema": 1,
+      "tema_titulo": "Un recorrido historiográfico",
+      "enunciado": "Walstad (2016) destaca que el profesorado con formación especializada en economía:",
+      "opciones": [
+        "Está más actualizado sobre los avances de la disciplina e incorpora ejemplos y situaciones contemporáneas.",
+        "Puede prescindir de analizar las implicaciones de las políticas económicas.",
+        "Se centra en los contenidos clásicos para garantizar la estabilidad del currículo.",
+        "Reduce el uso de casos reales para evitar sesgos."
+      ],
+      "correcta": 0,
+      "explicacion": "La actualización permite una enseñanza más relevante, con ejemplos actuales y análisis de políticas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-006",
+      "tema": 1,
+      "tema_titulo": "Un recorrido historiográfico",
+      "enunciado": "¿Qué institución española, dependiente del Ministerio de Educación, ofrece cursos en línea como \"Educación económica y financiera\" o \"Emprendimiento y economía social\"?",
+      "opciones": [
+        "El CEMFI.",
+        "La Asociación Española de Economía (AEE).",
+        "El Council for Economic Education (CEE).",
+        "El INTEF."
+      ],
+      "correcta": 3,
+      "explicacion": "El tema presenta al INTEF como proveedor de cursos y recursos en línea para el profesorado.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-007",
+      "tema": 1,
+      "tema_titulo": "Un recorrido historiográfico",
+      "enunciado": "El Council for Economic Education (CEE), citado en el tema, se caracteriza por ser:",
+      "opciones": [
+        "Un banco central que forma a profesores de secundaria.",
+        "Una organización sin ánimo de lucro dedicada a mejorar la enseñanza de la economía y la educación financiera en Estados Unidos.",
+        "Una plataforma comercial de cursos en línea masivos.",
+        "Un centro español de formación del profesorado de ámbito regional."
+      ],
+      "correcta": 1,
+      "explicacion": "El CEE ofrece programas como \"Teaching Economics and Financial Literacy\".",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-008",
+      "tema": 1,
+      "tema_titulo": "Un recorrido historiográfico",
+      "enunciado": "¿Cuál de las siguientes instituciones se describe como centro académico y de investigación especializado en economía y finanzas, con programas para profesorado universitario y profesionales?",
+      "opciones": [
+        "Los Centros de Profesorado y Recursos (CPR).",
+        "La Federal Reserve Bank.",
+        "El Centro de Estudios Monetarios y Financieros (CEMFI).",
+        "Coursera."
+      ],
+      "correcta": 2,
+      "explicacion": "El CEMFI ofrece formación en economía, finanzas y econometría.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-009",
+      "tema": 1,
+      "tema_titulo": "Un recorrido historiográfico",
+      "enunciado": "¿Cuál de los siguientes NO es una de las razones que el tema da para incluir la economía en el currículo español?",
+      "opciones": [
+        "Formar una ciudadanía informada.",
+        "Preparar para el mundo laboral.",
+        "Sustituir la formación en el resto de las ciencias sociales.",
+        "Promover el espíritu emprendedor."
+      ],
+      "correcta": 2,
+      "explicacion": "Las razones son ciudadanía informada, habilidades prácticas, mundo laboral, emprendimiento y conciencia de los desafíos económicos y sociales.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-010",
+      "tema": 1,
+      "tema_titulo": "Un recorrido historiográfico",
+      "enunciado": "Cuando el tema explica el vínculo de la economía con el mundo laboral, indica que los economistas estudian en el análisis del mercado de trabajo:",
+      "opciones": [
+        "La oferta y la demanda de trabajo, los salarios y la movilidad laboral.",
+        "Exclusivamente el número de afiliados a la Seguridad Social.",
+        "Solo las políticas educativas de formación profesional.",
+        "Únicamente la productividad de las empresas multinacionales."
+      ],
+      "correcta": 0,
+      "explicacion": "El análisis del mercado laboral abarca oferta y demanda de trabajo, salarios y movilidad laboral.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-011",
+      "tema": 2,
+      "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+      "enunciado": "¿Qué dos ideas novedosas en materia educativa recogía la Constitución de 1812?",
+      "opciones": [
+        "La gratuidad de la universidad y la libertad de cátedra.",
+        "La universalidad de la educación primaria y la uniformidad de los planes de enseñanza para todo el Estado.",
+        "La escuela mixta y laica y la obligatoriedad hasta los 14 años.",
+        "La enseñanza confesional y la jerarquización de la inspección."
+      ],
+      "correcta": 1,
+      "explicacion": "El título de instrucción pública gaditano defendía primaria universal y planes uniformes.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-012",
+      "tema": 2,
+      "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+      "enunciado": "El Reglamento General de Instrucción Pública de 1821, basado en el Informe Quintana, dividió el sistema educativo en:",
+      "opciones": [
+        "Preescolar, EGB, BUP y enseñanza universitaria.",
+        "Primera, segunda y tercera enseñanza, y estableció la gratuidad de la enseñanza pública.",
+        "Primaria, secundaria y superior, con enseñanza religiosa obligatoria.",
+        "Educación primaria obligatoria de 6 a 9 años y enseñanza técnica."
+      ],
+      "correcta": 1,
+      "explicacion": "Se aprobó durante el Trienio Liberal (1820-1823).",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-013",
+      "tema": 2,
+      "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+      "enunciado": "El Plan de Calomarde (1824) se caracterizó por:",
+      "opciones": [
+        "Defender la libertad de cátedra y la secularización de la enseñanza.",
+        "Establecer por primera vez la gratuidad de la enseñanza primaria.",
+        "Instaurar la escuela mixta y laica.",
+        "Convertir la instrucción pública en instrumento del absolutismo mediante uniformidad, centralización y jerarquización."
+      ],
+      "correcta": 3,
+      "explicacion": "Derogó el Reglamento de 1821 durante el periodo absolutista (1823-1833).",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-014",
+      "tema": 2,
+      "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+      "enunciado": "Según la Ley Moyano de 1857, la enseñanza primaria era:",
+      "opciones": [
+        "Obligatoria hasta los 14 años y totalmente gratuita.",
+        "Voluntaria y reservada a las élites.",
+        "Obligatoria entre los 6 y los 9 años y gratuita para quienes no pudieran costearla.",
+        "Obligatoria entre los 6 y los 16 años."
+      ],
+      "correcta": 2,
+      "explicacion": "La ley, aprobada siendo Claudio Moyano ministro de Fomento, ordenó el sistema educativo durante más de cien años.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-015",
+      "tema": 2,
+      "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+      "enunciado": "Giner de los Ríos y un grupo de catedráticos se separaron de la universidad por defender la libertad de cátedra y fundaron un proyecto educativo inspirado en el krausismo. ¿Cuál fue?",
+      "opciones": [
+        "La Institución Libre de Enseñanza.",
+        "La Escuela Nueva.",
+        "El Frente de Juventudes.",
+        "La Fundación Moyano."
+      ],
+      "correcta": 0,
+      "explicacion": "La ILE apostó por un sistema educativo privado y laico, no sometido a dogma oficial.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-016",
+      "tema": 2,
+      "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+      "enunciado": "¿Qué estructura de niveles estableció la Ley General de Educación de 1970 (Ley Villar)?",
+      "opciones": [
+        "Educación Infantil, Primaria, ESO, Bachillerato y FP.",
+        "Primera, segunda y tercera enseñanza.",
+        "Primaria, Enseñanza Media y Superior.",
+        "Preescolar, Educación General Básica (EGB), Bachillerato Unificado Polivalente (BUP) y enseñanza universitaria."
+      ],
+      "correcta": 3,
+      "explicacion": "La LGE estructuró por primera vez en el siglo XX todo el sistema y fijó la obligatoriedad hasta los 14 años.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-017",
+      "tema": 2,
+      "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+      "enunciado": "¿Cuál fue una de las principales aportaciones de la LODE (1985)?",
+      "opciones": [
+        "Ampliar la escolaridad obligatoria hasta los 16 años.",
+        "Introducir la competencia plurilingüe.",
+        "Crear una red de centros públicos y privados, estableciendo el régimen de conciertos para los privados sostenidos con fondos públicos.",
+        "Paralizar la aplicación de la LOGSE."
+      ],
+      "correcta": 2,
+      "explicacion": "La LODE desarrolló el artículo 27 de la Constitución, salvo su apartado décimo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-018",
+      "tema": 2,
+      "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+      "enunciado": "¿Qué ley amplió la obligatoriedad de la educación de los 14 a los 16 años y otorgó amplias competencias educativas a las comunidades autónomas?",
+      "opciones": [
+        "La LOCE (2002).",
+        "La LGE (1970).",
+        "La LOMCE (2013).",
+        "La LOGSE (1990)."
+      ],
+      "correcta": 3,
+      "explicacion": "La imposibilidad de trabajar antes de los 16 creaba un vacío de dos años en la escolaridad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-019",
+      "tema": 2,
+      "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+      "enunciado": "¿Qué ocurrió con la LOCE de 2002?",
+      "opciones": [
+        "No llegó a aplicarse porque el cambio de gobierno la paralizó y se dio continuidad a la LOGSE.",
+        "Derogó la LOGSE y estuvo vigente hasta 2013.",
+        "Fue modificada parcialmente por la LOMCE, que la sustituyó.",
+        "Introdujo el 50 % de enseñanzas mínimas en comunidades con lengua cooficial."
+      ],
+      "correcta": 0,
+      "explicacion": "Aprobada bajo la presidencia de Aznar, su aplicación se paralizó tras la victoria electoral de Zapatero.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-020",
+      "tema": 2,
+      "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+      "enunciado": "¿Cuál de las siguientes competencias clave aparece en la LOMLOE pero no figuraba como tal en la lista de la LOMCE?",
+      "opciones": [
+        "La competencia plurilingüe.",
+        "La competencia digital.",
+        "La competencia en conciencia y expresión culturales.",
+        "Aprender a aprender."
+      ],
+      "correcta": 0,
+      "explicacion": "La LOMLOE añade la competencia plurilingüe y renombra otras, como la ciudadana o la emprendedora.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-021",
+      "tema": 3,
+      "tema_titulo": "El marco europeo, competencias y objetivos",
+      "enunciado": "El informe de la UNESCO de 1996 dirigido por Delors, \"La educación encierra un tesoro\", propone como pilares educativos:",
+      "opciones": [
+        "Aprender a leer, a escribir, a contar y a convivir.",
+        "Aprender a competir, a producir, a emprender y a consumir.",
+        "Aprender a conocer, a hacer, a vivir juntos y a ser.",
+        "Aprender a memorizar, a repetir, a evaluar y a promocionar."
+      ],
+      "correcta": 2,
+      "explicacion": "Su premisa era que no vale educar para saber, sino educar para vivir.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-022",
+      "tema": 3,
+      "tema_titulo": "El marco europeo, competencias y objetivos",
+      "enunciado": "Para Roegiers (2000), la competencia es:",
+      "opciones": [
+        "La capacidad de memorizar y reproducir contenidos conceptuales.",
+        "La cualificación profesional acreditada mediante una titulación.",
+        "La rivalidad entre estudiantes para obtener mejores resultados.",
+        "La posibilidad de movilizar un conjunto integrado de recursos para resolver una situación-problema de una familia de situaciones."
+      ],
+      "correcta": 3,
+      "explicacion": "El tema subraya que en educación competencia se entiende como capacidad, aptitud, habilidad o destreza.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-023",
+      "tema": 3,
+      "tema_titulo": "El marco europeo, competencias y objetivos",
+      "enunciado": "El término \"competencia\" surgió originariamente en el ámbito:",
+      "opciones": [
+        "Pedagógico, para sustituir al término \"contenido\".",
+        "Jurídico, en las leyes educativas de los años noventa.",
+        "Laboral, en sustitución del término \"cualificación\".",
+        "Universitario, a partir del informe Delors."
+      ],
+      "correcta": 2,
+      "explicacion": "Se buscaba una formación más flexible y menos descontextualizada, y de ahí migró a la educación.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-024",
+      "tema": 3,
+      "tema_titulo": "El marco europeo, competencias y objetivos",
+      "enunciado": "El Consejo Europeo de Lisboa (2000) se marcó como objetivo estratégico para 2010:",
+      "opciones": [
+        "Garantizar la escolaridad obligatoria hasta los 16 años en toda la UE.",
+        "Unificar los currículos de todos los Estados miembros.",
+        "Llegar a ser la economía basada en el conocimiento más competitiva y dinámica del mundo.",
+        "Eliminar las competencias específicas de las materias."
+      ],
+      "correcta": 2,
+      "explicacion": "En ese marco, un grupo de expertos elaboró el conjunto de competencias básicas del ciudadano europeo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-025",
+      "tema": 3,
+      "tema_titulo": "El marco europeo, competencias y objetivos",
+      "enunciado": "Según la LOMLOE, las competencias clave son la adaptación al sistema educativo español de:",
+      "opciones": [
+        "La Recomendación del Consejo de la Unión Europea de 22 de mayo de 2018 sobre competencias clave para el aprendizaje permanente.",
+        "El proyecto CHEERS de 1997.",
+        "La lista de competencias fijada en 2004 tras el Consejo de Estocolmo.",
+        "El informe Delors de 1996."
+      ],
+      "correcta": 0,
+      "explicacion": "Esta definición figura en el artículo 2 de los reales decretos de enseñanzas mínimas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-026",
+      "tema": 3,
+      "tema_titulo": "El marco europeo, competencias y objetivos",
+      "enunciado": "¿Cuál fue la primera ley orgánica que hizo referencia explícita a las competencias e incluyó estas entre los componentes del currículo?",
+      "opciones": [
+        "La LOGSE.",
+        "La LOE.",
+        "La LOMCE.",
+        "La LGE."
+      ],
+      "correcta": 1,
+      "explicacion": "La LOE respondía a los compromisos de la UE para 2010 y planteaba la educación como proceso a lo largo de la vida.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-027",
+      "tema": 3,
+      "tema_titulo": "El marco europeo, competencias y objetivos",
+      "enunciado": "¿Cuántos elementos componen el currículo en la LOMLOE según el tema?",
+      "opciones": [
+        "Cuatro: objetivos, contenidos, metodología y evaluación.",
+        "Seis: objetivos, competencias clave, competencias específicas, criterios de evaluación, saberes básicos y situaciones de aprendizaje.",
+        "Cinco: objetivos, competencias, contenidos, metodología y evaluación.",
+        "Ocho, uno por cada competencia clave."
+      ],
+      "correcta": 1,
+      "explicacion": "El listado incluye las situaciones de aprendizaje como elemento curricular.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-028",
+      "tema": 3,
+      "tema_titulo": "El marco europeo, competencias y objetivos",
+      "enunciado": "¿Cuántas competencias específicas tiene la materia Economía y Emprendimiento de 4.º de ESO según el tema?",
+      "opciones": [
+        "Cinco.",
+        "Seis.",
+        "Ocho.",
+        "Siete."
+      ],
+      "correcta": 3,
+      "explicacion": "Van desde analizar fortalezas y debilidades propias hasta construir y analizar prototipos innovadores y sostenibles.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-029",
+      "tema": 3,
+      "tema_titulo": "El marco europeo, competencias y objetivos",
+      "enunciado": "¿Qué autor vincula el modelo competencial con el desarrollo de una escuela neoliberal, al servicio de los intereses del mercado?",
+      "opciones": [
+        "Fernández Enguita.",
+        "Pérez Gómez.",
+        "Roegiers.",
+        "Zabala y Arnau."
+      ],
+      "correcta": 1,
+      "explicacion": "El tema recoge esta crítica y la pregunta sobre los fines últimos de la educación.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-030",
+      "tema": 3,
+      "tema_titulo": "El marco europeo, competencias y objetivos",
+      "enunciado": "Según el tema, la competencia en educación financiera se relaciona especialmente con el ODS:",
+      "opciones": [
+        "ODS 4: Educación de calidad.",
+        "ODS 13: Acción por el clima.",
+        "ODS 16: Paz, justicia e instituciones sólidas.",
+        "ODS 1: Fin de la pobreza."
+      ],
+      "correcta": 3,
+      "explicacion": "La educación financiera puede ayudar a salir de la pobreza; el emprendimiento se vincula al ODS 8.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-031",
+      "tema": 4,
+      "tema_titulo": "La concreción curricular",
+      "enunciado": "En la Comunidad de Madrid, según el tema, ¿qué decreto desarrolla el currículo de la ESO en el primer nivel de concreción?",
+      "opciones": [
+        "Decreto 64/2022, de 20 de julio.",
+        "Decreto 65/2022, de 20 de julio.",
+        "Real Decreto 217/2022, de 29 de marzo.",
+        "Decreto 243/2022, de 5 de abril."
+      ],
+      "correcta": 1,
+      "explicacion": "El Decreto 64/2022 corresponde a Bachillerato; el RD 217/2022 es la norma estatal de ESO.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-032",
+      "tema": 4,
+      "tema_titulo": "La concreción curricular",
+      "enunciado": "La autonomía que los artículos 120 de la LOE y 61 de la LOMLOE reconocen a los centros es:",
+      "opciones": [
+        "Únicamente pedagógica.",
+        "Curricular y de contratación de profesorado.",
+        "Normativa, fiscal y de organización.",
+        "Pedagógica, de organización y de gestión económica."
+      ],
+      "correcta": 3,
+      "explicacion": "De ahí que los centros elaboren su proyecto educativo, proyecto de gestión y normas de organización y funcionamiento.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-033",
+      "tema": 4,
+      "tema_titulo": "La concreción curricular",
+      "enunciado": "¿Cuál de los siguientes NO es uno de los contenidos del PEC señalados en el tema?",
+      "opciones": [
+        "Los resultados individuales de las pruebas de evaluación del alumnado de cada curso.",
+        "Las variables contextuales.",
+        "Los principios de identidad.",
+        "El modelo organizativo."
+      ],
+      "correcta": 0,
+      "explicacion": "El PEC incluye variables contextuales, principios de identidad, concepción pedagógica (con PAD y programaciones) y modelo organizativo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-034",
+      "tema": 4,
+      "tema_titulo": "La concreción curricular",
+      "enunciado": "Según el artículo 125 de la LOE, los centros elaborarán la programación general anual (PGA):",
+      "opciones": [
+        "Al inicio de cada curso.",
+        "Cada cuatro años, junto con el PEC.",
+        "Al finalizar el curso, como memoria.",
+        "Solo cuando lo solicite la inspección."
+      ],
+      "correcta": 0,
+      "explicacion": "La PGA tiene carácter anual, pero con continuidad gracias a los indicadores de logro.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-035",
+      "tema": 4,
+      "tema_titulo": "La concreción curricular",
+      "enunciado": "El cuarto nivel de concreción curricular está formado por:",
+      "opciones": [
+        "La programación didáctica de aula y las unidades didácticas.",
+        "El PEC y la PGA.",
+        "Las adaptaciones curriculares y sus planes de trabajo individualizados (PTI).",
+        "Los reales decretos de enseñanzas mínimas y los decretos autonómicos."
+      ],
+      "correcta": 2,
+      "explicacion": "En este nivel el docente individualiza su trabajo para el alumnado con necesidades específicas de apoyo educativo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-036",
+      "tema": 4,
+      "tema_titulo": "La concreción curricular",
+      "enunciado": "El tercer nivel de concreción curricular es competencia:",
+      "opciones": [
+        "Exclusivamente del Estado.",
+        "Del consejo escolar.",
+        "Del profesorado, que contextualiza los elementos curriculares para su alumnado.",
+        "De las comunidades autónomas."
+      ],
+      "correcta": 2,
+      "explicacion": "Sus documentos fundamentales son la programación didáctica y las unidades didácticas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-037",
+      "tema": 4,
+      "tema_titulo": "La concreción curricular",
+      "enunciado": "¿Quién coordina la elaboración del PEC?",
+      "opciones": [
+        "La inspección educativa en solitario.",
+        "El equipo directivo, con participación de todos los sectores de la comunidad educativa.",
+        "El departamento de orientación.",
+        "La administración local."
+      ],
+      "correcta": 1,
+      "explicacion": "Sigue las directrices del consejo escolar y las propuestas del claustro y de las asociaciones de familias y alumnado.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-038",
+      "tema": 4,
+      "tema_titulo": "La concreción curricular",
+      "enunciado": "¿Qué debe incluir, al menos, la PGA?",
+      "opciones": [
+        "Únicamente la distribución horaria del profesorado.",
+        "Los saberes básicos de cada materia.",
+        "Una introducción con las conclusiones de la memoria del curso anterior, los objetivos del curso y las actuaciones para lograrlos.",
+        "Las adaptaciones curriculares significativas individuales."
+      ],
+      "correcta": 2,
+      "explicacion": "También incluye decisiones anuales como planes de los equipos docentes, sesiones de evaluación y actividades extraescolares.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-039",
+      "tema": 4,
+      "tema_titulo": "La concreción curricular",
+      "enunciado": "¿Cuál de los siguientes es un elemento que debe contemplar una programación didáctica de aula?",
+      "opciones": [
+        "El proyecto de gestión económica del centro.",
+        "El reglamento de régimen interno.",
+        "La contextualización.",
+        "El informe de la inspección."
+      ],
+      "correcta": 2,
+      "explicacion": "También: objetivos, saberes básicos, competencias, metodología, atención a la diversidad, evaluación y unidades didácticas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-040",
+      "tema": 4,
+      "tema_titulo": "La concreción curricular",
+      "enunciado": "¿Qué figura introduce la LOMLOE para incrementar la participación de la comunidad educativa en el centro?",
+      "opciones": [
+        "El coordinador de competencias clave.",
+        "El coordinador de bienestar y protección.",
+        "El tutor de la PGA.",
+        "El delegado de saberes básicos."
+      ],
+      "correcta": 1,
+      "explicacion": "Se menciona al hablar de la elaboración del PEC.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-041",
+      "tema": 5,
+      "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+      "enunciado": "Según el artículo 6 de la LOE, las enseñanzas mínimas requerirán, en las comunidades autónomas que no tienen lengua cooficial, el:",
+      "opciones": [
+        "40 % de los horarios escolares.",
+        "60 % de los horarios escolares.",
+        "50 % de los horarios escolares.",
+        "65 % de los horarios escolares."
+      ],
+      "correcta": 1,
+      "explicacion": "En las comunidades con lengua cooficial es el 50 %.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-042",
+      "tema": 5,
+      "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+      "enunciado": "Los objetivos generales de la etapa de Bachillerato se recogen en la LOE (modificada por la LOMLOE) en el artículo:",
+      "opciones": [
+        "23.",
+        "6.",
+        "120.",
+        "33."
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 23 corresponde a la ESO.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-043",
+      "tema": 5,
+      "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+      "enunciado": "A diferencia de los objetivos generales de etapa, los objetivos didácticos de la programación:",
+      "opciones": [
+        "Se extraen directamente de la legislación educativa.",
+        "Los redacta el docente a partir de los objetivos generales y deben ser coherentes con ellos.",
+        "Los fija el Gobierno previa consulta a las comunidades autónomas.",
+        "Se establecen en el PEC sin intervención del profesorado."
+      ],
+      "correcta": 1,
+      "explicacion": "Conviene plantear metas conceptuales, procedimentales y actitudinales, y relacionarlas con los objetivos de etapa en una tabla.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-044",
+      "tema": 5,
+      "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+      "enunciado": "Los contenidos que se relacionan con las actitudes, los valores y las normas se denominan:",
+      "opciones": [
+        "Conceptuales.",
+        "Procedimentales.",
+        "Actitudinales.",
+        "Metodológicos."
+      ],
+      "correcta": 2,
+      "explicacion": "Los conceptuales se refieren a hechos y conceptos; los procedimentales, a lo metodológico y práctico.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-045",
+      "tema": 5,
+      "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+      "enunciado": "En el ejemplo de secuenciación del tema, la unidad \"Ahorro, riesgo y seguros\" se imparte en:",
+      "opciones": [
+        "La primera evaluación (unidades 1, 2 y 3).",
+        "La tercera evaluación (unidades 7, 8 y 9).",
+        "La segunda evaluación (unidades 4, 5 y 6).",
+        "Se reparte por igual entre las tres evaluaciones."
+      ],
+      "correcta": 2,
+      "explicacion": "La primera evaluación abarca las unidades 1 a 3 y la tercera las unidades 7 a 9.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-046",
+      "tema": 5,
+      "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+      "enunciado": "¿Cuál de las siguientes materias NO figura entre las que, además de las obligatorias, el alumnado de 4.º de ESO elige (tres de entre ellas)?",
+      "opciones": [
+        "Latín.",
+        "Digitalización.",
+        "Expresión Artística.",
+        "Filosofía."
+      ],
+      "correcta": 3,
+      "explicacion": "La lista incluye Biología y Geología, Digitalización, Economía y Emprendimiento, Expresión Artística, Física y Química, FOPP, Latín, Música, Segunda Lengua Extranjera y Tecnología.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-047",
+      "tema": 5,
+      "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+      "enunciado": "Analizar cómo el aumento del salario mínimo interprofesional afecta a empleadores y trabajadores es un ejemplo de:",
+      "opciones": [
+        "Aprendizaje basado en problemas.",
+        "Juego de simulación.",
+        "Actividad de introducción.",
+        "Enseñanza en línea."
+      ],
+      "correcta": 0,
+      "explicacion": "Esta estrategia busca desarrollar habilidades analíticas y de resolución de problemas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-048",
+      "tema": 5,
+      "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+      "enunciado": "Para lograr un aprendizaje significativo, las actividades deben ir:",
+      "opciones": [
+        "De lo abstracto a lo concreto y de lo difícil a lo fácil.",
+        "De lo desconocido a lo conocido y de lo particular a lo general.",
+        "De lo conocido a lo desconocido, de lo general a lo particular, de lo fácil a lo difícil y de lo concreto a lo abstracto.",
+        "De lo teórico a lo práctico, siempre sin conocimientos previos."
+      ],
+      "correcta": 2,
+      "explicacion": "El tema recoge estos cuatro criterios de progresión.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-049",
+      "tema": 5,
+      "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+      "enunciado": "Entre los saberes básicos de Economía y Emprendimiento de 4.º de ESO figura:",
+      "opciones": [
+        "El entorno como fuente de ideas y oportunidades.",
+        "La política monetaria del Banco Central Europeo.",
+        "El cálculo de las cuentas anuales de la empresa.",
+        "Los modelos de crecimiento económico."
+      ],
+      "correcta": 0,
+      "explicacion": "Los otros saberes son el perfil de la persona emprendedora, los recursos para el proyecto y la realización del proyecto emprendedor.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-050",
+      "tema": 5,
+      "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+      "enunciado": "Según Hernández Cardona (2011), citado en el tema, las actividades didácticas son:",
+      "opciones": [
+        "Un complemento opcional de la exposición del profesor.",
+        "Solo un instrumento de calificación.",
+        "Documentos que fija la Administración educativa.",
+        "El auténtico nervio de las unidades didácticas, cuyo diseño es extremadamente importante."
+      ],
+      "correcta": 3,
+      "explicacion": "Se definen como un conjunto de acciones coherentes organizadas para que el alumnado desarrolle sus capacidades.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-051",
+      "tema": 6,
+      "tema_titulo": "La adaptación curricular",
+      "enunciado": "Un colegio al que asisten todos los niños y niñas, pero en el que hay una clase solo para el alumnado con discapacidad, es un ejemplo de:",
+      "opciones": [
+        "Integración.",
+        "Inclusión.",
+        "Segregación.",
+        "Exclusión."
+      ],
+      "correcta": 0,
+      "explicacion": "En la integración comparten espacio, pero con un círculo propio; en la inclusión aprenden en la misma clase con el apoyo necesario.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-052",
+      "tema": 6,
+      "tema_titulo": "La adaptación curricular",
+      "enunciado": "En el caso del alumnado con altas capacidades intelectuales, la Administración puede:",
+      "opciones": [
+        "Escolarizarlos obligatoriamente dos cursos por encima de su edad.",
+        "Anticipar la escolarización hasta un curso por etapa o reducir en un curso la duración de esta.",
+        "Eximirlos de la evaluación psicopedagógica.",
+        "Aplicarles una adaptación curricular significativa de dos niveles inferiores."
+      ],
+      "correcta": 1,
+      "explicacion": "Se tiene en cuenta el equilibrio personal y la socialización del alumno.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-053",
+      "tema": 6,
+      "tema_titulo": "La adaptación curricular",
+      "enunciado": "¿Cuál de las siguientes materias forma parte del ámbito científico-tecnológico de los programas de diversificación curricular?",
+      "opciones": [
+        "Física y Química.",
+        "Geografía e Historia.",
+        "Lengua Castellana y Literatura.",
+        "Lengua Extranjera."
+      ],
+      "correcta": 0,
+      "explicacion": "El ámbito lingüístico-social incluye Geografía e Historia y Lengua Castellana y Literatura.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-054",
+      "tema": 6,
+      "tema_titulo": "La adaptación curricular",
+      "enunciado": "Además de la propuesta del equipo docente, para incorporarse a un programa de diversificación curricular es necesaria:",
+      "opciones": [
+        "La autorización de la inspección educativa en todos los casos.",
+        "Haber repetido dos veces 2.º de ESO.",
+        "Tener cumplidos 18 años.",
+        "La conformidad de las familias o tutores legales y del propio alumno."
+      ],
+      "correcta": 3,
+      "explicacion": "Se aplica a partir de 3.º de ESO y su duración es de dos años.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-055",
+      "tema": 6,
+      "tema_titulo": "La adaptación curricular",
+      "enunciado": "Un alumno de 3.º de ESO con una adaptación curricular significativa trabajaría, según el tema, saberes básicos de:",
+      "opciones": [
+        "2.º de ESO.",
+        "1.º de ESO.",
+        "4.º de Primaria.",
+        "4.º de ESO."
+      ],
+      "correcta": 1,
+      "explicacion": "La adaptación significativa es al menos de dos cursos por debajo del que cursa.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-056",
+      "tema": 6,
+      "tema_titulo": "La adaptación curricular",
+      "enunciado": "Para aplicar una adaptación curricular significativa es necesario, además de su elaboración por el profesorado de cada materia guiado por orientación:",
+      "opciones": [
+        "La aprobación del claustro en pleno.",
+        "Un informe de evaluación psicopedagógica.",
+        "El visto bueno de la dirección del centro de destino.",
+        "Una evaluación externa de la inspección."
+      ],
+      "correcta": 1,
+      "explicacion": "Estas adaptaciones se evalúan de forma individualizada para detectar las necesidades específicas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-057",
+      "tema": 6,
+      "tema_titulo": "La adaptación curricular",
+      "enunciado": "¿Cuál de las siguientes es una función del departamento de orientación señalada en el tema?",
+      "opciones": [
+        "Aprobar el proyecto educativo de centro.",
+        "Elaborar los horarios del profesorado.",
+        "Dirigir la evaluación psicopedagógica del alumnado que la precise.",
+        "Fijar los criterios de promoción del centro."
+      ],
+      "correcta": 2,
+      "explicacion": "También participa en la prevención de problemas de aprendizaje, asesora a las familias y coordina la orientación académica y profesional.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-058",
+      "tema": 6,
+      "tema_titulo": "La adaptación curricular",
+      "enunciado": "El DUA goza de aceptación en el ámbito educativo en parte porque:",
+      "opciones": [
+        "Fue diseñado para el alumnado con discapacidad exclusivamente.",
+        "Propone un currículo único y homogéneo para todo el alumnado.",
+        "Se basa en la clasificación del alumnado por cociente intelectual.",
+        "Tiene base neurocientífica: se apoya en tres subredes cerebrales implicadas en el aprendizaje."
+      ],
+      "correcta": 3,
+      "explicacion": "Su punto de partida es que la rigidez de materiales y métodos, no las capacidades del alumno, genera barreras.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-059",
+      "tema": 6,
+      "tema_titulo": "La adaptación curricular",
+      "enunciado": "La estructura de aprendizaje cooperativo TELI (Team Assisted Individualization) se caracteriza históricamente por:",
+      "opciones": [
+        "Haber sido creada por el CAST en la década de 1990.",
+        "Basarse en la competición entre los grupos.",
+        "Aplicarse solo con alumnado de altas capacidades.",
+        "Datar de la década de 1980 y haberse empleado primero en Matemáticas."
+      ],
+      "correcta": 3,
+      "explicacion": "Hoy se usa en muchas materias y suele incorporar gamificación sin competición entre los integrantes del grupo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "CCE-060",
+      "tema": 6,
+      "tema_titulo": "La adaptación curricular",
+      "enunciado": "Según el RD 217/2022, las medidas de flexibilización y alternativas metodológicas en la evaluación de la lengua extranjera para el alumnado con dificultades de comprensión y expresión:",
+      "opciones": [
+        "En ningún caso se tendrán en cuenta para minorar las calificaciones obtenidas.",
+        "Implican siempre una adaptación curricular significativa.",
+        "Se aplican únicamente a alumnado con discapacidad.",
+        "Impiden la promoción y la titulación."
+      ],
+      "correcta": 0,
+      "explicacion": "La normativa busca que las adaptaciones no perjudiquen la calificación del alumnado.",
+      "origen": "Banco generado"
+    }
+  ]
+}

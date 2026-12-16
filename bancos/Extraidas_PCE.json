@@ -1,0 +1,1217 @@
+{
+ "asignatura": "PCE",
+ "nombre": "Procesos y contextos educativos",
+ "version": 1,
+ "preguntas": [
+  {
+   "id": "PCE-X001",
+   "tema": 7,
+   "enunciado": "El concepto de competencia:",
+   "opciones": [
+    "Incluye capacidades, habilidades, destrezas, valores y conocimientos.",
+    "Incluye solo valores y conocimientos.",
+    "Incluye capacidades, valores y conocimientos.",
+    "Incluye habilidades, destrezas y conocimientos."
+   ],
+   "correcta": 0,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X002",
+   "tema": 1,
+   "enunciado": "¿Qué caracteriza el modelo sociotécnico de organización escolar?",
+   "opciones": [
+    "El poder se ejerce de arriba abajo.",
+    "equipo directivo está subordinado a las decisiones de los miembros.",
+    "La presencia de técnicos en el centro educativo.",
+    "El poder se ejerce de abajo arriba."
+   ],
+   "correcta": 0,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X003",
+   "tema": 2,
+   "enunciado": "¿Cuál de las siguientes es una medida específica de atención a la diversidad?",
+   "opciones": [
+    "Apoyo en grupos ordinarios mediante un segundo profesor dentro del aula.",
+    "Adaptaciones curriculares significativas de los elementos del currículo para alumnado NEE.",
+    "Agrupamientos flexibles.",
+    "Desdoblamientos de grupos."
+   ],
+   "correcta": 1,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X004",
+   "tema": 6,
+   "enunciado": "¿Qué es el efecto Pigmalión?",
+   "opciones": [
+    "La forma en la que los estudiantes condicionan las expectativas del docente.",
+    "Todas son incorrectas.",
+    "Que las expectativas del profesorado pueden terminar cumpliéndose por su efecto directo en la motivación del alumnado.",
+    "Que el docente nunca llega a conocer bien a sus estudiantes."
+   ],
+   "correcta": 2,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X005",
+   "tema": 2,
+   "enunciado": "La Zona de Desarrollo Próximo (ZDP), podría definirse como:",
+   "opciones": [
+    "La distancia entre lo que sabe/sabe hacer un alumno y lo que puede saber/saber hacer de forma autonoma.",
+    "Lo que sabe/sabe hacer un estudiante en el momento de empezar el aprendizaje.",
+    "La distancia entre lo que sabe/sabe hacer un alumno y lo que puede saber/saber hacer con asistencia.",
+    "Lo que sabe/sabe hacer un estudiante en el momento de concluir el aprendizaje."
+   ],
+   "correcta": 2,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X006",
+   "tema": 7,
+   "enunciado": "¿Cuáles son las áreas de intervención de la acción tutorial en la escuela?",
+   "opciones": [
+    "Educación en la convivencia, educación en el equilibrio afectivo, educación de la motivación y el esfuerzo, orientación académica y profesional.",
+    "Prevención de las dificultades de aprendizaje, ajustar la respuesta educativa a las necesidades particulares del alumnado, elaborar un consejo orientador.",
+    "El sistema educativo, las organizaciones, el entorno comunitario.",
+    "La coordinación con el equipo docente, con la gente del barrio, con el grupo de alumnos y con el departamento de orientación."
+   ],
+   "correcta": 0,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X007",
+   "tema": 4,
+   "enunciado": "La legislación en la que se introdujo el Plan de Mejora es…",
+   "opciones": [
+    "la LGE",
+    "la LOMCE",
+    "la LOMLOE",
+    "la LOE"
+   ],
+   "correcta": 2,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X008",
+   "tema": 4,
+   "enunciado": "¿Cuál de los siguientes NO es un documento del centro escolar?",
+   "opciones": [
+    "Plan de convivencia.",
+    "Reglamento de régimen interno.",
+    "Programación general anual.",
+    "Plan de integración familiar."
+   ],
+   "correcta": 3,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X009",
+   "tema": 7,
+   "enunciado": "Según la teoría constructivista...",
+   "opciones": [
+    "El aprendizaje se produce por un proceso de modificación interno- afectiva por parte del alumnado. Es un proceso interactivo entre la información y el alumno.",
+    "El aprendizaje se da como un cambio en la conducta observable a través de un estímulo externo.",
+    "El conocimiento no es una herramienta neutral y el papel del docente es ser consciente del tipo de valores ideológicos que se hallan implícitos en aquello que enseña.",
+    "El aprendizaje es fruto de una construcción personal que el alumno hace de la situación (sus estructuras previas de conocimiento condicionarán la interpretación de la experiencia y el aprendizaje)."
+   ],
+   "correcta": 3,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X010",
+   "tema": 3,
+   "enunciado": "¿Cuál de los siguientes principios es fundamental para el Plan de Atención a la Diversidad en el sistema educativo español?",
+   "opciones": [
+    "La promoción de la competitividad entre los alumnos.",
+    "La segregación de los alumnos con necesidades educativas especiales.",
+    "La atención individualizada a las necesidades de cada alumno.",
+    "La homogeneización de los grupos de alumnos."
+   ],
+   "correcta": 2,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X011",
+   "tema": 1,
+   "enunciado": "¿Qué agentes educativos son objeto de una evaluación?",
+   "opciones": [
+    "Los alumnos únicamente.",
+    "El claustro de profesores, el consejo escolar y las familias.",
+    "Los alumnos, los profesores y los jefe de estudios.",
+    "Los alumnos, profesores, estrategias de enseñanza, el contexto del centro."
+   ],
+   "correcta": 3,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X012",
+   "tema": 1,
+   "enunciado": "Entre las competencias del consejo escolar está...",
+   "opciones": [
+    "Supervisar al personal docente.",
+    "Seleccionar al director del centro.",
+    "Establecer los criterios de evaluación.",
+    "Organizar los horarios de las clases de los docentes."
+   ],
+   "correcta": 1,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X013",
+   "tema": 4,
+   "enunciado": "Herramienta para gestionar los recursos humanos, materiales y económicos del centro.",
+   "opciones": [
+    "Reglamento de Régimen Interno",
+    "Plan de Convivencia",
+    "PAT",
+    "Plan de Gestión del Centro"
+   ],
+   "correcta": 3,
+   "origen": "Examen Autoevaluación PCE.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X014",
+   "tema": 8,
+   "enunciado": "¿Qué tipo de evaluación es acumulativa y asociada a una decisión cuantificadora o cuantitativa?",
+   "opciones": [
+    "Evaluación Criterial",
+    "Evaluación Exhaustiva",
+    "Evaluación Diagnóstica",
+    "Evaluación Sumativa"
+   ],
+   "correcta": 3,
+   "origen": "Test Autoevaluacion.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X015",
+   "tema": 2,
+   "enunciado": "La jornada escolar puede ser:",
+   "opciones": [
+    "Disciplinar o multidisciplinar.",
+    "Extensa o corta.",
+    "General e intensiva",
+    "Partida o continua."
+   ],
+   "correcta": 3,
+   "origen": "Test Autoevaluacion.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X016",
+   "tema": 5,
+   "enunciado": "Cuáles son las Característica de la tutoría:",
+   "opciones": [
+    "Puntual.",
+    "Solo trimestral.",
+    "Opcional para docentes.",
+    "Proceso continuo."
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X017",
+   "tema": 3,
+   "enunciado": "Las AMPAS son asociaciones:",
+   "opciones": [
+    "Órganos directivos del centro.",
+    "Empresas privadas.",
+    "Con ánimo de lucro.",
+    "Asociaciones sin ánimo de lucro."
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X018",
+   "tema": 1,
+   "enunciado": "NO se podrá acceder a los CF de GM y a las pruebas para la obtención de los títulos:",
+   "opciones": [
+    "Acreditando tener un máximo de dos materias pendientes en el conjunto de los dos primeros cursos del Bachillerato Unificado y Polivalente",
+    "Acreditando que has superado primaria",
+    "Acreditando estar en posesión de: Graduado ESO; Técnico Auxiliar; Técnico; título de Bachiller superior (sin COU/PREU)",
+    "Acreditando haber superado el segundo curso del primer ciclo experimental de reforma de las enseñanzas medias."
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X019",
+   "tema": 3,
+   "enunciado": "Sobre la Ley Moyano (1857), ¿cuál de las siguientes afirmaciones es correcta?",
+   "opciones": [
+    "Consolidó definitivamente el sistema educativo liberal y es la ley educativa más larga de la historia de España.",
+    "Fue producto del consenso entre tradicionalistas y carlistas.",
+    "Fue una norma efímera que apenas tuvo aplicación.",
+    "Suprimió de raíz la enseñanza privada."
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X020",
+   "tema": 8,
+   "enunciado": "¿Qué es una Cualificación Profesional?",
+   "opciones": [
+    "Competencias no evaluables",
+    "Ninguna respuesta es válida",
+    "Competencias profesionales con significación para el empleo que NO son objeto de los correspondientes procedimientos de evaluación y acreditación",
+    "Competencias profesionales con significación para el empleo que son objeto de los correspondientes procedimientos de evaluación y acreditación"
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X021",
+   "tema": 5,
+   "enunciado": "Cuál es el Objetivo de la tutoría:",
+   "opciones": [
+    "Calificaciones finales.",
+    "Evitar continuidad.",
+    "Personalización y prevención.",
+    "Solo sanciones."
+   ],
+   "correcta": 2,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X022",
+   "tema": 7,
+   "enunciado": "Los fines de los centros de FP:",
+   "opciones": [
+    "Exclusivamente investigación.",
+    "Educación universitaria.",
+    "Formación militar.",
+    "Cualificación, acreditación, orientación."
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X023",
+   "tema": 5,
+   "enunciado": "A qué nos referimos cuando hablamos de Código tutor:",
+   "opciones": [
+    "Solo criterios económicos.",
+    "Beneficencia, no maleficencia, confidencialidad.",
+    "Normativa municipal.",
+    "Ley."
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X024",
+   "tema": 7,
+   "enunciado": "Según las características de la LODE",
+   "opciones": [
+    "Se fijan los derechos básicos reconocidos en el ámbito educativo",
+    "No todos los españoles pueden acceder a tener educación superior",
+    "La educación será obligatoria y pero no gratuita en el nivel de educación general básica",
+    "Ninguna respuesta es válida"
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X025",
+   "tema": 7,
+   "enunciado": "Con la LOMLOE, podrá pasarse de curso con dos suspensos como máximo y podrá obtenerse el título, excepcionalmente, con una materia suspensa en:",
+   "opciones": [
+    "la Educación Primaria",
+    "la ESO",
+    "el Bachillerato",
+    "laFP"
+   ],
+   "correcta": 2,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X026",
+   "tema": 2,
+   "enunciado": "En cuanto al profesorado de la FP",
+   "opciones": [
+    "Si es necesario que tenga titulación",
+    "Ninguna respuesta es válida",
+    "Noesnecesario que tenga una titulación",
+    "No se podrá incorporar profesores especialistas"
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X027",
+   "tema": 5,
+   "enunciado": "En el proceso de aprendizaje y atención individualizada",
+   "opciones": [
+    "Corresponde a los profesores promover las medidas necesarias para que la tutoría personal del alumnado y la orientación educativa, psicopedagógica y profesional, constituyan un elemento fundamental en la ordenación de esta etapa",
+    "Noestáregulado a quién corresponde promover este tema",
+    "Corresponde a los padres promover las medidas necesarias para que la tutoría personal del alumnado y la orientación educativa, psicopedagógica y profesional, constituyan un elemento fundamental en la ordenación de esta etapa",
+    "Corresponde a las Administraciones educativas promover las medidas necesarias para que la tutoría personal del alumnado y la orientación educativa, psicopedagógica y profesional, constituyan un elemento fundamental en la ordenación de esta etapa"
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X028",
+   "tema": 2,
+   "enunciado": "Sobre la PGA",
+   "opciones": [
+    "No se hace un seguimiento periódico del grado de cumplimiento",
+    "Al finalizar el año escolar, el equipo directivo lo evalúa",
+    "El seguimiento solo se hace por el profesor y no por el equipo directivo",
+    "Todos los colegios no tiene por qué elaborar uno"
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X029",
+   "tema": 1,
+   "enunciado": "Los cambios en la LOPEG son:",
+   "opciones": [
+    "Dirección 2 años.",
+    "Autonomía y dirección 4 años.",
+    "Jubilación 55.",
+    "Sin familias."
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X030",
+   "tema": 7,
+   "enunciado": "El sistema educativo español, se inspira en los siguientes principios:",
+   "opciones": [
+    "Solo enElesfuerzo compartido por alumnado, familias, profesores, centros, Administraciones, instituciones y el conjunto de la sociedad",
+    "Solo en El reconocimiento del papel que corresponde a los padres, madres y tutores legales como primeros responsables de la educación de sus hijos",
+    "Solo La autonomía para establecer y adecuar las actuaciones organizativas y curriculares en el marco de las competencias y responsabilidades que corresponden al Estado",
+    "En todos los principios que figuran aquí y en algunos más"
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X031",
+   "tema": 1,
+   "enunciado": "En la LODE:",
+   "opciones": [
+    "Se crean los Consejos escolares.",
+    "Secierran centros.",
+    "Seeliminan conciertos.",
+    "Se suprimen las subvenciones."
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X032",
+   "tema": 5,
+   "enunciado": "En el bienio conservador se produjo:",
+   "opciones": [
+    "Se prohíben las oposiciones.",
+    "Se deroga el bachillerato.",
+    "La implantación de la coeducación.",
+    "Se suprime la Inspección Central."
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X033",
+   "tema": 7,
+   "enunciado": "Según la constitución:",
+   "opciones": [
+    "La educación no tiene artículos en la constitución",
+    "Los poderes públicos garantizan el derecho que asiste a los padres para que sus hijos reciban la formación religiosa y moral que esté de acuerdo con sus propias convicciones",
+    "Los poderes públicos NO garantizan el derecho que asiste a los padres para que sus hijos reciban la formación religiosa y moral que esté de acuerdo con sus propias convicciones",
+    "Los poderes públicos no tienen nada que ver con los padres en materia de educación"
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X034",
+   "tema": 4,
+   "enunciado": "Los Protocolos en la LOMLOE se refieren:",
+   "opciones": [
+    "Solo a los conflictos entre docentes.",
+    "Solo al absentismo.",
+    "Acoso, ciberacoso, sexual, género.",
+    "Solo al acoso escolar."
+   ],
+   "correcta": 2,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X035",
+   "tema": 1,
+   "enunciado": "Según la constitución Española:",
+   "opciones": [
+    "Se reconoce que las universidades no tienen autonomía",
+    "Ni los profesores, ni los padres y, ni en su caso, los alumnos intervendrán en el control y gestión de todos los centros sostenidos por la Administración con fondos públicos, en los términos que la ley establezca",
+    "Los poderes públicos NO ayudarán a los centros docentes a que reúnan los requisitos que la ley establezca",
+    "Los poderes públicos garantizan el derecho de todos a la educación, mediante una programación general de la enseñanza, con participación efectiva de todos los sectores afectados y la creación de centros docentes"
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X036",
+   "tema": 7,
+   "enunciado": "La educación",
+   "opciones": [
+    "Es una necesidad para la sociedad",
+    "Solo las sociedades poco avanzadas la necesitan",
+    "No tiene nada que ver con el desarrollo de Una sociedad",
+    "NO tiene nada que ver con el progreso"
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X037",
+   "tema": 4,
+   "enunciado": "El Decreto del 25 de octubre de 1868 consideró la secundaria:",
+   "opciones": [
+    "Exclusivamente técnica.",
+    "Independiente de primaria.",
+    "Obligatoria.",
+    "Suplemento de primaria."
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X038",
+   "tema": 1,
+   "enunciado": "Un rasgo NO propio de la LGE 1970:",
+   "opciones": [
+    "Sistema unitario.",
+    "Fin subsidiariedad.",
+    "Escolarización 6-14.",
+    "Descentralización plena."
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X039",
+   "tema": 7,
+   "enunciado": "Algunos ejes transversales de la LOMLOE son",
+   "opciones": [
+    "Los derechos fundamentales y la educación para la diversidad",
+    "Todas son correctas",
+    "La Educación para la ciudadanía",
+    "Los derechos de la infancia y la perspectiva de género y coeducación"
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X040",
+   "tema": 7,
+   "enunciado": "En cuanto a la oferta de la FP a distancia, ¿cuál de las siguientes afirmaciones no es válida?",
+   "opciones": [
+    "Durante un mismo curso académico, un alumno no podrá estar matriculado en el mismo módulo profesional a distancia y en régimen presencial",
+    "El número máximo de convocatorias será mayor que el establecido para el régimen presencial",
+    "Podrán ser ofertados a distancia los módulos profesionales que se determinen en cada título por la norma (Real Decreto) que lo regule",
+    "Quienes deseen acceder a las enseñanzas de FP en régimen de educación a distancia, tendrán que acreditar que cumplen los requisitos académicos de acceso a la formación profesional de grado medio y de grado superior."
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X041",
+   "tema": 7,
+   "enunciado": "La enseñanza básica comprende:",
+   "opciones": [
+    "La educación primaria y la ESO",
+    "La educación primaria, la ESO y el Bachillerato",
+    "La educación infantil y la primaria",
+    "Ninguna respuesta es correcta"
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X042",
+   "tema": 1,
+   "enunciado": "La Ley de Ordenación de la Enseñanza Media, de 26 de febrero de 1953, disponía la creación del Servicio de Orientación Psicotécnica, en cuales de las siguiente NO fijaba sus servicios en:",
+   "opciones": [
+    "Métodos didácticos y educativos",
+    "Selección y orientación escolar y profesional",
+    "Niños con problemas de exclusión social",
+    "Problemas de adaptación e higiene mental."
+   ],
+   "correcta": 2,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X043",
+   "tema": 1,
+   "enunciado": "La LOMLOE:",
+   "opciones": [
+    "Permite cursar el bachillerato progresivo en 3 años",
+    "Permite cursar el BUP en 3 años",
+    "Permite cursar el bachillerato progresivo en 2 años",
+    "Implanta de nuevo el título de BUP"
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X044",
+   "tema": 1,
+   "enunciado": "Entre las Competencias del Consejo Escolar podemos señalar:",
+   "opciones": [
+    "Aprobar PGA y criterios de admisión.",
+    "Evaluar individualmente al alumnado.",
+    "Elaborar UDIs.",
+    "Programación aula."
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X045",
+   "tema": 3,
+   "enunciado": "En la LOE y PCPI:",
+   "opciones": [
+    "Solo bachillerato.",
+    "Formación exclusivamente práctica.",
+    "Módulos específicos, generales y voluntarios.",
+    "Exámenes Únicos de acceso. "
+   ],
+   "correcta": 2,
+   "origen": "PCE test evaluación intento 1.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X046",
+   "tema": 7,
+   "enunciado": "¿Cuál de las siguientes afirmaciones no es correcta?",
+   "opciones": [
+    "La educación es solo para aprender temas técnicos",
+    "Elart. 27.2 de la CE señala que la educación tendrá por objeto el pleno desarrollo de la personalidad humana",
+    "La educación debe transmitir valores",
+    "La educación no consiste sólo en la mera transmisión de conocimientos"
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X047",
+   "tema": 7,
+   "enunciado": "La ley educativa española que ha estado en vigor más tiempo es:",
+   "opciones": [
+    "La Ley General de Educación",
+    "La LOGSE",
+    "La ley educativa española que ha estado en vigor más tiempo es",
+    "La LOE"
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X048",
+   "tema": 4,
+   "enunciado": "La PGA incluye:",
+   "opciones": [
+    "Recreos.",
+    "Solo horarios del profesorado.",
+    "El menú del comedor.",
+    "Proyectos, currículo, normas, planes."
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X049",
+   "tema": 2,
+   "enunciado": "La dimensión psicológica de la educación:",
+   "opciones": [
+    "Ninguna respuesta es válida",
+    "Se relaciona con las motivaciones del padre",
+    "Se relaciona con las motivaciones del profesor",
+    "Se relaciona con las motivaciones y los intereses del educando"
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X050",
+   "tema": 3,
+   "enunciado": "El Claustro es:",
+   "opciones": [
+    "Comité municipal.",
+    "Órgano de participación docente.",
+    "Asociación de familias.",
+    "Órgano externo."
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X051",
+   "tema": 1,
+   "enunciado": "Los Centros con la LOE:",
+   "opciones": [
+    "Son públicos, privados y concertados.",
+    "Son solo públicos.",
+    "Son solo privados.",
+    "Son exclusivamente centros rurales."
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X052",
+   "tema": 1,
+   "enunciado": "Dentro del catálogo de cualificaciones, la cualificación de nivel 3",
+   "opciones": [
+    "Es la que se imparte en los Centros de formación de Grado Medio (CFGM)",
+    "Es la que se imparte en los estudios universitarios (EEUU)",
+    "Ninguna respuesta es válida",
+    "Es la que se imparte en los Centros de formación de Grado Superior (CFGS)"
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X053",
+   "tema": 1,
+   "enunciado": "Para acceder a los CF de GM es necesario",
+   "opciones": [
+    "Ninguna respuesta es válida",
+    "Se puede acceder directamente sin más",
+    "Estar en posesión del título de Bachiller",
+    "Es necesario ira la universidad"
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X054",
+   "tema": 1,
+   "enunciado": "En la Ley Moyano, la segunda enseñanza:",
+   "opciones": [
+    "Sereducía a tres años comunes.",
+    "Abarcaba seis años de estudios generales.",
+    "Se impartía solo en universidades.",
+    "Eraun apéndice opcional."
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X055",
+   "tema": 2,
+   "enunciado": "Entre las funciones de los centros FP:",
+   "opciones": [
+    "Vinculos productivos, FCT, orientación.",
+    "Regular universidad.",
+    "Solo formación teórica.",
+    "Organizar oposiciones."
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X056",
+   "tema": 1,
+   "enunciado": "Sobre el Catálogo de títulos de FP y efectos de los títulos, ¿cuál de las siguientes afirmaciones no es correcta?",
+   "opciones": [
+    "Técnico Superior dará derecho al acceso directo a los estudios universitarios",
+    "Título de Técnico permite el acceso a cualquier Bachillerato, más las convalidaciones de Bachillerato que determine el Gobierno",
+    "Los títulos de Técnico y Técnico Superior tienen carácter oficial, validez académica, profesional España y en toda la UE",
+    "Título de técnico de FP obtendrá el título de Bachiller si supera las materias comunes del Bachillerato"
+   ],
+   "correcta": 2,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X057",
+   "tema": 1,
+   "enunciado": "¿Cuál no es una caracteristica de la autonomía?",
+   "opciones": [
+    "La posibilidad pedagógica de concretar el currículo con ajustes al contexto.",
+    "La libertad de organización y acción",
+    "Lapotestad para establecer sus normas de convivencia",
+    "Total y absoluta capacidad de organización y gestión"
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X058",
+   "tema": 4,
+   "enunciado": "El Lema educativo regeneracionista es:",
+   "opciones": [
+    "Universidad o nada.",
+    "Salvar a España por la escuela.",
+    "Todo por la Iglesia.",
+    "Escuela sin patria."
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X059",
+   "tema": 1,
+   "enunciado": "Cuáles son los tipos de centros de FP:",
+   "opciones": [
+    "Solo concertados.",
+    "Públicos o privados, subvenciones.",
+    "Solo públicos.",
+    "Exclusivamente privados internacionales."
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X060",
+   "tema": 1,
+   "enunciado": "El proyecto educativo recoge la concreción del currículo",
+   "opciones": [
+    "En todos los centros",
+    "Solo en centros públicos",
+    "Solo en centros concertados",
+    "Solo en los centros privados"
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X061",
+   "tema": 1,
+   "enunciado": "Para acceder a los CF de GM es necesario",
+   "opciones": [
+    "Depende de cada comunidad autónoma",
+    "Ninguna respuesta es válida",
+    "El título de Graduado en ESO o de un nivel académico superior",
+    "Noesnecesario haber superado ninguna prueba ni tener el título de ESO"
+   ],
+   "correcta": 2,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X062",
+   "tema": 5,
+   "enunciado": "El CCP lo componen:",
+   "opciones": [
+    "Director, jefe, jefes de departamento.",
+    "Personal administrativo.",
+    "Alumnos.",
+    "Solo el tutor y orientador."
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X063",
+   "tema": 7,
+   "enunciado": "Para muchos especialistas lo fundamental en la educación moral es",
+   "opciones": [
+    "No se genera en situaciones de reflexión",
+    "Que la educación de los valores nunca se logra en situaciones practicas",
+    "Que la educación de los valores nunca se logra cuando son realizados",
+    "Que la educación de los valores se logra cuando son realizados, por lo tanto en situaciones prácticas"
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X064",
+   "tema": 4,
+   "enunciado": "Según la Ley Moyano, la primera enseñanza se dividía en:",
+   "opciones": [
+    "General y orientada.",
+    "Técnica y humanística.",
+    "Elemental y superior.",
+    "Inicial y avanzada."
+   ],
+   "correcta": 2,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X065",
+   "tema": 7,
+   "enunciado": "¿Qué edad comprende la educación infantil?",
+   "opciones": [
+    "desde2 a3 años",
+    "desdela2 años",
+    "De0 a5 baños",
+    "Desde el nacimiento hasta los 6 años"
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X066",
+   "tema": 6,
+   "enunciado": "Los Departamentos Didácticos se encargan:",
+   "opciones": [
+    "De la programación didáctica.",
+    "Del presupuesto.",
+    "Organizan las tutorías.",
+    "Dirigen el comedor escolar."
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X067",
+   "tema": 4,
+   "enunciado": "la definición de alumnos ACNEES incluye:",
+   "opciones": [
+    "Estudiantes repetidores.",
+    "Altas capacidades.",
+    "Discapacidades y trastornos.",
+    "Solo dificultades instrumentales."
+   ],
+   "correcta": 2,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X068",
+   "tema": 1,
+   "enunciado": "Con la LOE:",
+   "opciones": [
+    "Se integra la FP Básica y se facilita continuidad.",
+    "seendurece el acceso a la FP",
+    "Sereduce la duración de los ciclos.",
+    "Se eliminan todos los títulos."
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X069",
+   "tema": 7,
+   "enunciado": "Durante el Sistema educativo franquista existia:",
+   "opciones": [
+    "Escuela mixta.",
+    "Eliminación inspección eclesiástica.",
+    "Autonomía universitaria plena.",
+    "Educación católica y segregación."
+   ],
+   "correcta": 3,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X070",
+   "tema": 3,
+   "enunciado": "La evaluación del proyecto educativo será competencia de",
+   "opciones": [
+    "Solo del director",
+    "Solo de los padres",
+    "El consejo escolar del centro",
+    "Solo de los profesores"
+   ],
+   "correcta": 2,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X071",
+   "tema": 2,
+   "enunciado": "Con la LOGSE se modifica:",
+   "opciones": [
+    "Especialización docente.",
+    "Elimina bachillerato.",
+    "Escolaridad 14.",
+    "Elimina infantil."
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X072",
+   "tema": 1,
+   "enunciado": "¿Qué es FP para el empleo?",
+   "opciones": [
+    "Acciones de que alguien sea contratado sin recibir formación.",
+    "Acciones de inserción, reinserción y formación permanente de los trabajadores",
+    "Acciones de encaminada a que una persona haga estudios universitarios",
+    "La posibilidad de acceder a la prestación por desempleo"
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X073",
+   "tema": 7,
+   "enunciado": "¿Cuáles es un fin de la educación?",
+   "opciones": [
+    "No tener que volver a enseñar un tema",
+    "Que todos los alumnos formen grupos",
+    "La calidad de la enseñanza",
+    "Que todos los alumnos suspendan"
+   ],
+   "correcta": 2,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X074",
+   "tema": 4,
+   "enunciado": "El Plan de convivencia se en carga de:",
+   "opciones": [
+    "Esunregistro de incidencias.",
+    "Las actividades, derechos, medidas y la prevención.",
+    "Solo las sanciones.",
+    "Solo de normas disciplinarias."
+   ],
+   "correcta": 1,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X075",
+   "tema": 1,
+   "enunciado": "En el Consejo Escolar:",
+   "opciones": [
+    "El Secretario participa con voz sin voto.",
+    "Está compuesto solo por docentes.",
+    "Solo lo componen padres y madres.",
+    "No hay presencia del municipio. "
+   ],
+   "correcta": 0,
+   "origen": "PCE test evaluación intento 2.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real"
+  }
+ ]
+}

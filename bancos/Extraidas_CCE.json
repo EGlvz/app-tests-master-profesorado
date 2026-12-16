@@ -1,0 +1,4263 @@
+{
+ "asignatura": "CCE",
+ "nombre": "Currículos y complementos disciplinares en Economía",
+ "version": 1,
+ "preguntas": [
+  {
+   "id": "CCE-X001",
+   "tema": 1,
+   "enunciado": "¿Cuál es uno de los principales objetivos de la educación económica en la sociedad actual?",
+   "opciones": [
+    "Formar exclusivamente expertos financieros.",
+    "Preparar para ejercer profesiones bancarias.",
+    "Comprender y afrontar los desafíos económicos de forma informada.",
+    "Sustituir otras materias del currículo."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X002",
+   "tema": 1,
+   "enunciado": "La educación económica fomenta principalmente:",
+   "opciones": [
+    "La memorización de datos históricos.",
+    "El pensamiento crítico y la resolución de problemas.",
+    "El estudio exclusivo de las finanzas empresariales.",
+    "La especialización temprana."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X003",
+   "tema": 1,
+   "enunciado": "La inclusión de la economía en el currículo español busca favorecer:",
+   "opciones": [
+    "Solo el acceso a estudios universitarios.",
+    "La preparación para oposiciones.",
+    "La ciudadanía informada.",
+    "El estudio exclusivo de los mercados financieros."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X004",
+   "tema": 1,
+   "enunciado": "¿Cuál de las siguientes habilidades prácticas pretende desarrollar la economía?",
+   "opciones": [
+    "Interpretar textos literarios.",
+    "Analizar datos económicos.",
+    "Traducir documentos.",
+    "Diseñar campañas publicitarias."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X005",
+   "tema": 1,
+   "enunciado": "La economía contribuye a la preparación para el mundo laboral porque permite comprender:",
+   "opciones": [
+    "El funcionamiento del mercado de trabajo.",
+    "Exclusivamente la contabilidad empresarial.",
+    "Únicamente el comercio internacional.",
+    "Solo la gestión de recursos humanos."
+   ],
+   "correcta": 0,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X006",
+   "tema": 1,
+   "enunciado": "Según el texto, la economía fomenta el espíritu emprendedor mediante:",
+   "opciones": [
+    "La reducción del consumo.",
+    "La repetición de procedimientos.",
+    "La identificación de oportunidades de negocio.",
+    "La eliminación del riesgo empresarial."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X007",
+   "tema": 1,
+   "enunciado": "Según Smith (2010), la economía permite desarrollar principalmente:",
+   "opciones": [
+    "Capacidades deportivas.",
+    "Pensamiento crítico y razonamiento lógico-matemático.",
+    "Habilidades artísticas.",
+    "Competencias lingüísticas."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X008",
+   "tema": 1,
+   "enunciado": "Según Keynes (1936), la comprensión del presupuesto, el ahorro y la inversión favorece:",
+   "opciones": [
+    "La alfabetización digital.",
+    "La alfabetización financiera.",
+    "La educación física.",
+    "La formación técnica industrial."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X009",
+   "tema": 1,
+   "enunciado": "El aprendizaje cooperativo en economía favorece:",
+   "opciones": [
+    "El trabajo individual.",
+    "La competencia entre estudiantes.",
+    "El trabajo en equipo y la colaboración.",
+    "La reducción de la comunicación."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X010",
+   "tema": 1,
+   "enunciado": "El pensamiento crítico en economía implica:",
+   "opciones": [
+    "Aceptar toda la información sin cuestionarla.",
+    "Examinar diferentes perspectivas y evidencias.",
+    "Rechazar los datos estadísticos.",
+    "Memorizar teorías económicas."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X011",
+   "tema": 1,
+   "enunciado": "El razonamiento lógico-matemático permite:",
+   "opciones": [
+    "Interpretar gráficos, tablas y datos económicos.",
+    "Diseñar páginas web.",
+    "Elaborar documentos legales.",
+    "Aprender idiomas extranjeros."
+   ],
+   "correcta": 0,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X012",
+   "tema": 1,
+   "enunciado": "¿Cuál de los siguientes conceptos se menciona como cuantitativo en economía?",
+   "opciones": [
+    "Cultura organizativa.",
+    "Motivación laboral.",
+    "Inflación.",
+    "Liderazgo."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X013",
+   "tema": 1,
+   "enunciado": "La alfabetización financiera ayuda a comprender:",
+   "opciones": [
+    "Los ingresos, gastos y tipos de interés",
+    "Únicamente los impuestos.",
+    "Solo las cuentas bancarias.",
+    "Exclusivamente las inversiones bursátiles."
+   ],
+   "correcta": 0,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X014",
+   "tema": 1,
+   "enunciado": "Una ventaja de la alfabetización financiera es:",
+   "opciones": [
+    "Evitar trampas financieras.",
+    "Eliminar completamente los riesgos económicos.",
+    "Garantizar riqueza inmediata.",
+    "Sustituir el asesoramiento profesional."
+   ],
+   "correcta": 0,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X015",
+   "tema": 1,
+   "enunciado": "Según Froyen y Larch (2015), los docentes especializados están mejor preparados para:",
+   "opciones": [
+    "Enseñar cualquier materia.",
+    "Transmitir conocimientos económicos de forma precisa.",
+    "Gestionar centros educativos.",
+    "Elaborar legislación educativa."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X016",
+   "tema": 1,
+   "enunciado": "Según Walstad (2016), los docentes especializados destacan por:",
+   "opciones": [
+    "Conocer únicamente teorías clásicas.",
+    "Estar actualizados sobre avances y cambios de la disciplina.",
+    "Dedicar menos tiempo a la formación.",
+    "Rechazar ejemplos actuales."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X017",
+   "tema": 1,
+   "enunciado": "¿Qué organización mejora la enseñanza de la economía en EE.UU.?",
+   "opciones": [
+    "INTEF.",
+    "CEMFI.",
+    "Council for Economic Education (CEE).",
+    "Asociación Española de Economía."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X018",
+   "tema": 1,
+   "enunciado": "¿Cuál es una contribución de la especialidad de economía?",
+   "opciones": [
+    "Sustituir la acción política.",
+    "Informar la toma de decisiones económicas.",
+    "Eliminar las crisis económicas.",
+    "Reducir la intervención empresarial."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X019",
+   "tema": 1,
+   "enunciado": "La adaptación a los cambios económicos y tecnológicos incluye:",
+   "opciones": [
+    "Ignorar la globalización.",
+    "Analizar el crecimiento económico y la automatización.",
+    "Evitar la innovación.",
+    "Reducir la formación especializada."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X020",
+   "tema": 1,
+   "enunciado": "La vinculación de la economía con el mundo laboral permite:",
+   "opciones": [
+    "Analizar la oferta y demanda de trabajo.",
+    "Sustituir a las empresas en sus decisiones.",
+    "Eliminar el desempleo.",
+    "Regular directamente los salarios."
+   ],
+   "correcta": 0,
+   "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X021",
+   "tema": 2,
+   "enunciado": "¿Cuál fue una de las principales novedades educativas introducidas por la Constitución de Cádiz de 1812?",
+   "opciones": [
+    "La obligatoriedad de la enseñanza secundaria.",
+    "La universalidad de la educación primaria y la uniformidad de los planes de enseñanza.",
+    "La creación de la Formación Profesional.",
+    "La descentralización educativa."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X022",
+   "tema": 2,
+   "enunciado": "¿Qué documento aprobado en 1814 intentó desarrollar los principios educativos de la Constitución de 1812?",
+   "opciones": [
+    "Plan Pidal.",
+    "Ley Moyano.",
+    "Informe Quintana.",
+    "Reglamento Calomarde."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X023",
+   "tema": 2,
+   "enunciado": "¿Qué característica NO era propia del Reglamento General de Instrucción Pública de 1821?",
+   "opciones": [
+    "División en primera, segunda y tercera enseñanza.",
+    "Gratuidad de la enseñanza pública.",
+    "Organización del sistema educativo.",
+    "Escolarización obligatoria hasta los 14 años."
+   ],
+   "correcta": 0,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X024",
+   "tema": 2,
+   "enunciado": "El Plan de Calomarde de 1824 se caracterizó por:",
+   "opciones": [
+    "La libertad de cátedra.",
+    "La secularización educativa.",
+    "xC) La centralización universitaria y el control absolutista.",
+    "La enseñanza mixta."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X025",
+   "tema": 2,
+   "enunciado": "¿Qué objetivo perseguía fundamentalmente el Plan del Duque de Rivas de 1836?",
+   "opciones": [
+    "Crear la Formación Profesional.",
+    "La secularización de la enseñanza.",
+    "El control eclesiástico de la educación.",
+    "La educación obligatoria hasta los 16 años."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X026",
+   "tema": 2,
+   "enunciado": "El Plan Pidal de 1845 supuso:",
+   "opciones": [
+    "La implantación de la ESO.",
+    "El refuerzo de la educación universal y gratuita.",
+    "La renuncia a la educación universal y gratuita en todos los grados.",
+    "La desaparición de la enseñanza privada."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X027",
+   "tema": 2,
+   "enunciado": "¿Cuál de las siguientes afirmaciones sobre la Ley Moyano es falsa?",
+   "opciones": [
+    "Fue aprobada en 1857.",
+    "Estableció una concepción centralista de la instrucción pública.",
+    "Eliminó la enseñanza privada.",
+    "Incorporó estudios técnicos y profesionales."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X028",
+   "tema": 2,
+   "enunciado": "Según la Ley Moyano, la enseñanza primaria era:",
+   "opciones": [
+    "Obligatoria de 6 a 9 años.",
+    "Obligatoria de 6 a 16 años.",
+    "Obligatoria hasta los 14 años.",
+    "Voluntaria para todos."
+   ],
+   "correcta": 0,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X029",
+   "tema": 2,
+   "enunciado": "¿Qué hecho histórico dio inicio al Sexenio Revolucionario?",
+   "opciones": [
+    "La Constitución de 1876.",
+    "La Gloriosa de 1868.",
+    "La Primera República.",
+    "El reinado de Amadeo I."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X030",
+   "tema": 2,
+   "enunciado": "El Decreto de 21 de octubre de 1868 defendía especialmente:",
+   "opciones": [
+    "La enseñanza confesional.",
+    "El monopolio estatal de la educación.",
+    "La libertad de cátedra.",
+    "La segregación educativa."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X031",
+   "tema": 2,
+   "enunciado": "Según el documento, la principal causa de inestabilidad educativa durante la Restauración fue:",
+   "opciones": [
+    "La Guerra Civil.",
+    "La ausencia de Constitución.",
+    "El continuo cambio de medidas según el partido gobernante.",
+    "La falta de universidades."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X032",
+   "tema": 2,
+   "enunciado": "¿Quién estuvo estrechamente vinculado a la Institución Libre de Enseñanza?",
+   "opciones": [
+    "Claudio Moyano.",
+    "Ruiz Jiménez.",
+    "Francisco Giner de los Ríos.",
+    "José María Aznar."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X033",
+   "tema": 2,
+   "enunciado": "¿Qué medida educativa defendió la Segunda República?",
+   "opciones": [
+    "Separación por sexos.",
+    "Escuela mixta y laica.",
+    "Control eclesiástico de la enseñanza.",
+    "Educación únicamente privada."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X034",
+   "tema": 2,
+   "enunciado": "¿Cuál NO fue una característica educativa de la posguerra franquista?",
+   "opciones": [
+    "Confesionalidad.",
+    "Politización.",
+    "Subsidiariedad estatal.",
+    "Libertad de cátedra plena."
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X035",
+   "tema": 2,
+   "enunciado": "¿Qué institución consolidó especialmente su control sobre la enseñanza mediante la Ley de Enseñanza Primaria de 1945?",
+   "opciones": [
+    "El Ejército.",
+    "La Universidad.",
+    "La Iglesia.",
+    "Los Ayuntamientos."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X036",
+   "tema": 2,
+   "enunciado": "La Ley General de Educación de 1970 es conocida también como:",
+   "opciones": [
+    "Ley Moyano.",
+    "Ley Villar.",
+    "Ley Wert.",
+    "Ley Celaá."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X037",
+   "tema": 2,
+   "enunciado": "¿Cuál de los siguientes niveles NO pertenecía a la estructura de la Ley General de Educación de 1970?",
+   "opciones": [
+    "EGB.",
+    "BUP.",
+    "ESO.",
+    "Enseñanza universitaria."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X038",
+   "tema": 2,
+   "enunciado": "¿Qué artículo de la Constitución Española constituye el marco general de la legislación educativa?",
+   "opciones": [
+    "Artículo 14.",
+    "Artículo 27.",
+    "Artículo 35.",
+    "Artículo 149."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X039",
+   "tema": 2,
+   "enunciado": "¿Qué ley desarrolló el artículo 27 de la Constitución y creó el sistema de conciertos educativos?",
+   "opciones": [
+    "LOGSE.",
+    "LOE.",
+    "LODE.",
+    "LOMCE."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X040",
+   "tema": 2,
+   "enunciado": "¿Qué ampliación introdujo la LOGSE respecto a la escolarización obligatoria?",
+   "opciones": [
+    "De 6 a 12 años.",
+    "De 14 a 16 años.",
+    "De 9 a 14 años.",
+    "De 12 a 18 años."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X041",
+   "tema": 2,
+   "enunciado": "¿Cuál de las siguientes leyes educativas nunca llegó a aplicarse?",
+   "opciones": [
+    "LOMCE.",
+    "LOGSE.",
+    "LOCE.",
+    "LOE."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X042",
+   "tema": 2,
+   "enunciado": "¿Cuál de los siguientes valores NO aparece expresamente entre los objetivos de la LOMLOE?",
+   "opciones": [
+    "Igualdad de género.",
+    "Desarrollo sostenible.",
+    "Defensa de la infancia.",
+    "Centralización educativa."
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X043",
+   "tema": 2,
+   "enunciado": "¿Qué sucede con la asignatura de Religión en la LOMLOE?",
+   "opciones": [
+    "Desaparece.",
+    "Es obligatoria para el alumnado.",
+    "Computa para la nota media.",
+    "No computa para la nota media."
+   ],
+   "correcta": 3,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X044",
+   "tema": 2,
+   "enunciado": "¿Qué competencia se incorpora específicamente en la LOMLOE respecto a la relación presentada en la LOMCE?",
+   "opciones": [
+    "Competencia militar.",
+    "Competencia plurilingüe.",
+    "Competencia jurídica.",
+    "Competencia financiera."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X045",
+   "tema": 2,
+   "enunciado": "¿Quién fija los aspectos básicos del currículo de las enseñanzas mínimas?",
+   "opciones": [
+    "Exclusivamente las comunidades autónomas.",
+    "Los centros educativos.",
+    "El Gobierno, previa consulta a las comunidades autónomas.",
+    "Las diputaciones provinciales."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X046",
+   "tema": 2,
+   "enunciado": "¿Cuál de las siguientes modalidades de Bachillerato aparece en la LOMLOE?",
+   "opciones": [
+    "Internacional.",
+    "Profesional.",
+    "General.",
+    "Tecnológico Superior."
+   ],
+   "correcta": 0,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X047",
+   "tema": 2,
+   "enunciado": "Según la definición legal citada, el currículo es el conjunto de:",
+   "opciones": [
+    "Asignaturas y horarios.",
+    "Objetivos, competencias, saberes básicos, métodos pedagógicos y criterios de evaluación.",
+    "Competencias y exámenes exclusivamente.",
+    "Leyes y decretos."
+   ],
+   "correcta": 1,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X048",
+   "tema": 2,
+   "enunciado": "¿Qué elemento curricular conecta las competencias clave con los saberes básicos y los criterios de evaluación?",
+   "opciones": [
+    "Objetivos.",
+    "Situaciones de aprendizaje.",
+    "Competencias específicas.",
+    "Métodos pedagógicos."
+   ],
+   "correcta": 0,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X049",
+   "tema": 2,
+   "enunciado": "¿Cuál de las siguientes NO se menciona como razón para incluir la Economía en el currículo?",
+   "opciones": [
+    "Comprender el funcionamiento de la economía.",
+    "Desarrollar habilidades prácticas.",
+    "Sustituir el aprendizaje histórico.",
+    "Comprender el impacto de las decisiones económicas."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X050",
+   "tema": 2,
+   "enunciado": "Según las conclusiones del documento, la Economía ha evolucionado en el sistema educativo español desde:",
+   "opciones": [
+    "Una materia universitaria exclusiva.",
+    "Una asignatura exclusivamente profesional.",
+    "Una integración en Ciencias Sociales hasta convertirse en una materia específica y consolidada.",
+    "Una materia vinculada exclusivamente a las matemáticas."
+   ],
+   "correcta": 2,
+   "origen": "Test_Unidad 2 Las leyes educativas.docx",
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X051",
+   "tema": 3,
+   "enunciado": "Según el documento, el enfoque competencial comenzó a desarrollarse principalmente:",
+   "opciones": [
+    "En la década de 1990, destacando inicialmente Francia y España.",
+    "Tras la publicación de la LOMCE.",
+    "En la década de 1970 en Estados Unidos.",
+    "En la década de 1980 en Reino Unido."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X052",
+   "tema": 3,
+   "enunciado": "¿Cuál de los siguientes NO forma parte de los cuatro pilares educativos propuestos por Delors?",
+   "opciones": [
+    "Aprender a vivir juntos.",
+    "Aprender a hacer.",
+    "Aprender a competir.",
+    "Aprender a conocer."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X053",
+   "tema": 3,
+   "enunciado": "Según el documento, en educación una competencia debe entenderse principalmente como:",
+   "opciones": [
+    "Capacidad, aptitud o destreza.",
+    "Especialización profesional.",
+    "Competición académica.",
+    "Rivalidad entre estudiantes."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X054",
+   "tema": 3,
+   "enunciado": "¿Quién definió la competencia como la posibilidad de movilizar un conjunto integrado de recursos para resolver una situación-problema?",
+   "opciones": [
+    "Delors.",
+    "Bolívar.",
+    "Coll.",
+    "Roegiers."
+   ],
+   "correcta": 3,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X055",
+   "tema": 3,
+   "enunciado": "Para Pérez Gómez (2007), una competencia implica:",
+   "opciones": [
+    "Exclusivamente actitudes y valores.",
+    "Dimensiones cognitivas y no cognitivas.",
+    "Solo habilidades cognitivas.",
+    "Únicamente conocimientos teóricos."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X056",
+   "tema": 3,
+   "enunciado": "Según la LOMLOE, las competencias clave son:",
+   "opciones": [
+    "Instrumentos de evaluación docente.",
+    "Materias troncales obligatorias.",
+    "Desempeños imprescindibles para progresar con éxito y afrontar desafíos.",
+    "Objetivos específicos de cada asignatura."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X057",
+   "tema": 3,
+   "enunciado": "¿Cuál de los siguientes componentes NO forma parte del conocimiento competencial?",
+   "opciones": [
+    "Base memorística.",
+    "Base actitudinal.",
+    "Base conceptual.",
+    "Base procedimental."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X058",
+   "tema": 3,
+   "enunciado": "El término competencia surgió inicialmente en:",
+   "opciones": [
+    "Las organizaciones internacionales.",
+    "El ámbito universitario.",
+    "La pedagogía crítica.",
+    "El mundo laboral."
+   ],
+   "correcta": 3,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X059",
+   "tema": 3,
+   "enunciado": "¿Qué proyecto destacó en la OCDE por la definición y selección de competencias?",
+   "opciones": [
+    "Erasmus.",
+    "DeSeCo.",
+    "Comenius.",
+    "Horizon 2020."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X060",
+   "tema": 3,
+   "enunciado": "¿Cuál era el objetivo estratégico fijado por el Consejo Europeo de Lisboa para 2010?",
+   "opciones": [
+    "Reducir el abandono escolar un 50 %.",
+    "Implantar un currículo único europeo.",
+    "Convertirse en la economía basada en el conocimiento más competitiva y dinámica del mundo.",
+    "Crear una moneda educativa común."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X061",
+   "tema": 3,
+   "enunciado": "¿Qué característica NO se atribuye a las competencias clave europeas?",
+   "opciones": [
+    "Son multifuncionales.",
+    "Favorecen el aprendizaje permanente.",
+    "Son genéricas.",
+    "Son exclusivas de una materia concreta."
+   ],
+   "correcta": 3,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X062",
+   "tema": 3,
+   "enunciado": "La primera ley orgánica española que hizo referencia explícita a las competencias fue:",
+   "opciones": [
+    "LOMCE.",
+    "LOE.",
+    "LOGSE.",
+    "LOCE."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X063",
+   "tema": 3,
+   "enunciado": "¿Cuál de los siguientes elementos NO forma parte del currículo según la LOMLOE?",
+   "opciones": [
+    "Saberes básicos.",
+    "Competencias específicas.",
+    "Libros de texto.",
+    "Situaciones de aprendizaje."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X064",
+   "tema": 3,
+   "enunciado": "La competencia digital incluye:",
+   "opciones": [
+    "Uso seguro, crítico y responsable de tecnologías digitales.",
+    "Exclusivamente programación.",
+    "Solo alfabetización informacional.",
+    "Únicamente creación de contenidos."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X065",
+   "tema": 3,
+   "enunciado": "La competencia STEM combina:",
+   "opciones": [
+    "Ciencia política y tecnología.",
+    "Ciencias sociales, tecnología y economía.",
+    "Historia, estadística y matemáticas.",
+    "Ciencia, tecnología, ingeniería y matemáticas."
+   ],
+   "correcta": 3,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X066",
+   "tema": 3,
+   "enunciado": "Según Rodríguez Laguía (2010), ¿qué elemento favorece el trabajo por competencias?",
+   "opciones": [
+    "Predominio de la clase magistral.",
+    "Coordinación, cooperación y trabajo en equipo.",
+    "Evaluación exclusivamente memorística.",
+    "Especialización disciplinar rígida."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X067",
+   "tema": 3,
+   "enunciado": "Desde la perspectiva de Pérez Gómez (2007), el objetivo del proceso educativo basado en competencias es:",
+   "opciones": [
+    "Priorizar las disciplinas aisladas.",
+    "Incrementar la memorización.",
+    "Construir esquemas de pensamiento propios.",
+    "Transmitir información."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X068",
+   "tema": 3,
+   "enunciado": "Según Zabala y Arnau (2007), las competencias específicas:",
+   "opciones": [
+    "Concretan las competencias clave en cada materia.",
+    "Sustituyen a las competencias clave.",
+    "Son independientes de los criterios de evaluación.",
+    "Se aplican únicamente en Bachillerato."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X069",
+   "tema": 3,
+   "enunciado": "¿Cuál de las siguientes NO es una competencia específica de Economía y Emprendimiento en 4.º de ESO?",
+   "opciones": [
+    "Elaborar soluciones innovadoras y sostenibles.",
+    "Interpretar textos clásicos de economía política.",
+    "Construir prototipos innovadores.",
+    "Utilizar estrategias de conformación de equipos."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X070",
+   "tema": 3,
+   "enunciado": "¿Qué competencia específica de Bachillerato se relaciona directamente con el análisis de la transformación económica y social y la revolución digital?",
+   "opciones": [
+    "Competencia 5.",
+    "Competencia 2.",
+    "Competencia 6.",
+    "Competencia 4."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X071",
+   "tema": 3,
+   "enunciado": "La competencia educativa relacionada con el ODS 17 es:",
+   "opciones": [
+    "Colaboración y trabajo en equipo.",
+    "Educación financiera.",
+    "Resolución de problemas.",
+    "Liderazgo."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X072",
+   "tema": 3,
+   "enunciado": "¿Qué ODS se vincula específicamente con la competencia en educación financiera?",
+   "opciones": [
+    "ODS 16.",
+    "ODS 4.",
+    "ODS 8.",
+    "ODS 1."
+   ],
+   "correcta": 3,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X073",
+   "tema": 3,
+   "enunciado": "Uno de los principales objetivos de Economía, Emprendimiento y Actividad Empresarial en Bachillerato es:",
+   "opciones": [
+    "Sustituir la educación financiera básica.",
+    "Fomentar el análisis crítico de la economía actual.",
+    "Eliminar el enfoque interdisciplinar.",
+    "Formar exclusivamente empresarios."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X074",
+   "tema": 3,
+   "enunciado": "Según Fernández Enguita, la escuela ha desempeñado históricamente un doble papel socializador al servicio de:",
+   "opciones": [
+    "La familia y la comunidad.",
+    "La universidad y la empresa.",
+    "El Estado-nación y la sociedad industrial.",
+    "La democracia y el mercado global."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X075",
+   "tema": 3,
+   "enunciado": "Según las críticas de Pérez Gómez, el modelo competencial puede favorecer:",
+   "opciones": [
+    "Una escuela al servicio de los intereses del mercado.",
+    "La desaparición de la especialización profesional.",
+    "Una educación desligada del trabajo.",
+    "La autonomía de la educación respecto al mercado."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X076",
+   "tema": 3,
+   "enunciado": "Según las críticas recogidas en el documento, la fragmentación del currículo podría provocar:",
+   "opciones": [
+    "Un aprendizaje más holístico.",
+    "La eliminación de la especialización.",
+    "Mayor integración interdisciplinar espontánea.",
+    "La pérdida del carácter holístico del conocimiento."
+   ],
+   "correcta": 3,
+   "origen": "TEST UD3 El Marco Europeo ok.pdf",
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X077",
+   "tema": 4,
+   "enunciado": "La concreción curricular se refiere principalmente a:",
+   "opciones": [
+    "La elaboración exclusiva de exámenes finales.",
+    "La adaptación del currículo a las características y necesidades del alumnado.",
+    "La selección de libros de texto por parte de la administración.",
+    "La organización económica de los centros."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X078",
+   "tema": 4,
+   "enunciado": "¿Cuál de los siguientes elementos NO forma parte del proceso de concreción curricular?",
+   "opciones": [
+    "Definición de objetivos de aprendizaje.",
+    "Selección y organización de contenidos.",
+    "Identificación de estrategias pedagógicas.",
+    "Determinación de cuotas de escolarización."
+   ],
+   "correcta": 3,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X079",
+   "tema": 4,
+   "enunciado": "Según el documento, una de las tareas fundamentales del docente es:",
+   "opciones": [
+    "Elaborar exclusivamente materiales digitales.",
+    "Diseñar pruebas externas de evaluación.",
+    "Elaborar unidades didácticas y programaciones.",
+    "Aprobar los decretos curriculares."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X080",
+   "tema": 4,
+   "enunciado": "¿Cuántos niveles de concreción curricular se distinguen?",
+   "opciones": [
+    "Dos.",
+    "Tres.",
+    "Cuatro.",
+    "Cinco."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X081",
+   "tema": 4,
+   "enunciado": "El primer nivel de concreción curricular corresponde a:",
+   "opciones": [
+    "Las adaptaciones curriculares.",
+    "El diseño curricular de base.",
+    "La programación didáctica de aula.",
+    "El PEC y la PGA."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X082",
+   "tema": 4,
+   "enunciado": "¿Quién establece las enseñanzas mínimas comunes para todo el país?",
+   "opciones": [
+    "Los ayuntamientos.",
+    "Los equipos directivos.",
+    "El Estado mediante reales decretos.",
+    "Los departamentos didácticos."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X083",
+   "tema": 4,
+   "enunciado": "¿Qué Real Decreto regula las enseñanzas mínimas de la ESO según el documento?",
+   "opciones": [
+    "Real Decreto 243/2022.",
+    "Real Decreto 217/2022.",
+    "Decreto 64/2022.",
+    "Decreto 65/2022."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X084",
+   "tema": 4,
+   "enunciado": "En el segundo nivel de concreción curricular encontramos:",
+   "opciones": [
+    "El PEC y la PGA.",
+    "Las unidades didácticas.",
+    "Los PTI.",
+    "Las enseñanzas mínimas estatales."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X085",
+   "tema": 4,
+   "enunciado": "El Proyecto Educativo de Centro (PEC) recoge:",
+   "opciones": [
+    "Únicamente aspectos económicos.",
+    "Los valores, objetivos y prioridades de actuación del centro.",
+    "Exclusivamente las normas disciplinarias.",
+    "Solo las programaciones de departamento."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X086",
+   "tema": 4,
+   "enunciado": "Según la LOE y la LOMLOE, los centros disponen de autonomía:",
+   "opciones": [
+    "Únicamente económica.",
+    "Solo organizativa.",
+    "Pedagógica, organizativa y de gestión económica.",
+    "Legislativa."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X087",
+   "tema": 4,
+   "enunciado": "El PEC tiene principalmente una vocación de:",
+   "opciones": [
+    "Aplicación mensual.",
+    "Corto plazo.",
+    "Medio y largo plazo.",
+    "Vigencia trimestral."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X088",
+   "tema": 4,
+   "enunciado": "¿Quién coordina la elaboración del PEC?",
+   "opciones": [
+    "El consejo escolar exclusivamente.",
+    "El equipo directivo.",
+    "El departamento de orientación.",
+    "La inspección educativa."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X089",
+   "tema": 4,
+   "enunciado": "¿Cuál de los siguientes elementos forma parte del PEC?",
+   "opciones": [
+    "Variables contextuales.",
+    "Resultados de pruebas externas nacionales.",
+    "Calendario de exámenes trimestrales.",
+    "Plantilla de corrección docente."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X090",
+   "tema": 4,
+   "enunciado": "La PGA es:",
+   "opciones": [
+    "Un documento de carácter quinquenal.",
+    "Un documento anual de planificación del curso académico.",
+    "Un documento elaborado por la administración autonómica.",
+    "Un reglamento interno disciplinario."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X091",
+   "tema": 4,
+   "enunciado": "La LOE establece que la PGA debe elaborarse:",
+   "opciones": [
+    "Al finalizar cada curso.",
+    "Al inicio de cada curso escolar.",
+    "Cada dos años.",
+    "Cuando lo solicite la inspección."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X092",
+   "tema": 4,
+   "enunciado": "¿Cuál de las siguientes NO es una finalidad de la PGA?",
+   "opciones": [
+    "Desarrollar el PEC para un curso concreto.",
+    "Establecer mecanismos de seguimiento y evaluación.",
+    "Sustituir el Proyecto Educativo de Centro.",
+    "Recoger decisiones organizativas del curso."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X093",
+   "tema": 4,
+   "enunciado": "El tercer nivel de concreción curricular es competencia de:",
+   "opciones": [
+    "El profesorado.",
+    "El Ministerio de Educación.",
+    "Los equipos de inspección.",
+    "Las familias."
+   ],
+   "correcta": 3,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X094",
+   "tema": 4,
+   "enunciado": "¿Cuál de los siguientes documentos pertenece al tercer nivel?",
+   "opciones": [
+    "Decreto curricular autonómico.",
+    "Proyecto Educativo de Centro.",
+    "Reglamento de Régimen Interno.",
+    "Programación didáctica."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X095",
+   "tema": 4,
+   "enunciado": "¿Qué elemento NO aparece entre los componentes de una programación didáctica de aula?",
+   "opciones": [
+    "Metodología.",
+    "Evaluación.",
+    "Competencias.",
+    "Presupuesto económico del centro."
+   ],
+   "correcta": 3,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X096",
+   "tema": 4,
+   "enunciado": "Las unidades didácticas son:",
+   "opciones": [
+    "Sustitutas de la programación didáctica.",
+    "Divisiones en las que se concretan las programaciones didácticas.",
+    "Documentos elaborados por la administración.",
+    "Instrumentos de inspección educativa."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X097",
+   "tema": 4,
+   "enunciado": "El cuarto nivel de concreción curricular está constituido por:",
+   "opciones": [
+    "Los reales decretos estatales.",
+    "Las adaptaciones curriculares y los PTI.",
+    "El PEC y la PGA.",
+    "Las situaciones de aprendizaje."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X098",
+   "tema": 4,
+   "enunciado": "Las adaptaciones curriculares pretenden:",
+   "opciones": [
+    "Unificar la enseñanza para todo el alumnado.",
+    "Reducir la carga lectiva del profesorado.",
+    "Facilitar el proceso educativo del alumnado con necesidades específicas.",
+    "Sustituir las programaciones didácticas."
+   ],
+   "correcta": 2,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X099",
+   "tema": 4,
+   "enunciado": "Los PTI suelen elaborarse en colaboración con:",
+   "opciones": [
+    "La administración local.",
+    "El departamento de Orientación.",
+    "Las editoriales educativas.",
+    "Las universidades."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X100",
+   "tema": 4,
+   "enunciado": "Según el documento, los contenidos curriculares sirven para:",
+   "opciones": [
+    "Guiar y estructurar los procesos de enseñanza-aprendizaje.",
+    "Sustituir los criterios de evaluación.",
+    "Reemplazar las competencias clave.",
+    "Eliminar la planificación docente."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X101",
+   "tema": 4,
+   "enunciado": "¿Cuál de las siguientes aplicaciones de los contenidos curriculares aparece expresamente en el documento?",
+   "opciones": [
+    "Selección de recursos didácticos.",
+    "Elaboración de oposiciones docentes.",
+    "Diseño de leyes educativas.",
+    "Organización sindical."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X102",
+   "tema": 4,
+   "enunciado": "La orientación vocacional permite al alumnado:",
+   "opciones": [
+    "Elegir obligatoriamente estudios universitarios.",
+    "Identificar intereses y habilidades para decidir su futuro profesional.",
+    "Sustituir la evaluación académica.",
+    "Evitar la planificación educativa."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X103",
+   "tema": 4,
+   "enunciado": "El desarrollo de habilidades transversales incluye:",
+   "opciones": [
+    "Exclusivamente competencias digitales.",
+    "Creatividad, resolución de problemas y pensamiento crítico.",
+    "Únicamente liderazgo empresarial.",
+    "Solo conocimientos memorísticos."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X104",
+   "tema": 4,
+   "enunciado": "El fomento del aprendizaje a lo largo de la vida busca:",
+   "opciones": [
+    "Limitar el aprendizaje al contexto escolar.",
+    "Favorecer el aprendizaje autónomo y continuo.",
+    "Sustituir la educación formal.",
+    "Eliminar la evaluación."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X105",
+   "tema": 4,
+   "enunciado": "Según las conclusiones del documento, las materias de Economía deben basarse preferentemente en:",
+   "opciones": [
+    "La memorización de conceptos teóricos.",
+    "Una metodología activa y participativa.",
+    "La repetición sistemática de ejercicios.",
+    "La enseñanza exclusivamente magistral."
+   ],
+   "correcta": 1,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X106",
+   "tema": 4,
+   "enunciado": "¿Qué herramienta tecnológica se menciona expresamente como ejemplo para trabajar contenidos de Economía?",
+   "opciones": [
+    "Moodle.",
+    "ChatGPT.",
+    "Google Earth.",
+    "Canva."
+   ],
+   "correcta": 0,
+   "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X107",
+   "tema": 5,
+   "enunciado": "Según la definición de la LOMLOE, las competencias específicas constituyen un elemento de conexión entre:",
+   "opciones": [
+    "Los objetivos de etapa y los contenidos transversales.",
+    "Las competencias clave, los saberes básicos y los criterios de evaluación.",
+    "Los contenidos y las situaciones de aprendizaje exclusivamente.",
+    "Los objetivos didácticos y las metodologías activas."
+   ],
+   "correcta": 1,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X108",
+   "tema": 5,
+   "enunciado": "¿Qué elemento curricular se define como el conjunto de conocimientos, destrezas y actitudes necesarios para adquirir las competencias específicas?",
+   "opciones": [
+    "Competencias clave.",
+    "Criterios de evaluación.",
+    "Saberes básicos.",
+    "Situaciones de aprendizaje."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X109",
+   "tema": 5,
+   "enunciado": "Según la LOMLOE, las enseñanzas mínimas requerirán el siguiente porcentaje del horario escolar en las comunidades autónomas sin lengua cooficial:",
+   "opciones": [
+    "50 %.",
+    "55 %.",
+    "60 %.",
+    "65 %."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X110",
+   "tema": 5,
+   "enunciado": "¿Quién fija los aspectos básicos del currículo que constituyen las enseñanzas mínimas?",
+   "opciones": [
+    "Los centros educativos.",
+    "Las comunidades autónomas.",
+    "La Conferencia Sectorial de Educación.",
+    "El Gobierno, previa consulta a las comunidades autónomas."
+   ],
+   "correcta": 3,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X111",
+   "tema": 5,
+   "enunciado": "Según el artículo 6 de la LOMLOE, las Administraciones educativas revisarán periódicamente los currículos para:",
+   "opciones": [
+    "Reducir el número de competencias específicas.",
+    "xb) Adaptarlos a los avances del conocimiento y nuevas exigencias sociales.",
+    "Homogeneizarlos internacionalmente.",
+    "Sustituir los saberes básicos por contenidos."
+   ],
+   "correcta": 1,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X112",
+   "tema": 5,
+   "enunciado": "¿Cuál de las siguientes materias NO aparece entre las comunes de 1.º a 3.º de ESO?",
+   "opciones": [
+    "Tecnología y Digitalización.",
+    "xb) Economía y Emprendimiento.",
+    "Física y Química.",
+    "Música."
+   ],
+   "correcta": 1,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X113",
+   "tema": 5,
+   "enunciado": "El carácter orientador del cuarto curso de ESO se relaciona con:",
+   "opciones": [
+    "La elección de itinerarios universitarios exclusivamente.",
+    "La incorporación a la vida laboral únicamente.",
+    "xc) Los estudios postobligatorios y la incorporación a la vida laboral.",
+    "La preparación de la EBAU."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X114",
+   "tema": 5,
+   "enunciado": "¿Cuál de las siguientes materias puede cursarse como optativa en 4.º de ESO?",
+   "opciones": [
+    "Filosofía.",
+    "Economía y Emprendimiento.",
+    "Cultura Clásica.",
+    "Iniciación Profesional."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X115",
+   "tema": 5,
+   "enunciado": "Según Ferreres y González Soto (2006), los objetivos son:",
+   "opciones": [
+    "xa) Referentes para evaluar competencias específicas.",
+    "Los elementos de mayor poder decisorio del diseño educativo.",
+    "Instrumentos de evaluación continua.",
+    "Estrategias metodológicas."
+   ],
+   "correcta": 1,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X116",
+   "tema": 5,
+   "enunciado": "Los objetivos didácticos se caracterizan porque:",
+   "opciones": [
+    "Son idénticos para todos los grupos.",
+    "Se extraen literalmente de los reales decretos.",
+    "Son redactados por el docente para un grupo concreto.",
+    "Sustituyen a los objetivos de etapa."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X117",
+   "tema": 5,
+   "enunciado": "Al redactar objetivos didácticos, se recomienda considerar:",
+   "opciones": [
+    "Dos tipos de contenidos.",
+    "Tres tipos de metas vinculadas a los tres tipos de contenidos.",
+    "Cuatro bloques competenciales.",
+    "Exclusivamente competencias específicas."
+   ],
+   "correcta": 1,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X118",
+   "tema": 5,
+   "enunciado": "¿Cuál de los siguientes NO constituye un tipo tradicional de contenido?",
+   "opciones": [
+    "Conceptual.",
+    "Procedimental.",
+    "Actitudinal.",
+    "Competencial."
+   ],
+   "correcta": 3,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X119",
+   "tema": 5,
+   "enunciado": "Los contenidos procedimentales hacen referencia a:",
+   "opciones": [
+    "Hechos y conceptos.",
+    "Valores y normas.",
+    "Aspectos metodológicos y prácticos.",
+    "Competencias clave."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X120",
+   "tema": 5,
+   "enunciado": "La secuenciación de contenidos exige fundamentalmente:",
+   "opciones": [
+    "Agrupar contenidos por competencias clave.",
+    "Seguir exclusivamente el libro de texto.",
+    "Considerar el calendario académico y los días lectivos disponibles.",
+    "Priorizar las actividades de ampliación."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X121",
+   "tema": 5,
+   "enunciado": "En el ejemplo propuesto, el tema «El flujo circular de la renta» pertenece a la unidad:",
+   "opciones": [
+    "La producción.",
+    "El dinero y su gestión.",
+    "¿Qué es la economía?",
+    "La empresa y el empresario."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X122",
+   "tema": 5,
+   "enunciado": "¿Cuál de las siguientes cuestiones aparece en la unidad dedicada a «Ahorro, riesgo y seguros»?",
+   "opciones": [
+    "Comercio exterior.",
+    "Análisis del riesgo.",
+    "Inflación.",
+    "Política ambiental europea."
+   ],
+   "correcta": 1,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X123",
+   "tema": 5,
+   "enunciado": "Según el ejemplo presentado, la segunda evaluación incluiría las unidades:",
+   "opciones": [
+    "1, 2 y 3.",
+    "3, 4 y 5.",
+    "4, 5 y 6.",
+    "6, 7 y 8."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X124",
+   "tema": 5,
+   "enunciado": "Las situaciones de aprendizaje deben entrenar al alumnado para:",
+   "opciones": [
+    "Memorizar conceptos económicos complejos.",
+    "Responder a los retos de la sociedad actual.",
+    "Superar pruebas estandarizadas.",
+    "Alcanzar exclusivamente competencias digitales."
+   ],
+   "correcta": 1,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X125",
+   "tema": 5,
+   "enunciado": "¿Qué recurso se menciona como pieza clave para la alfabetización mediática e informacional?",
+   "opciones": [
+    "El aula virtual.",
+    "El laboratorio.",
+    "La biblioteca escolar.",
+    "El departamento de orientación."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X126",
+   "tema": 5,
+   "enunciado": "La metodología responde fundamentalmente a la pregunta: IMPORTANTE, SALE",
+   "opciones": [
+    "¿Qué enseñamos?",
+    "¿Qué evaluamos?",
+    "¿Para quién enseñamos?",
+    "¿Cómo enseñamos?"
+   ],
+   "correcta": 3,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X127",
+   "tema": 5,
+   "enunciado": "¿Cuál de las siguientes estrategias metodológicas se centra en la identificación y resolución de problemas económicos concretos?",
+   "opciones": [
+    "Estudio de casos.",
+    "Aprendizaje basado en problemas.",
+    "Enseñanza personalizada.",
+    "Análisis de noticias."
+   ],
+   "correcta": 1,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X128",
+   "tema": 5,
+   "enunciado": "En los juegos de simulación propuestos como ejemplo, el alumnado asume el papel de:",
+   "opciones": [
+    "Administraciones públicas.",
+    "Consumidores internacionales.",
+    "Empresas que compiten en un mercado.",
+    "Entidades financieras."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X129",
+   "tema": 5,
+   "enunciado": "¿Qué estrategia metodológica resulta especialmente útil para estudiantes con distintos niveles previos de conocimiento?",
+   "opciones": [
+    "Debate.",
+    "Enseñanza personalizada.",
+    "Análisis de noticias.",
+    "Estudio de casos."
+   ],
+   "correcta": 1,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X130",
+   "tema": 5,
+   "enunciado": "El análisis de noticias permite principalmente:",
+   "opciones": [
+    "Sustituir los contenidos curriculares.",
+    "Practicar exclusivamente competencias digitales.",
+    "Aplicar conceptos económicos a situaciones reales y actuales.",
+    "Evitar la utilización de datos estadísticos."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X131",
+   "tema": 5,
+   "enunciado": "Las actividades de introducción tienen como finalidad:",
+   "opciones": [
+    "Consolidar aprendizajes adquiridos.",
+    "Detectar conocimientos previos.",
+    "Evaluar competencias específicas.",
+    "Desarrollar ampliaciones curriculares."
+   ],
+   "correcta": 1,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X132",
+   "tema": 5,
+   "enunciado": "¿Cuál de los siguientes principios favorece el aprendizaje significativo según el documento?",
+   "opciones": [
+    "De lo abstracto a lo concreto.",
+    "De lo difícil a lo fácil.",
+    "De lo desconocido a lo conocido.",
+    "De lo general a lo particular."
+   ],
+   "correcta": 3,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X133",
+   "tema": 5,
+   "enunciado": "La concepción actual de la evaluación pone el acento prioritariamente en:",
+   "opciones": [
+    "La calificación numérica.",
+    "La clasificación del alumnado.",
+    "Su función formativa.",
+    "La medición de contenidos conceptuales."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X134",
+   "tema": 5,
+   "enunciado": "¿Cuál de las siguientes características NO forma parte de la evaluación entendida como proceso?",
+   "opciones": [
+    "Informativo.",
+    "Formativo.",
+    "Orientado.",
+    "Selectivo."
+   ],
+   "correcta": 3,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X135",
+   "tema": 5,
+   "enunciado": "¿Qué dificultad de evaluación se refiere a la influencia de creencias económicas o políticas de quien evalúa?",
+   "opciones": [
+    "Sesgo cultural.",
+    "Falta de interdisciplinariedad.",
+    "Subjetividad.",
+    "Sesgos ideológicos."
+   ],
+   "correcta": 3,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X136",
+   "tema": 5,
+   "enunciado": "¿Cuál de los siguientes saberes básicos pertenece a la materia Economía y Emprendimiento de 4.º de ESO?",
+   "opciones": [
+    "La política monetaria europea.",
+    "La estructura empresarial española.",
+    "El entorno como fuente de ideas y oportunidades.",
+    "El comercio internacional y la globalización."
+   ],
+   "correcta": 2,
+   "origen": "Test UD5 Contenidos y saberes básicos.docx",
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X137",
+   "tema": 6,
+   "enunciado": "Según el documento, la inclusión se diferencia de la integración porque:",
+   "opciones": [
+    "Ambas son conceptos equivalentes.",
+    "La inclusión se basa en diseñar desde el inicio experiencias accesibles para todo el alumnado.",
+    "La integración implica siempre apoyos individualizados.",
+    "La inclusión solo se aplica al alumnado con discapacidad."
+   ],
+   "correcta": 1,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "fijas": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X138",
+   "tema": 6,
+   "enunciado": "¿Cuál de las siguientes situaciones ejemplifica mejor la segregación?",
+   "opciones": [
+    "Todo el alumnado comparte aula y apoyos.",
+    "El alumnado con discapacidad recibe apoyos dentro del aula ordinaria.",
+    "Existen centros específicos separados para alumnado con discapacidad.",
+    "Se adapta una actividad para toda la clase."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X139",
+   "tema": 6,
+   "enunciado": "La sustitución progresiva del término \"integración\" por \"inclusión\" responde principalmente a:",
+   "opciones": [
+    "Motivos etimológicos.",
+    "Un cambio de paradigma sociocultural.",
+    "Una imposición internacional obligatoria.",
+    "La desaparición de la discapacidad en las aulas."
+   ],
+   "correcta": 1,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X140",
+   "tema": 6,
+   "enunciado": "Según el RD 217/2022, las medidas de atención a la diversidad deben considerar:",
+   "opciones": [
+    "Solo las necesidades derivadas de discapacidad.",
+    "Los intereses familiares exclusivamente.",
+    "Las circunstancias y ritmos de aprendizaje del alumnado.",
+    "Los resultados académicos del curso anterior."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X141",
+   "tema": 6,
+   "enunciado": "Las adaptaciones en la evaluación de lengua extranjera para alumnado con necesidad específica de apoyo educativo:",
+   "opciones": [
+    "Reducen obligatoriamente las calificaciones.",
+    "Sustituyen los criterios de evaluación.",
+    "No pueden utilizarse en Secundaria.",
+    "No deben minorar las calificaciones obtenidas."
+   ],
+   "correcta": 3,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X142",
+   "tema": 6,
+   "enunciado": "El concepto de alumnado con necesidades educativas especiales apareció por primera vez en:",
+   "opciones": [
+    "LOGSE (1990).",
+    "LOE (2006).",
+    "LOMCE (2013).",
+    "LOMLOE (2020)."
+   ],
+   "correcta": 0,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X143",
+   "tema": 6,
+   "enunciado": "Según la LOMLOE, un alumno con necesidades educativas especiales es aquel que:",
+   "opciones": [
+    "Presenta exclusivamente discapacidad física.",
+    "Tiene bajo rendimiento académico.",
+    "Encuentra barreras para el acceso, presencia, participación o aprendizaje.",
+    "Obtiene resultados inferiores a la media."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X144",
+   "tema": 6,
+   "enunciado": "El principio de normalización persigue:",
+   "opciones": [
+    "Limitar las adaptaciones curriculares.",
+    "Garantizar la no discriminación en acceso y permanencia.",
+    "Homogeneizar el aprendizaje.",
+    "Eliminar las medidas de apoyo."
+   ],
+   "correcta": 1,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X145",
+   "tema": 6,
+   "enunciado": "¿Cuál de los siguientes perfiles se incluye actualmente entre las dificultades específicas de aprendizaje?",
+   "opciones": [
+    "Exclusivamente alumnado con TDAH.",
+    "Solo alumnado inmigrante.",
+    "Alumnado con trastornos de atención o aprendizaje.",
+    "Únicamente alumnado con discapacidad intelectual."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X146",
+   "tema": 6,
+   "enunciado": "La identificación de las dificultades específicas de aprendizaje debe realizarse:",
+   "opciones": [
+    "Al finalizar la ESO.",
+    "Cuando lo solicite la familia.",
+    "Tras una repetición de curso.",
+    "Lo más tempranamente posible."
+   ],
+   "correcta": 3,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X147",
+   "tema": 6,
+   "enunciado": "Cuando un estudiante se incorpora tardíamente al sistema educativo español, su escolarización se determina considerando:",
+   "opciones": [
+    "Exclusivamente la edad.",
+    "Circunstancias, conocimientos, edad e historial académico.",
+    "Solo el historial académico.",
+    "Únicamente el nivel de idioma."
+   ],
+   "correcta": 1,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X148",
+   "tema": 6,
+   "enunciado": "El alumnado con integración tardía que presente graves carencias lingüísticas:",
+   "opciones": [
+    "Será escolarizado en grupos separados.",
+    "Permanecerá sin escolarizar hasta dominar la lengua.",
+    "Recibirá atención específica simultánea a la escolarización ordinaria.",
+    "Repetirá obligatoriamente un curso."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X149",
+   "tema": 6,
+   "enunciado": "En relación con la escolarización del alumnado recién incorporado al sistema educativo español:",
+   "opciones": [
+    "Puede escolarizarse hasta dos cursos por debajo de su edad.",
+    "Debe escolarizarse siempre con alumnado de su misma edad.",
+    "Puede escolarizarse un curso por debajo del correspondiente por edad.",
+    "No existe regulación específica."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X150",
+   "tema": 6,
+   "enunciado": "La evaluación psicopedagógica del alumnado con altas capacidades corresponde a:",
+   "opciones": [
+    "La inspección educativa.",
+    "El equipo directivo.",
+    "El tutor.",
+    "El profesorado especialista en orientación educativa."
+   ],
+   "correcta": 3,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X151",
+   "tema": 6,
+   "enunciado": "Respecto al alumnado con altas capacidades intelectuales:",
+   "opciones": [
+    "Puede anticiparse la escolarización hasta un curso por etapa.",
+    "Debe permanecer siempre con su grupo de edad.",
+    "Solo puede reducirse Bachillerato.",
+    "No existen medidas de flexibilización."
+   ],
+   "correcta": 0,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X152",
+   "tema": 6,
+   "enunciado": "Los programas de diversificación curricular comienzan, con carácter general, a partir de:",
+   "opciones": [
+    "1.º de ESO.",
+    "2.º de ESO.",
+    "3.º de ESO.",
+    "4.º de ESO."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X153",
+   "tema": 6,
+   "enunciado": "La finalidad principal de los programas de diversificación curricular es:",
+   "opciones": [
+    "Preparar para Bachillerato.",
+    "Facilitar la obtención del título de Graduado en ESO.",
+    "Reducir el número de materias.",
+    "Evitar la repetición de curso."
+   ],
+   "correcta": 1,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X154",
+   "tema": 6,
+   "enunciado": "¿Cuál de los siguientes ámbitos forma parte obligatoria de la diversificación curricular?",
+   "opciones": [
+    "Empresarial.",
+    "Artístico-musical.",
+    "Lingüístico-social.",
+    "Jurídico-económico."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X155",
+   "tema": 6,
+   "enunciado": "Para incorporarse a un programa de diversificación curricular es necesaria:",
+   "opciones": [
+    "Autorización de inspección educativa.",
+    "Conformidad de familias y alumnado.",
+    "Repetición obligatoria previa.",
+    "Evaluación externa."
+   ],
+   "correcta": 1,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X156",
+   "tema": 6,
+   "enunciado": "Uno de los requisitos para acceder a un ciclo formativo de grado básico es:",
+   "opciones": [
+    "Haber cumplido 18 años.",
+    "Haber cursado Bachillerato.",
+    "Tener entre 15 y 17 años en las condiciones legalmente establecidas.",
+    "Haber repetido dos cursos."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X157",
+   "tema": 6,
+   "enunciado": "Las adaptaciones curriculares de acceso afectan principalmente a:",
+   "opciones": [
+    "Objetivos y competencias.",
+    "Recursos personales, materiales o de comunicación.",
+    "Saberes básicos exclusivamente.",
+    "Criterios de promoción."
+   ],
+   "correcta": 1,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X158",
+   "tema": 6,
+   "enunciado": "Se consideran adaptaciones curriculares significativas aquellas que modifican:",
+   "opciones": [
+    "Actividades y metodología.",
+    "Recursos tecnológicos.",
+    "Objetivos y competencias.",
+    "Únicamente instrumentos de evaluación."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X159",
+   "tema": 6,
+   "enunciado": "Para aplicar una adaptación curricular significativa se requiere:",
+   "opciones": [
+    "Un desfase curricular mínimo de dos años.",
+    "Informe favorable de la familia exclusivamente.",
+    "Que el alumno repita curso.",
+    "Diagnóstico médico obligatorio."
+   ],
+   "correcta": 0,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X160",
+   "tema": 6,
+   "enunciado": "Un alumno de 3.º ESO con adaptación curricular significativa trabajará normalmente contenidos de:",
+   "opciones": [
+    "2.º ESO.",
+    "1.º ESO.",
+    "Educación Primaria.",
+    "3.º ESO adaptados."
+   ],
+   "correcta": 1,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X161",
+   "tema": 6,
+   "enunciado": "¿Cuál de los siguientes documentos puede incluir adaptaciones curriculares generales para todo el centro?",
+   "opciones": [
+    "Proyecto lector.",
+    "Reglamento de régimen interior.",
+    "Plan de Atención a la Diversidad (PAD).",
+    "Plan Digital."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X162",
+   "tema": 6,
+   "enunciado": "¿Cuál NO es una función del departamento de orientación?",
+   "opciones": [
+    "Dirigir evaluaciones psicopedagógicas.",
+    "Asesorar a las familias.",
+    "Coordinar la orientación académica y profesional.",
+    "Aprobar las leyes educativas."
+   ],
+   "correcta": 3,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X163",
+   "tema": 6,
+   "enunciado": "Una adaptación curricular no significativa sería:",
+   "opciones": [
+    "Modificar competencias específicas.",
+    "Eliminar objetivos de etapa.",
+    "Ampliar el tiempo disponible para realizar una prueba.",
+    "Alterar el perfil de salida."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X164",
+   "tema": 6,
+   "enunciado": "El Diseño Universal para el Aprendizaje (DUA) fue desarrollado por:",
+   "opciones": [
+    "UNESCO.",
+    "Ministerio de Educación.",
+    "OCDE.",
+    "CAST."
+   ],
+   "correcta": 3,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X165",
+   "tema": 6,
+   "enunciado": "¿Cuál NO es uno de los principios fundamentales del DUA?",
+   "opciones": [
+    "Múltiples formas de representación.",
+    "Múltiples formas de expresión.",
+    "Múltiples formas de aplicación.",
+    "Evaluación única estandarizada."
+   ],
+   "correcta": 3,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X166",
+   "tema": 6,
+   "enunciado": "En la estructura TELI, una característica esencial es que:",
+   "opciones": [
+    "Todo el alumnado realiza exactamente las mismas tareas.",
+    "Existe competición entre los miembros del equipo.",
+    "Se combinan individualización y cooperación.",
+    "La evaluación es exclusivamente grupal."
+   ],
+   "correcta": 2,
+   "origen": "Test UD6 La adaptación curricular.docx",
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X167",
+   "tema": 3,
+   "enunciado": "¿Cuál es el objetivo principal de la educación económica en la sociedad actual?",
+   "opciones": [
+    "Transmitir conocimientos teóricos.",
+    "Promover la memoria y el aprendizaje.",
+    "Fomentar la participación activa en la vida económica."
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X168",
+   "tema": 1,
+   "enunciado": "¿Qué habilidades se busca desarrollar a través de la educación económica?",
+   "opciones": [
+    "Habilidades memorísticas.",
+    "Habilidades prácticas y de pensamiento crítico.",
+    "Habilidades de conducción."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X169",
+   "tema": 1,
+   "enunciado": "¿Cuál es un componente esencial de la educación económica?",
+   "opciones": [
+    "Alfabetización física.",
+    "Alfabetización financiera.",
+    "Alfabetización emocional."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X170",
+   "tema": 1,
+   "enunciado": "¿Qué habilidades se desarrollan a través del análisis de problemas económicos?",
+   "opciones": [
+    "Razonamiento lógico-matemático y pensamiento crítico.",
+    "Lectura y escritura exclusivamente.",
+    "Habilidades artísticas y creativas."
+   ],
+   "correcta": 0,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X171",
+   "tema": 1,
+   "enunciado": "El aprendizaje cooperativo en el contexto de la economía permite:",
+   "opciones": [
+    "Aíslo y competencia.",
+    "Resolver problemas complejos en equipo.",
+    "Eliminar el trabajo en grupo."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X172",
+   "tema": 1,
+   "enunciado": "¿Qué organización ofrece programas de capacitación a profesores de economía?",
+   "opciones": [
+    "National Association of Economic Educators (NAEE).",
+    "Asociación de Música.",
+    "Organización de las Naciones Unidas."
+   ],
+   "correcta": 0,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X173",
+   "tema": 1,
+   "enunciado": "¿Por qué es vital la formación especializada en economía para docentes?",
+   "opciones": [
+    "Porque les permite aumentar su salario.",
+    "Para garantizar una enseñanza de calidad y actualizada.",
+    "Para enseñar desde un punto de vista teórico."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X174",
+   "tema": 1,
+   "enunciado": "Según Keynes, ¿para qué sirve la alfabetización financiera?",
+   "opciones": [
+    "Entender temas financieros cruciales con el fin de saber administrar las finanzas personales.",
+    "Obtener dinero sin esforzarse.",
+    "Resolver problemas económicos de manera cooperativa."
+   ],
+   "correcta": 0,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X175",
+   "tema": 1,
+   "enunciado": "Mediante el estudio de gráficos económicos, se pretende:",
+   "opciones": [
+    "Que los estudiantes experimenten con lo aprendido en áreas transversales.",
+    "Que los estudiantes tengan una visión más clara de las tendencias económicas.",
+    "Que los estudiantes se relacionen con conceptos relativos a la física y la matemática."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X176",
+   "tema": 2,
+   "enunciado": "¿Cuál fue la primera ley educativa promulgada en España?",
+   "opciones": [
+    "Ley General de Educación",
+    "Ley Moyano",
+    "Ley Orgánica de Calidad de la Educación"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X177",
+   "tema": 2,
+   "enunciado": "¿En qué año se aprobó la Ley Moyano?",
+   "opciones": [
+    "1812",
+    "1945",
+    "1857"
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X178",
+   "tema": 2,
+   "enunciado": "¿Qué obligaba la Ley Moyano respecto a la educación primaria?",
+   "opciones": [
+    "Era opcional",
+    "Era exclusivamente pública.",
+    "Era obligatoria entre los 6 y 9 años"
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X179",
+   "tema": 2,
+   "enunciado": "¿Qué ley se promulgó en 1970 que estableció la obligatoriedad de la educación hasta los 14 años?",
+   "opciones": [
+    "Ley Moyano",
+    "Ley General de Educación",
+    "Ley Orgánica de Calidad de la Educación"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X180",
+   "tema": 2,
+   "enunciado": "Según la LOGSE, la Formación Profesional es una enseñanza de educación:",
+   "opciones": [
+    "Primaria.",
+    "Secundaria.",
+    "Superior."
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X181",
+   "tema": 2,
+   "enunciado": "¿Qué propone la Institución Libre de Enseñanza?",
+   "opciones": [
+    "Una educación confesional",
+    "Libertad de cátedra y un sistema educativo laico",
+    "Educación exclusivamente técnica"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X182",
+   "tema": 2,
+   "enunciado": "¿Qué caracterizó a la educación durante el franquismo?",
+   "opciones": [
+    "Libertad de cátedra",
+    "Confesionalidad y control por parte de la Iglesia",
+    "Riguroso laicismo"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X183",
+   "tema": 2,
+   "enunciado": "¿Qué hecho provocó que se produjeran las reformas de Lora Tamayo?",
+   "opciones": [
+    "La aparición del Reglamento General de Instrucción Pública",
+    "La publicación de un informe desfavorable por parte del Banco",
+    "Mundial.",
+    "La firma del Acta de Reformulación de la Educación Básica."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X184",
+   "tema": 2,
+   "enunciado": "¿Qué ley fue implementada en 1985 para desarrollar el derecho a la libertad de enseñanza?",
+   "opciones": [
+    "LOMLOE",
+    "LOGSE",
+    "LODE"
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X185",
+   "tema": 2,
+   "enunciado": "¿Qué ley introdujo la Educación Secundaria Obligatoria (ESO)?",
+   "opciones": [
+    "LGE",
+    "LOGSE",
+    "LODE"
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X186",
+   "tema": 2,
+   "enunciado": "¿Qué tipo de enseñanza se promovió en la primera mitad del siglo XX en España bajo regímenes absolutistas?",
+   "opciones": [
+    "Enseñanza liberal",
+    "Enseñanza laica",
+    "Enseñanza católica"
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X187",
+   "tema": 2,
+   "enunciado": "¿Qué se busca con la Ley Orgánica de Calidad de la Educación propuesta en 2002?",
+   "opciones": [
+    "Reformar las leyes educativas anteriores",
+    "Crear un sistema educativo sin religión",
+    "Aumentar la opinión pública en la educación"
+   ],
+   "correcta": 0,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X188",
+   "tema": 2,
+   "enunciado": "¿Quiénes fueron los responsables de defender la libertad de cátedra en la Institución Libre de Enseñanza?",
+   "opciones": [
+    "La Iglesia",
+    "Los catedráticos del krausismo",
+    "Los profesores de la escuela pública."
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X189",
+   "tema": 6,
+   "enunciado": "La aprobación de la LOMLOE implica la total derogación de la LOE.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X190",
+   "tema": 3,
+   "enunciado": "¿Qué tipo de competencias están vinculadas a cada materia específica en educación?",
+   "opciones": [
+    "Competencias clave",
+    "Competencias generales",
+    "Competencias específicas"
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X191",
+   "tema": 3,
+   "enunciado": "¿Cuál es el objetivo central de la formación en competencias?",
+   "opciones": [
+    "Aumentar la memoria",
+    "Preparar a los estudiantes para la vida diaria",
+    "Fomentar la rivalidad"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X192",
+   "tema": 3,
+   "enunciado": "¿Qué define la LOMLOE como competencias clave?",
+   "opciones": [
+    "Conocimientos útiles",
+    "Desempeños imprescindibles para progresar",
+    "Actividades académicas en grupo"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X193",
+   "tema": 3,
+   "enunciado": "¿Qué tipo de competencia implica saber utilizar diferentes lenguas de manera efectiva?",
+   "opciones": [
+    "Competencia comunicativa",
+    "Competencia plurilingüe",
+    "Competencia matemática"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X194",
+   "tema": 3,
+   "enunciado": "¿Cuál de las siguientes competencias se refiere a la capacidad de utilizar tecnología de manera crítica y segura?",
+   "opciones": [
+    "Competencia digital",
+    "Competencia matemática",
+    "Competencia en comunicación"
+   ],
+   "correcta": 0,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X195",
+   "tema": 2,
+   "enunciado": "¿Cuál es un reto que enfrentan las instituciones educativas respecto al enfoque competencial?",
+   "opciones": [
+    "Eliminar todas las normas",
+    "Superar la enseñanza de contenidos.",
+    "Disminuir la cooperatividad."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X196",
+   "tema": 5,
+   "enunciado": "En la LOMLOE, ¿qué elemento del currículo implica la evaluación de los aprendizajes?",
+   "opciones": [
+    "Competencias específicas",
+    "Criterios de evaluación",
+    "Saberes básicos"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X197",
+   "tema": 3,
+   "enunciado": "¿Qué meta se marcó el Consejo Europeo de Lisboa para el 2010?",
+   "opciones": [
+    "Ser la economía más digital",
+    "Ser la economía basada en el conocimiento más competitiva",
+    "Eliminar todas las competencias"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "fijas": true,
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X198",
+   "tema": 3,
+   "enunciado": "¿Qué mejora se busca con el enfoque competencial en la educación?",
+   "opciones": [
+    "Desarrollo de conocimientos teóricos",
+    "Expresarse solo a través de exámenes",
+    "Desarrollo de capacidades prácticas"
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X199",
+   "tema": 3,
+   "enunciado": "¿Qué permite el aprendizaje por competencias en el entorno educativo?",
+   "opciones": [
+    "Conocimientos meramente teóricos",
+    "Un enfoque especificado en conflictos",
+    "La integración de conocimientos en la vida diaria"
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X200",
+   "tema": 4,
+   "enunciado": "¿Qué es la concreción curricular?",
+   "opciones": [
+    "Un proceso de evaluación.",
+    "Un sistema de educación virtual.",
+    "Un proceso de planificación y diseño de un currículo educativo específico."
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X201",
+   "tema": 2,
+   "enunciado": "¿Quién elabora el diseño curricular de base?",
+   "opciones": [
+    "Los docentes.",
+    "El Estado y las comunidades autónomas.",
+    "Los alumnos."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X202",
+   "tema": 4,
+   "enunciado": "¿Qué documento recoge los valores, objetivos y prioridades de actuación de un centro educativo?",
+   "opciones": [
+    "La Programación General Anual (PGA).",
+    "El Proyecto Educativo de Centro (PEC).",
+    "El Diseño Curricular de Base."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X203",
+   "tema": 4,
+   "enunciado": "¿Cuál es el objetivo de la programación general anual (PGA)?",
+   "opciones": [
+    "Evaluar el rendimiento académico.",
+    "Planificar el desarrollo de un curso académico a nivel de centro.",
+    "Definir las enseñanzas mínimas."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X204",
+   "tema": 5,
+   "enunciado": "¿Qué se incluye en la programación didáctica de aula?",
+   "opciones": [
+    "Únicamente actividades de evaluación.",
+    "Únicamente la propuesta de evaluación final.",
+    "Objetivos, contenidos y metodología."
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X205",
+   "tema": 4,
+   "enunciado": "¿Qué implica la concreción curricular en el aula?",
+   "opciones": [
+    "La estandarización de la enseñanza.",
+    "La adaptación del currículo a las necesidades específicas de los estudiantes.",
+    "El uso exclusivo de recursos digitales."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X206",
+   "tema": 6,
+   "enunciado": "¿Qué son las adaptaciones curriculares?",
+   "opciones": [
+    "Recursos didácticos adicionales.",
+    "Estrategias que facilitan el proceso de enseñanza-aprendizaje alumnado con necesidades específicas de apoyo educativo.",
+    "Evaluaciones diferenciadas."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X207",
+   "tema": 5,
+   "enunciado": "¿Dónde deben aplicarse los contenidos curriculares?",
+   "opciones": [
+    "Únicamente en evaluaciones.",
+    "En el aula como eje central de la enseñanza.",
+    "En actividades extracurriculares."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X208",
+   "tema": 4,
+   "enunciado": "¿Qué documento establece las enseñanzas mínimas en la educación secundaria?",
+   "opciones": [
+    "Real Decreto 243/2022",
+    "Real Decreto 217/2022",
+    "El PEC"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X209",
+   "tema": 6,
+   "enunciado": "¿Qué se considera una variable contextual en el PEC?",
+   "opciones": [
+    "La realidad socioeconómica de un alumno concreto.",
+    "La realidad sociocultural del entorno del centro.",
+    "Las actividades escolares"
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X210",
+   "tema": 6,
+   "enunciado": "¿Qué es el plan de atención a la diversidad (PAD)?",
+   "opciones": [
+    "Un documento para evaluar el rendimiento escolar.",
+    "Un conjunto de recursos de lectura.",
+    "Un plan que recoge estrategias para atender la diversidad educativa en el aula."
+   ],
+   "correcta": 2,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X211",
+   "tema": 4,
+   "enunciado": "¿Cuál es el cuarto nivel de concreción curricular?",
+   "opciones": [
+    "Diseño curricular.",
+    "Adaptaciones curriculares.",
+    "La PGA."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X212",
+   "tema": 4,
+   "enunciado": "¿Qué se entiende por programación didáctica?",
+   "opciones": [
+    "Una evaluación de los estudiantes.",
+    "Una planificación del trabajo docente específica para un grupo.",
+    "Un proyecto escolar a largo plazo."
+   ],
+   "correcta": 1,
+   "origen": "TEST DE REPASO UDs 1 a 4.docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X213",
+   "tema": 4,
+   "enunciado": "¿Cuál es la finalidad principal de la concreción curricular?",
+   "opciones": [
+    "Adaptar el currículo a las características del alumnado.",
+    "Sustituir la normativa educativa estatal.",
+    "Elaborar exclusivamente materiales didácticos.",
+    "Diseñar pruebas estandarizadas."
+   ],
+   "correcta": 0,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X214",
+   "tema": 4,
+   "enunciado": "¿Quién elabora el diseño curricular de base correspondiente al primer nivel de concreción curricular?",
+   "opciones": [
+    "Los equipos docentes.",
+    "El Estado y las comunidades autónomas.",
+    "El consejo escolar.",
+    "El departamento de orientación."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X215",
+   "tema": 4,
+   "enunciado": "¿Cuál de los siguientes documentos pertenece al segundo nivel de concreción curricular?",
+   "opciones": [
+    "Unidad didáctica.",
+    "PTI.",
+    "Proyecto Educativo de Centro.",
+    "Adaptación curricular significativa."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X216",
+   "tema": 3,
+   "enunciado": "¿Cuál es una característica propia del PEC?",
+   "opciones": [
+    "Tiene carácter exclusivamente anual.",
+    "Es un documento marco con vocación de permanencia.",
+    "Lo redacta únicamente la inspección educativa.",
+    "Sustituye a la PGA."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X217",
+   "tema": 4,
+   "enunciado": "La PGA se caracteriza por:",
+   "opciones": [
+    "Ser un instrumento de planificación a corto plazo.",
+    "Sustituir al PEC.",
+    "Carecer de procesos de evaluación.",
+    "Establecer el currículo autonómico."
+   ],
+   "correcta": 0,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X218",
+   "tema": 5,
+   "enunciado": "¿Cuál de los siguientes elementos debe incluir una programación didáctica de aula?",
+   "opciones": [
+    "Únicamente los saberes básicos.",
+    "Únicamente los criterios de evaluación.",
+    "Metodología, evaluación y atención a la diversidad.",
+    "Exclusivamente competencias específicas."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X219",
+   "tema": 4,
+   "enunciado": "Las unidades didácticas son:",
+   "opciones": [
+    "Documentos elaborados por la Administración educativa.",
+    "Divisiones en las que se concreta la programación didáctica.",
+    "Adaptaciones curriculares individuales.",
+    "Programas de diversificación curricular."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X220",
+   "tema": 4,
+   "enunciado": "Los PTI forman parte del:",
+   "opciones": [
+    "Primer nivel de concreción curricular.",
+    "Segundo nivel de concreción curricular.",
+    "Tercer nivel de concreción curricular.",
+    "Cuarto nivel de concreción curricular."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X221",
+   "tema": 5,
+   "enunciado": "Según la unidad, los contenidos curriculares sirven para:",
+   "opciones": [
+    "Diseñar únicamente exámenes.",
+    "Guiar la selección de recursos didácticos.",
+    "Elaborar exclusivamente programas tecnológicos.",
+    "Sustituir la programación docente."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X222",
+   "tema": 4,
+   "enunciado": "¿Cuál de estas situaciones se relaciona con la aplicación de los contenidos curriculares?",
+   "opciones": [
+    "Orientación vocacional.",
+    "Gestión económica del centro.",
+    "Selección de personal docente.",
+    "Elaboración de decretos autonómicos."
+   ],
+   "correcta": 0,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X223",
+   "tema": 5,
+   "enunciado": "Según la LOMLOE, los saberes básicos son:",
+   "opciones": [
+    "Los objetivos generales de etapa.",
+    "Los criterios de evaluación.",
+    "Conocimientos, destrezas y actitudes necesarios para adquirir competencias específicas.",
+    "Las competencias clave."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X224",
+   "tema": 5,
+   "enunciado": "Las competencias específicas conectan:",
+   "opciones": [
+    "Objetivos y metodología.",
+    "Competencias clave, saberes básicos y criterios de evaluación.",
+    "Evaluación y organización escolar.",
+    "Contenidos y recursos TIC."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X225",
+   "tema": 5,
+   "enunciado": "¿Qué porcentaje de horario corresponde a las enseñanzas mínimas en comunidades con lengua cooficial?",
+   "opciones": [
+    "40 %.",
+    "50 %.",
+    "60 %.",
+    "70 %."
+   ],
+   "correcta": 0,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X226",
+   "tema": 5,
+   "enunciado": "¿Qué porcentaje corresponde a las enseñanzas mínimas en comunidades sin lengua cooficial?",
+   "opciones": [
+    "50 %.",
+    "55 %.",
+    "60 %.",
+    "65 %."
+   ],
+   "correcta": 3,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X227",
+   "tema": 1,
+   "enunciado": "¿Cuál de las siguientes materias es obligatoria en los tres primeros cursos de ESO?",
+   "opciones": [
+    "Economía y Emprendimiento.",
+    "Latín.",
+    "Tecnología y Digitalización.",
+    "Formación y Orientación Personal y Profesional."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X228",
+   "tema": 6,
+   "enunciado": "En cuarto de ESO, el alumnado debe cursar necesariamente:",
+   "opciones": [
+    "xa) Economía y Emprendimiento.",
+    "Matemáticas A o B.",
+    "Latín.",
+    "Tecnología."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X229",
+   "tema": 5,
+   "enunciado": "Los objetivos responden fundamentalmente a la pregunta:",
+   "opciones": [
+    "¿Cómo enseñamos?",
+    "¿Qué evaluamos?",
+    "¿Para qué enseñamos?",
+    "¿Cuándo enseñamos?"
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X230",
+   "tema": 5,
+   "enunciado": "Los objetivos didácticos son elaborados por:",
+   "opciones": [
+    "El Ministerio de Educación.",
+    "Las comunidades autónomas.",
+    "El profesorado.",
+    "La inspección educativa."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X231",
+   "tema": 5,
+   "enunciado": "¿Cuál de los siguientes es un contenido procedimental?",
+   "opciones": [
+    "Un valor ético.",
+    "Una actitud de cooperación.",
+    "Una técnica de análisis económico.",
+    "Un principio general del currículo."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X232",
+   "tema": 5,
+   "enunciado": "La distribución temporal de los saberes básicos corresponde principalmente a:",
+   "opciones": [
+    "La inspección educativa.",
+    "El consejo escolar.",
+    "El profesorado.",
+    "El Ministerio."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X233",
+   "tema": 5,
+   "enunciado": "En el ejemplo de secuenciación propuesto, la unidad sobre inflación y desempleo corresponde a:",
+   "opciones": [
+    "Unidad 5.",
+    "Unidad 6.",
+    "Unidad 7.",
+    "Unidad 8."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X234",
+   "tema": 5,
+   "enunciado": "Las situaciones de aprendizaje deben preparar al alumnado para:",
+   "opciones": [
+    "La memorización exclusiva de contenidos.",
+    "Los retos de la sociedad actual.",
+    "La superación de pruebas externas únicamente.",
+    "El trabajo individual permanente."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X235",
+   "tema": 6,
+   "enunciado": "La biblioteca escolar se concibe como:",
+   "opciones": [
+    "Un almacén de libros.",
+    "Un recurso optativo sin función curricular.",
+    "Un espacio cultural y de aprendizaje.",
+    "Un instrumento exclusivo de evaluación."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X236",
+   "tema": 2,
+   "enunciado": "¿Cuál de estas estrategias metodológicas favorece especialmente la toma de decisiones en contextos simulados?",
+   "opciones": [
+    "Debate.",
+    "Estudio de casos.",
+    "Juegos de simulación.",
+    "Enseñanza expositiva."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X237",
+   "tema": 1,
+   "enunciado": "El análisis detallado de situaciones reales para aplicar conceptos económicos corresponde a:",
+   "opciones": [
+    "Aprendizaje basado en problemas.",
+    "Estudio de casos.",
+    "Trabajo individualizado.",
+    "Enseñanza en línea."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X238",
+   "tema": 5,
+   "enunciado": "¿Qué tipo de actividad permite detectar conocimientos previos?",
+   "opciones": [
+    "Consolidación.",
+    "Refuerzo.",
+    "Introducción.",
+    "Ampliación."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X239",
+   "tema": 6,
+   "enunciado": "Las actividades de ampliación están dirigidas principalmente a:",
+   "opciones": [
+    "Alumnado con dificultades de aprendizaje.",
+    "Alumnado con conocimientos previos insuficientes.",
+    "Alumnado con adquisición rápida de contenidos.",
+    "Familias y tutores legales."
+   ],
+   "correcta": 0,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X240",
+   "tema": 6,
+   "enunciado": "Actualmente la evaluación se concibe como un proceso:",
+   "opciones": [
+    "Sumativo exclusivamente.",
+    "Clasificador y selectivo.",
+    "Informativo, formativo y orientador.",
+    "Numérico y estandarizado."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X241",
+   "tema": 1,
+   "enunciado": "¿Cuál NO aparece como dificultad para evaluar Economía?",
+   "opciones": [
+    "Complejidad disciplinar.",
+    "Sesgos ideológicos.",
+    "Falta de datos.",
+    "Exceso de homogeneidad metodológica."
+   ],
+   "correcta": 3,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X242",
+   "tema": 5,
+   "enunciado": "Los saberes básicos de Economía y Emprendimiento de 4.º de ESO incluyen:",
+   "opciones": [
+    "El perfil de la persona emprendedora.",
+    "Macroeconomía avanzada.",
+    "Mercados financieros internacionales.",
+    "Econometría aplicada."
+   ],
+   "correcta": 0,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X243",
+   "tema": 6,
+   "enunciado": "La exclusión implica que:",
+   "opciones": [
+    "Existen apoyos individualizados.",
+    "El alumnado comparte aula ordinaria.",
+    "Las personas quedan fuera de la participación social.",
+    "Hay grupos heterogéneos."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X244",
+   "tema": 6,
+   "enunciado": "La segregación se produce cuando:",
+   "opciones": [
+    "Todo el alumnado comparte experiencias comunes.",
+    "Existen entornos diferenciados para determinados grupos.",
+    "Se diseñan tareas inclusivas desde el inicio.",
+    "Se promueve igualdad de oportunidades."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X245",
+   "tema": 6,
+   "enunciado": "La inclusión se caracteriza por:",
+   "opciones": [
+    "Separar al alumnado según necesidades.",
+    "Adaptar actividades una vez diseñadas.",
+    "Garantizar la participación en igualdad de oportunidades.",
+    "Limitar los apoyos educativos."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X246",
+   "tema": 6,
+   "enunciado": "Según el RD 217/2022, la atención a la diversidad debe considerar:",
+   "opciones": [
+    "Exclusivamente la discapacidad.",
+    "Los distintos ritmos de aprendizaje y circunstancias personales.",
+    "Solo dificultades académicas graves.",
+    "Únicamente factores socioeconómicos."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X247",
+   "tema": 2,
+   "enunciado": "El concepto de necesidades educativas especiales se incorporó por primera vez en:",
+   "opciones": [
+    "LOE.",
+    "LOMCE.",
+    "LOGSE.",
+    "LOMLOE."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X248",
+   "tema": 6,
+   "enunciado": "¿Cuál de los siguientes colectivos se incluye dentro de las dificultades específicas de aprendizaje según la LOMLOE?",
+   "opciones": [
+    "Únicamente alumnado con TDAH.",
+    "Solo alumnado inmigrante.",
+    "Alumnado con desconocimiento de la lengua de aprendizaje.",
+    "Exclusivamente alumnado con discapacidad intelectual."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X249",
+   "tema": 6,
+   "enunciado": "El alumnado con incorporación tardía al sistema educativo español puede escolarizarse:",
+   "opciones": [
+    "Dos cursos por debajo de su edad.",
+    "Tres cursos por debajo de su edad.",
+    "Un curso por debajo de su edad.",
+    "Solo en grupos específicos."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X250",
+   "tema": 6,
+   "enunciado": "La evaluación psicopedagógica del alumnado con altas capacidades corresponde a:",
+   "opciones": [
+    "Tutoría.",
+    "Equipo directivo.",
+    "Inspección educativa.",
+    "Orientación educativa."
+   ],
+   "correcta": 3,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X251",
+   "tema": 6,
+   "enunciado": "Los programas de diversificación curricular pueden iniciarse a partir de:",
+   "opciones": [
+    "1.º de ESO.",
+    "2.º de ESO.",
+    "3.º de ESO.",
+    "1.º de Bachillerato."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X252",
+   "tema": 6,
+   "enunciado": "La duración ordinaria de los programas de diversificación curricular es:",
+   "opciones": [
+    "Un curso.",
+    "Dos cursos.",
+    "Tres cursos.",
+    "Cuatro cursos."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X253",
+   "tema": 6,
+   "enunciado": "Para acceder a un ciclo formativo de grado básico es necesario:",
+   "opciones": [
+    "Tener al menos 18 años.",
+    "Haber finalizado Bachillerato.",
+    "Tener entre 15 y 17 años en las condiciones legalmente previstas.",
+    "Haber superado 4.º de ESO."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X254",
+   "tema": 5,
+   "enunciado": "Las adaptaciones curriculares de acceso suelen referirse a:",
+   "opciones": [
+    "Modificación de competencias específicas.",
+    "Recursos personales, materiales o comunicativos.",
+    "Cambios en los objetivos de etapa.",
+    "Eliminación de contenidos."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X255",
+   "tema": 6,
+   "enunciado": "Una adaptación curricular significativa implica modificar:",
+   "opciones": [
+    "Actividades y metodología exclusivamente.",
+    "Saberes básicos únicamente.",
+    "Objetivos y competencias.",
+    "Recursos materiales."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X256",
+   "tema": 6,
+   "enunciado": "Para aplicar una adaptación curricular significativa debe existir:",
+   "opciones": [
+    "Un desfase curricular de al menos dos años.",
+    "Un informe del equipo directivo únicamente.",
+    "Una repetición previa de curso obligatoria.",
+    "Exclusivamente autorización familiar."
+   ],
+   "correcta": 0,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X257",
+   "tema": 6,
+   "enunciado": "¿Cuál de las siguientes medidas es una adaptación curricular no significativa?",
+   "opciones": [
+    "Cambiar competencias específicas.",
+    "Reducir objetivos generales.",
+    "Ampliar el tiempo para realizar una prueba.",
+    "Eliminar áreas curriculares completas."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X258",
+   "tema": 6,
+   "enunciado": "¿Cuál de los siguientes principios pertenece al DUA?",
+   "opciones": [
+    "Uniformidad metodológica.",
+    "Múltiples formas de representación.",
+    "Evaluación exclusivamente escrita.",
+    "Agrupación homogénea permanente."
+   ],
+   "correcta": 1,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X259",
+   "tema": 6,
+   "enunciado": "La estructura TELI combina principalmente:",
+   "opciones": [
+    "Competición y evaluación externa.",
+    "Enseñanza magistral y memorización.",
+    "Trabajo grupal e individualización.",
+    "Investigación y aprendizaje servicio."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X260",
+   "tema": 6,
+   "enunciado": "¿Cuál es una característica fundamental del TELI?",
+   "opciones": [
+    "Todos realizan exactamente las mismas tareas.",
+    "Los grupos son homogéneos.",
+    "El progreso individual debe mejorar respecto al punto de partida.",
+    "La evaluación es exclusivamente grupal."
+   ],
+   "correcta": 2,
+   "origen": "Test difícil (50 preguntas).docx",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X261",
+   "tema": 6,
+   "enunciado": "¿En qué nivel educativo se puede aplicar la adaptación curricular?",
+   "opciones": [
+    "En cualquier nivel educativo.",
+    "Solo en Educación Secundaria Obligatoria (ESO).",
+    "Solo en Bachillerato.",
+    "Solo en Educación Primaria."
+   ],
+   "correcta": 0,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X262",
+   "tema": 3,
+   "enunciado": "El enfoque \"aprender a aprender\" se refiere a:",
+   "opciones": [
+    "La adquisición de conocimientos de manera pasiva, sin esfuerzo por parte del estudiante.",
+    "La capacidad de aprender solo mediante la lectura y la investigación.",
+    "La idea de que el aprendizaje solo es efectivo cuando es dirigido por un profesor.",
+    "El desarrollo de habilidades para aprender de forma autónoma, reflexionar sobre el propio proceso de aprendizaje y adaptarse a nuevas situaciones de aprendizaje."
+   ],
+   "correcta": 3,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X263",
+   "tema": 3,
+   "enunciado": "El enfoque por competencias en la educación se centra en:",
+   "opciones": [
+    "La memorización de hechos y teorías sin tener en cuenta su aplicación práctica.",
+    "La adquisición de conocimientos específicos de una única disciplina.",
+    "La promoción de la competencia entre estudiantes.",
+    "El desarrollo de habilidades y conocimientos que se pueden aplicar en diferentes situaciones y contextos."
+   ],
+   "correcta": 3,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X264",
+   "tema": 6,
+   "enunciado": "¿Quién es el responsable de realizar la adaptación curricular?",
+   "opciones": [
+    "Los padres o tutores del estudiante.",
+    "Los propios estudiantes.",
+    "El profesorado y el equipo docente.",
+    "El director del centro educativo."
+   ],
+   "correcta": 2,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X265",
+   "tema": 6,
+   "enunciado": "¿Cuál es el objetivo principal de la adaptación curricular en ESO y Bachillerato?",
+   "opciones": [
+    "Aumentar la dificultad del currículo para mejorar el rendimiento académico.",
+    "Facilitar el paso de los estudiantes a la siguiente etapa educativa.",
+    "Proporcionar una educación más amplia y completa para los estudiantes.",
+    "Ajustar el currículo a las necesidades y capacidades de los estudiantes para promover su aprendizaje y desarrollo integral."
+   ],
+   "correcta": 3,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X266",
+   "tema": 6,
+   "enunciado": "¿Cuál de los siguientes aspectos se tiene en cuenta al realizar una adaptación curricular?",
+   "opciones": [
+    "Las preferencias y gustos personales del estudiante.",
+    "Las necesidades educativas especiales del estudiante.",
+    "Solo el rendimiento académico del estudiante.",
+    "El nivel socioeconómico de la familia del estudiante."
+   ],
+   "correcta": 1,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X267",
+   "tema": 4,
+   "enunciado": "¿Cuál es el enfoque principal de la concreción curricular de Economía?",
+   "opciones": [
+    "Proporcionar una visión detallada de las operaciones bancarias.",
+    "Capacitar a los estudiantes para comprender el funcionamiento de la economía en la sociedad.",
+    "Fomentar el espíritu emprendedor y la creación de empresas.",
+    "Desarrollar habilidades artísticas y creativas."
+   ],
+   "correcta": 1,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X268",
+   "tema": 1,
+   "enunciado": "La materia de Economía en la educación secundaria tiene como objetivo principal:",
+   "opciones": [
+    "Proporcionar una visión general sobre el funcionamiento económico y financiero de la sociedad.",
+    "Entender conceptos avanzados de macroeconomía y microeconomía.",
+    "Desarrollar habilidades emprendedoras.",
+    "Formar futuros economistas y expertos en finanzas."
+   ],
+   "correcta": 0,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X269",
+   "tema": 4,
+   "enunciado": "¿Cuál es la importancia de la concreción curricular de Economía en el contexto educativo?",
+   "opciones": [
+    "Desarrollar habilidades de negociación y ventas.",
+    "Formar expertos en contabilidad y finanzas.",
+    "Capacitar a los estudiantes para entender y analizar asuntos económicos relevantes en su vida diaria.",
+    "Preparar a los estudiantes para carreras en el campo de la economía."
+   ],
+   "correcta": 2,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X270",
+   "tema": 1,
+   "enunciado": "¿Qué contribuye la economía al desarrollo de habilidades financieras?",
+   "opciones": [
+    "Manejo de herramientas tecnológicas",
+    "Comprensión de conceptos financieros y presupuestarios",
+    "Mejora de habilidades de escritura",
+    "Habilidades culinarias"
+   ],
+   "correcta": 1,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X271",
+   "tema": 1,
+   "enunciado": "¿Por qué es relevante estudiar economía en relación con el mundo laboral?",
+   "opciones": [
+    "Para comprender el funcionamiento del mercado laboral",
+    "Para aprender a tocar un instrumento musical",
+    "Para desarrollar habilidades de diseño gráfico",
+    "Para mejorar habilidades de comunicación verbal"
+   ],
+   "correcta": 0,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X272",
+   "tema": 3,
+   "enunciado": "¿Cuál de las siguientes competencias clave es fundamental para el aprendizaje a lo largo de la vida y la empleabilidad?",
+   "opciones": [
+    "Dominio de habilidades artísticas y culturales.",
+    "Conocimientos avanzados de idiomas extranjeros.",
+    "Habilidades deportivas.",
+    "Competencia digital."
+   ],
+   "correcta": 3,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X273",
+   "tema": 2,
+   "enunciado": "La LOMLOE establece que en la Educación Secundaria Obligatoria, la materia de Economía se engloba dentro del área de:",
+   "opciones": [
+    "Educación Física y Deporte.",
+    "Ciencias Sociales y Humanidades.",
+    "Artes y Cultura.",
+    "Ciencias Naturales y Experimentales."
+   ],
+   "correcta": 1,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X274",
+   "tema": 6,
+   "enunciado": "¿Cuál de las siguientes medidas es una adaptación curricular significativa?",
+   "opciones": [
+    "Brindar apoyo individualizado al estudiante para mejorar su rendimiento académico.",
+    "Eliminar una parte importante del currículo para reducir la carga de trabajo del estudiante.",
+    "Proporcionar materiales y recursos adaptados al nivel de comprensión del estudiante.",
+    "Permitir al estudiante elegir las actividades extracurriculares que más le interesen."
+   ],
+   "correcta": 2,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X275",
+   "tema": 4,
+   "enunciado": "¿Qué nivel educativo suele incluir la materia de Economía en su concreción curricular?",
+   "opciones": [
+    "Educación Superior",
+    "Educación Secundaria Obligatoria (ESO)",
+    "Bachillerato",
+    "Educación Primaria"
+   ],
+   "correcta": 2,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X276",
+   "tema": 1,
+   "enunciado": "¿Cómo contribuye la economía a la promoción del espíritu emprendedor?",
+   "opciones": [
+    "Identificando oportunidades de negocio y emprendimiento",
+    "Mejorando habilidades de costura",
+    "Desarrollando habilidades deportivas",
+    "Fomentando habilidades de carpintería"
+   ],
+   "correcta": 0,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X277",
+   "tema": 1,
+   "enunciado": "¿Cuál es la importancia de la materia de Economía en el currículo escolar?",
+   "opciones": [
+    "Contribuir al desarrollo de una ciudadanía informada y consciente de cuestiones económicas.",
+    "Desarrollar habilidades matemáticas avanzadas.",
+    "Preparar a los estudiantes para ser profesionales en el campo de la educación.",
+    "Formar futuros empresarios y líderes económicos."
+   ],
+   "correcta": 0,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X278",
+   "tema": 6,
+   "enunciado": "¿Qué es la adaptación curricular?",
+   "opciones": [
+    "Un proceso que busca adaptar el currículo a las necesidades y características individuales de los estudiantes.",
+    "Un método para aumentar la dificultad de los contenidos curriculares.",
+    "La eliminación de asignaturas consideradas menos importantes.",
+    "La reducción del currículo escolar para facilitar el aprendizaje de los estudiantes."
+   ],
+   "correcta": 0,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X279",
+   "tema": 6,
+   "enunciado": "¿En qué consiste la adaptación curricular no significativa?",
+   "opciones": [
+    "En eliminar parte del currículo para aligerar la carga académica del estudiante.",
+    "En modificar el currículo para que se adapte a los intereses del estudiante.",
+    "En aplicar cambios menores en el currículo sin alterar los objetivos generales de la etapa educativa.",
+    "En sustituir algunas asignaturas por otras de mayor relevancia para el estudiante."
+   ],
+   "correcta": 2,
+   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+   "tema_estimado": true,
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real"
+  }
+ ]
+}

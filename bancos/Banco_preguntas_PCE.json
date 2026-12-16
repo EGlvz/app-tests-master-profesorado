@@ -1,0 +1,847 @@
+{
+  "asignatura": "PCE",
+  "nombre": "Procesos y Contextos Educativos",
+  "version": 1,
+  "preguntas": [
+    {
+      "id": "PCE-001",
+      "tema": 1,
+      "tema_titulo": "Organización y estructura del centro",
+      "enunciado": "¿Qué modelo de organización escolar se caracteriza por un director que acapara la información y la distribuye de forma unidireccional, con un equipo directivo centrado en la gestión administrativa?",
+      "opciones": [
+        "Modelo de liderazgo distribuido",
+        "Modelo de comunidad profesional de aprendizaje",
+        "Modelo sociocomunicacional",
+        "Modelo sociotécnico"
+      ],
+      "correcta": 3,
+      "explicacion": "En el modelo sociotécnico el flujo es de arriba abajo y el directivo acapara la información; en el sociocomunicacional es de abajo arriba.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-002",
+      "tema": 1,
+      "tema_titulo": "Organización y estructura del centro",
+      "enunciado": "El liderazgo compasivo de Swann se desarrolla especialmente en:",
+      "opciones": [
+        "Centros de alto rendimiento que priorizan la estimulación intelectual del profesorado",
+        "Contextos vulnerables con un porcentaje elevado de alumnado inmigrante, mediante la interacción afectiva y el soporte emocional",
+        "Centros centrados en el proceso de enseñanza-aprendizaje y en la implicación de las familias",
+        "Equipos directivos que priorizan el estudio de las emociones como motor de la motivación docente"
+      ],
+      "correcta": 1,
+      "explicacion": "Swann plantea la compasión como solidaridad compartida en entornos vulnerables; las otras opciones se corresponden con Bass, Duke y Goleman/Boyatzis.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-003",
+      "tema": 1,
+      "tema_titulo": "Organización y estructura del centro",
+      "enunciado": "¿Cuál de las siguientes es una competencia del Claustro de profesores según el artículo 129 de la LOMLOE?",
+      "opciones": [
+        "Decidir sobre la admisión del alumnado",
+        "Fijar los criterios referentes a la orientación, la tutoría, la evaluación y la recuperación de los alumnos",
+        "Proponer la revocación del director o directora del centro",
+        "Aprobar y evaluar el proyecto de gestión del centro"
+      ],
+      "correcta": 1,
+      "explicacion": "Las tres últimas son competencias del Consejo Escolar (art. 127); fijar criterios de orientación, tutoría, evaluación y recuperación corresponde al Claustro.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-004",
+      "tema": 1,
+      "tema_titulo": "Organización y estructura del centro",
+      "enunciado": "¿Por qué mayoría pueden los miembros del Consejo Escolar proponer la revocación del director o directora?",
+      "opciones": [
+        "Mayoría simple",
+        "Unanimidad de sus miembros",
+        "Mayoría absoluta",
+        "Mayoría de dos tercios"
+      ],
+      "correcta": 3,
+      "explicacion": "El art. 127 LOMLOE indica que el Consejo Escolar, previo acuerdo adoptado por mayoría de dos tercios, puede proponer la revocación del nombramiento del director.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-005",
+      "tema": 1,
+      "tema_titulo": "Organización y estructura del centro",
+      "enunciado": "Según el artículo 131 de la LOMLOE, ¿quién formula a la Administración educativa la propuesta de nombramiento y cese del jefe de estudios y del secretario?",
+      "opciones": [
+        "El Claustro de profesores, por votación entre sus miembros",
+        "El director o directora, previa comunicación al Claustro y al Consejo Escolar",
+        "El Consejo Escolar, por mayoría de dos tercios",
+        "La Inspección educativa de la zona"
+      ],
+      "correcta": 1,
+      "explicacion": "El director propone a los cargos de jefe de estudios y secretario de entre el profesorado del centro, previa comunicación a los dos órganos colegiados.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-006",
+      "tema": 1,
+      "tema_titulo": "Organización y estructura del centro",
+      "enunciado": "De acuerdo con el reparto constitucional de competencias educativas, ¿qué corresponde en exclusiva al Estado (art. 149.1.30.ª)?",
+      "opciones": [
+        "La adaptación de contenidos al contexto de cada territorio",
+        "La regulación de las condiciones básicas que garantizan la igualdad en el ejercicio de los derechos educativos y la expedición y homologación de títulos",
+        "La gestión de los centros y el desarrollo de su propio modelo lingüístico",
+        "La selección y el nombramiento de los directores de los centros públicos"
+      ],
+      "correcta": 1,
+      "explicacion": "El Estado regula las condiciones básicas y los títulos; las comunidades autónomas asumen la gestión y el desarrollo legislativo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-007",
+      "tema": 1,
+      "tema_titulo": "Organización y estructura del centro",
+      "enunciado": "Para acceder a un ciclo formativo de grado superior mediante curso específico o prueba de acceso, se requiere tener:",
+      "opciones": [
+        "17 años",
+        "18 años",
+        "16 años",
+        "19 años"
+      ],
+      "correcta": 3,
+      "explicacion": "El grado medio por curso o prueba exige 17 años; el grado superior por curso o prueba exige 19 años.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-008",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "Perrenoud (2001) planteaba que el docente debe:",
+      "opciones": [
+        "Centrarse exclusivamente en incorporar más herramientas tecnológicas",
+        "Adelantarse a las transformaciones que se producen en el alumnado y en la sociedad",
+        "Limitarse a transmitir contenidos con independencia del contexto",
+        "Delegar la gestión del aula en el departamento de orientación"
+      ],
+      "correcta": 1,
+      "explicacion": "El tema recoge su idea de anticipación a los cambios, aunque advierte de que los nuevos intereses del alumnado dificultan esa anticipación.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-009",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "¿Cuál de las siguientes es una función básica del profesorado recogida en la LOE modificada por la LOMLOE?",
+      "opciones": [
+        "La investigación, la innovación y la mejora continua de los procesos de enseñanza",
+        "La aprobación de la programación general anual",
+        "La selección del personal del centro",
+        "La elaboración del proyecto de gestión económica"
+      ],
+      "correcta": 0,
+      "explicacion": "Las funciones básicas incluyen planificar, evaluar, tutorizar, orientar, informar a las familias, coordinar, participar en la vida del centro e investigar e innovar.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-010",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "Laorden Gutiérrez y Pérez López (2002) sostienen que un profesor organizado, coherente y buen gestor del tiempo:",
+      "opciones": [
+        "Favorece en gran medida un proceso de aprendizaje más eficaz",
+        "Disminuye la importancia del clima del aula",
+        "Reduce la necesidad de evaluar al alumnado",
+        "Hace innecesaria la programación previa"
+      ],
+      "correcta": 0,
+      "explicacion": "El tema recalca que el alumno debe saber en cada sesión qué hará, qué necesita, qué aprenderá y de cuánto tiempo dispone.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-011",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "Según el informe de Caride Gómez (1993), ¿qué porcentaje de alumnos en jornada continua declara sentirse fatigado entre las 13:00 y las 14:00 h?",
+      "opciones": [
+        "El 72,1 %",
+        "El 27 %",
+        "El 12,5 %",
+        "El 47 %"
+      ],
+      "correcta": 3,
+      "explicacion": "El informe detectó mayor fatiga en la jornada continua: el 47 % en la última hora de la mañana.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-012",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "¿Qué función del docente consiste en suplir, en ocasiones, las carencias afectivas que el alumno pueda presentar en su entorno familiar?",
+      "opciones": [
+        "Figura de apoyo familiar",
+        "Resolución de problemas cognitivos",
+        "Mediador en situaciones de conflicto",
+        "Instructor y especialista en una materia"
+      ],
+      "correcta": 0,
+      "explicacion": "El tema distingue las funciones de instructor, educador, resolutor de problemas, figura de apoyo familiar y mediador.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-013",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "¿Cuál de los siguientes es un argumento que esgrimen los defensores de la jornada continua?",
+      "opciones": [
+        "Facilita la gestión familiar de padres con largas jornadas laborales",
+        "Reduce el riesgo de que los adolescentes pasen las tardes solos",
+        "Elimina la necesidad de servicio de comedor y de actividades extraescolares",
+        "El cansancio del alumnado es menor que en la jornada partida"
+      ],
+      "correcta": 3,
+      "explicacion": "Sus defensores aducen mayor rendimiento, menor cansancio, extensión de extraescolares sin perjuicio del comedor y mejora de la vida familiar.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-014",
+      "tema": 2,
+      "tema_titulo": "Funciones del profesor en el centro",
+      "enunciado": "Según el tema, ¿qué efecto previsible tiene sobre el profesorado de secundaria la presión de las evaluaciones de diagnóstico?",
+      "opciones": [
+        "Que abandone la evaluación continua de su alumnado",
+        "Que asuma funciones de orientación en exclusiva",
+        "Que priorice el trabajo colaborativo con las familias",
+        "Que vuelva a «refugiarse» en su materia y pierda de vista los objetivos educacionales de más amplio espectro"
+      ],
+      "correcta": 3,
+      "explicacion": "Se exigen resultados concretos en áreas específicas, lo que contradice la insistencia en que el profesor eduque más que instruya.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-015",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "¿Cuál es la secuencia de fases que se propone para elaborar el PEC?",
+      "opciones": [
+        "Motivación y sensibilización, planificación, diagnóstico, acuerdos, aprobación y difusión",
+        "Diagnóstico, aprobación, planificación, difusión y evaluación",
+        "Planificación, redacción, aprobación del Claustro, difusión y sanción",
+        "Sensibilización, acuerdos, difusión, diagnóstico y aprobación"
+      ],
+      "correcta": 0,
+      "explicacion": "El tema describe fases de motivación/justificación, planificación, diagnóstico del contexto, acuerdos, aprobación por el órgano colegiado y difusión.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-016",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "¿Qué novedad incorpora específicamente la LOMLOE (2020) respecto al contenido del PEC?",
+      "opciones": [
+        "La obligación de incluir un plan de convivencia",
+        "Las singularidades curriculares y los agrupamientos pedagógicos de los institutos",
+        "La inclusión de un plan de mejora del centro",
+        "Los compromisos educativos entre familias y centro"
+      ],
+      "correcta": 2,
+      "explicacion": "El plan de convivencia y los compromisos con las familias proceden de la LOE; las singularidades curriculares, de la LOMCE.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-017",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "¿Qué es la estructura mínima obligatoria (EMO) de Antúnez Marcos (1993)?",
+      "opciones": [
+        "El conjunto de relaciones informales y alianzas entre el profesorado",
+        "El organigrama formal: órganos unipersonales, colegiados y de coordinación pedagógica",
+        "El número mínimo de profesores que debe tener un centro",
+        "El conjunto de normas de convivencia que debe incluir el reglamento"
+      ],
+      "correcta": 1,
+      "explicacion": "La EMO es la estructura formal exigible por ley; frente a ella existe la estructura informal y la cultura escolar.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-018",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "Al diseñar la estructura organizativa de un centro, el proceso recomendado es:",
+      "opciones": [
+        "Copiar el organigrama de otro centro y asignar tareas después",
+        "Identificar primero las tareas y funciones indispensables y después determinar las unidades o equipos necesarios",
+        "Mantener el modelo de la Administración sin cambios",
+        "Crear primero comisiones y departamentos y luego asignarles funciones"
+      ],
+      "correcta": 1,
+      "explicacion": "El tema insiste en que el proceso debe ser inverso al habitual: primero tareas y funciones, después órganos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-019",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "¿A qué se denomina «celularismo» docente?",
+      "opciones": [
+        "A la docencia compartida entre dos profesores",
+        "A la coordinación por ciclos y departamentos",
+        "A la cultura de aislamiento en la que cada profesor trabaja a puerta cerrada en su materia o aula",
+        "A la organización del claustro en pequeñas comisiones de trabajo"
+      ],
+      "correcta": 2,
+      "explicacion": "El celularismo se supera con coordinación horizontal, cultura de puertas abiertas, peer coaching y codocencia.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-020",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "Una comunidad profesional de aprendizaje (CPA) se caracteriza por:",
+      "opciones": [
+        "Sustituir al Claustro en la aprobación del PEC",
+        "No ser un órgano formal del organigrama, sino una filosofía de funcionamiento basada en visión compartida, indagación colaborativa y desarrollo profesional situado",
+        "Ser un órgano colegiado de gobierno regulado por la LOMLOE",
+        "Estar formada exclusivamente por el equipo directivo"
+      ],
+      "correcta": 1,
+      "explicacion": "La CPA surge cuando la colaboración docente se alinea con las metas del PEC.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-021",
+      "tema": 3,
+      "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+      "enunciado": "Respecto a los objetivos generales del PEC, el tema afirma que deben:",
+      "opciones": [
+        "Formularse a corto plazo para poder cerrarse cada curso",
+        "Limitarse al currículo académico de cada etapa",
+        "Ser viables y evaluables, proyectarse a medio o largo plazo y evitar clichés como «educar alumnos felices»",
+        "Reproducir literalmente los artículos de las leyes educativas"
+      ],
+      "correcta": 2,
+      "explicacion": "Los objetivos reflejan señas de identidad y entorno, y se plantean a medio y largo plazo porque dependen del componente humano.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-022",
+      "tema": 4,
+      "tema_titulo": "Programas en la escuela",
+      "enunciado": "En el marco documental del centro, ¿en qué ámbito se incluyen el Reglamento de Régimen Interior y el Plan de Convivencia?",
+      "opciones": [
+        "Planificación educativa",
+        "Gestión de recursos",
+        "Organización y funcionamiento",
+        "Evaluación externa"
+      ],
+      "correcta": 2,
+      "explicacion": "La planificación educativa incluye PEC, concreción curricular, PAT, PAD y programación de aula; la gestión de recursos, los presupuestos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-023",
+      "tema": 4,
+      "tema_titulo": "Programas en la escuela",
+      "enunciado": "Según la LOMLOE, ¿cuál de las siguientes situaciones se incluye en el alumnado con necesidad específica de apoyo educativo (NEAE)?",
+      "opciones": [
+        "La situación de vulnerabilidad socioeducativa",
+        "La repetición de curso por absentismo voluntario",
+        "El cambio de centro por traslado familiar",
+        "El bajo rendimiento puntual en una evaluación"
+      ],
+      "correcta": 0,
+      "explicacion": "La NEAE incluye NEE, retraso madurativo, trastornos del lenguaje, de atención o aprendizaje, desconocimiento grave de la lengua, vulnerabilidad, altas capacidades e incorporación tardía.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-024",
+      "tema": 4,
+      "tema_titulo": "Programas en la escuela",
+      "enunciado": "¿Cuál es la primera fase del Plan de Mejora Continua?",
+      "opciones": [
+        "El seguimiento y evaluación con cuestionarios de satisfacción",
+        "El establecimiento de objetivos SMART",
+        "El diseño del plan de acción con responsables e indicadores",
+        "El análisis de la situación inicial mediante un diagnóstico riguroso"
+      ],
+      "correcta": 3,
+      "explicacion": "Las fases son: análisis de la situación inicial, establecimiento de objetivos, diseño del plan, desarrollo e implementación, seguimiento y evaluación.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-025",
+      "tema": 4,
+      "tema_titulo": "Programas en la escuela",
+      "enunciado": "Según el artículo 124 de la LOMLOE, las conductas que atenten contra la dignidad personal o tengan su origen en discriminación o acoso por razón de género, orientación sexual, origen racial, étnico, religioso o discapacidad:",
+      "opciones": [
+        "Se califican como faltas leves de carácter formativo",
+        "Se califican como falta muy grave y llevan asociada la expulsión temporal o definitiva del centro",
+        "Se resuelven siempre mediante mediación escolar",
+        "Quedan fuera del plan de convivencia y se tratan solo con las familias"
+      ],
+      "correcta": 1,
+      "explicacion": "Esas conductas son faltas muy graves; la mediación excluye el acoso grave y los delitos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-026",
+      "tema": 4,
+      "tema_titulo": "Programas en la escuela",
+      "enunciado": "Los miembros del equipo directivo y el profesorado son considerados autoridad pública, por lo que los hechos que constaten tienen:",
+      "opciones": [
+        "Presunción de veracidad «iuris et de iure»",
+        "Valor probatorio solo si lo ratifica el Consejo Escolar",
+        "Carácter meramente orientativo sin valor probatorio",
+        "Valor probatorio y presunción de veracidad «iuris tantum»"
+      ],
+      "correcta": 3,
+      "explicacion": "La presunción «iuris tantum» admite prueba en contrario.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-027",
+      "tema": 4,
+      "tema_titulo": "Programas en la escuela",
+      "enunciado": "¿Qué actuaciones corresponden a la prevención secundaria (selectiva) de la convivencia?",
+      "opciones": [
+        "La detección precoz de vulnerabilidad mediante sociogramas, alumnado ayudante, tutoría entre iguales y vigilancia en espacios no lectivos",
+        "La expulsión temporal del alumnado conflictivo",
+        "El clima escolar positivo y el aprendizaje cooperativo dirigido a todo el alumnado",
+        "La aplicación rigurosa de protocolos ante el conflicto ya manifestado"
+      ],
+      "correcta": 0,
+      "explicacion": "La prevención primaria es universal, la secundaria selectiva y la terciaria indicada (actuación ante el conflicto manifestado).",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-028",
+      "tema": 4,
+      "tema_titulo": "Programas en la escuela",
+      "enunciado": "Según el RD 732/1995, el Reglamento de Régimen Interior (RRI) de un centro público es aprobado por:",
+      "opciones": [
+        "El Consejo Escolar",
+        "El Claustro de profesores",
+        "La Inspección educativa",
+        "El director del centro en solitario"
+      ],
+      "correcta": 0,
+      "explicacion": "El RRI forma parte del proyecto educativo y contiene las normas de convivencia y de organización y participación.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-029",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "El modelo de las Esferas de Influencia Solapadas de Epstein (2011) plantea que:",
+      "opciones": [
+        "La escuela y la comunidad compiten por la influencia sobre el alumno",
+        "La familia debe delegar por completo la educación en la escuela",
+        "La escuela, la familia y la comunidad son contextos interconectados que influyen conjuntamente en el desarrollo del estudiante",
+        "La influencia del grupo de iguales sustituye a la de la familia en secundaria"
+      ],
+      "correcta": 2,
+      "explicacion": "El tutor actúa como agente articulador de ese solapamiento entre contextos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-030",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "¿Cuál de los siguientes es uno de los cinco pilares de la confianza escuela-familia de Tschannen-Moran (2014)?",
+      "opciones": [
+        "Autoridad",
+        "Flexibilidad",
+        "Benevolencia",
+        "Cercanía afectiva"
+      ],
+      "correcta": 2,
+      "explicacion": "Los pilares son benevolencia, honestidad, competencia profesional, fiabilidad y respeto.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-031",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "Según Hoover-Dempsey y Sandler (2005), la decisión de las familias de implicarse en la educación secundaria depende de:",
+      "opciones": [
+        "La obligatoriedad legal de asistir a las reuniones de tutoría",
+        "La construcción de su rol parental, su sentido de eficacia y las invitaciones explícitas del centro y del profesorado",
+        "El nivel de estudios y los ingresos familiares exclusivamente",
+        "La edad del alumno y el número de hermanos"
+      ],
+      "correcta": 1,
+      "explicacion": "El tutor debe dinamizar esos tres factores con convocatorias claras, empáticas y respetuosas con la diversidad.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-032",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "¿En qué momento se entrega a las familias un consejo orientador que incluye un informe del grado de logro de objetivos y competencias y una propuesta sobre la opción formativa más adecuada, que puede incluir un programa de diversificación curricular?",
+      "opciones": [
+        "Al finalizar el primer curso de ESO",
+        "Solo al terminar la FP básica",
+        "Al finalizar el segundo curso de ESO",
+        "Al finalizar el primer curso de Bachillerato"
+      ],
+      "correcta": 2,
+      "explicacion": "Además, al terminar la ESO se entrega un consejo orientador individualizado sobre opciones académicas, formativas o profesionales.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-033",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "En la observación del alumnado, el registro en el que se anotan y describen hechos significativos o comportamientos en determinadas situaciones se denomina:",
+      "opciones": [
+        "Registro anecdótico o de incidencias",
+        "Registro acumulativo o portafolio",
+        "Escala de estimación",
+        "Lista de control o check-list"
+      ],
+      "correcta": 0,
+      "explicacion": "La lista de control muestra componentes de una conducta; la escala valora su grado; el portafolio reúne documentación de la trayectoria.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-034",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "¿Qué titulación se requiere al profesor orientador responsable del departamento de orientación, según Loizaga Latorre (2005)?",
+      "opciones": [
+        "Psicología, pedagogía o psicopedagogía",
+        "Magisterio de educación especial o de audición y lenguaje",
+        "Cualquier licenciatura con experiencia docente",
+        "Trabajo social"
+      ],
+      "correcta": 0,
+      "explicacion": "Los profesores de apoyo a las NEE requieren magisterio de educación especial o de audición y lenguaje.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-035",
+      "tema": 5,
+      "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+      "enunciado": "¿Qué principio de la acción tutorial (González Benito, 2018) implica anticiparse a las dificultades minimizando factores de riesgo y potenciando factores de protección?",
+      "opciones": [
+        "Enfoque integral",
+        "Trabajo colaborativo y corresponsable",
+        "Carácter preventivo",
+        "Carácter continuo"
+      ],
+      "correcta": 2,
+      "explicacion": "El carácter preventivo evita que los problemas personales, sociales o académicos lleguen a consolidarse.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-036",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "¿Cómo se denomina el «Pigmalión negativo», en el que las bajas expectativas del profesor generan profecías de fracaso escolar?",
+      "opciones": [
+        "Efecto Halo",
+        "Efecto Hawthorne",
+        "Efecto Golem",
+        "Efecto Mateo"
+      ],
+      "correcta": 2,
+      "explicacion": "El efecto Pigmalión o profecía autocumplida (Rosenthal y Jacobson, 1968; Merton, 1948) tiene su versión negativa en el efecto Golem.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-037",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "Entre los factores mediadores del efecto Pigmalión (Harris y Rosenthal, 1985; Vaello, 2011), conceder más tiempo de espera y formular preguntas de orden superior corresponde a:",
+      "opciones": [
+        "La retroalimentación (feedback)",
+        "El insumo (input) de información",
+        "El clima socioemocional y la comunicación no verbal",
+        "La oportunidad de respuesta (output)"
+      ],
+      "correcta": 3,
+      "explicacion": "Los cuatro factores son clima socioemocional, input, output y feedback.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-038",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "En la regla 10-65-25 para una exposición docente, ¿a qué corresponde el 65 % del tiempo?",
+      "opciones": [
+        "Al cierre",
+        "Al desarrollo",
+        "A las preguntas del alumnado",
+        "A la introducción"
+      ],
+      "correcta": 1,
+      "explicacion": "La presentación se estructura en introducción (10 %), desarrollo (65 %) y cierre (25 %).",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-039",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "El modelo 3P de Biggs (2005) para comprender la interacción en el aula distingue:",
+      "opciones": [
+        "Presagio, proceso y producto",
+        "Proceso, participación y promoción",
+        "Presagio, programación y producto",
+        "Planificación, práctica y producto"
+      ],
+      "correcta": 0,
+      "explicacion": "Presagio: características previas; proceso: interacciones cotidianas; producto: resultados.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-040",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "¿A qué estilo educativo del profesorado (Trillo, 1994) corresponde el principio ético «o nos salvamos todos o no se salva ninguno»?",
+      "opciones": [
+        "Estilo práctico",
+        "Estilo técnico",
+        "Estilo transmisor",
+        "Estilo crítico"
+      ],
+      "correcta": 3,
+      "explicacion": "El estilo crítico defiende la equidad absoluta y la transformación estructural del sistema; el técnico se centra en el libro de texto y la jerarquía.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-041",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "La estrategia de demostración se fundamenta en el aprendizaje observacional de:",
+      "opciones": [
+        "Bandura",
+        "Skinner",
+        "Vygotsky",
+        "Ausubel"
+      ],
+      "correcta": 0,
+      "explicacion": "Bandura subraya la importancia de memorizar la ejecución observada para que se produzca el aprendizaje observacional.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-042",
+      "tema": 6,
+      "tema_titulo": "Didáctica y estrategias en el aula",
+      "enunciado": "En la clase invertida (flipped classroom), el papel del docente evoluciona de transmisor de información a:",
+      "opciones": [
+        "Supervisor de estudio autónomo sin intervención en el aula",
+        "Guía, facilitador y proveedor de retroalimentación",
+        "Expositor principal de la teoría durante la sesión",
+        "Evaluador exclusivo de los materiales previos"
+      ],
+      "correcta": 1,
+      "explicacion": "La teoría se estudia fuera del aula y el tiempo presencial se dedica a resolver dudas, casos y proyectos colaborativos.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-043",
+      "tema": 7,
+      "tema_titulo": "De la educación en valores a la convivencia en el centro",
+      "enunciado": "Según la clasificación de Quintana Cabanas (1992), la veracidad, la templanza, la responsabilidad y la autodisciplina son valores:",
+      "opciones": [
+        "Sociales",
+        "Personales",
+        "Trascendentes",
+        "Morales"
+      ],
+      "correcta": 3,
+      "explicacion": "Los valores personales incluyen la felicidad; los sociales, el hábito de trabajo, la amistad y el espíritu de familia.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-044",
+      "tema": 7,
+      "tema_titulo": "De la educación en valores a la convivencia en el centro",
+      "enunciado": "En los años setenta, Estados Unidos adoptó como respuesta a la crisis de valores la teoría de:",
+      "opciones": [
+        "Los temas transversales de la LOGSE",
+        "La educación para la convivencia de la Transición",
+        "La clarificación de valores de Raths",
+        "La nueva ética global de Pérez de Cuéllar"
+      ],
+      "correcta": 2,
+      "explicacion": "Raths propuso un enfoque interdisciplinar y no impositivo.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-045",
+      "tema": 7,
+      "tema_titulo": "De la educación en valores a la convivencia en el centro",
+      "enunciado": "¿Qué ley introdujo en España los contenidos actitudinales y los temas transversales (educación moral, cívica, ambiental, sexual)?",
+      "opciones": [
+        "La LOGSE (Ley Orgánica 1/1990)",
+        "La LOE (Ley Orgánica 2/2006)",
+        "La LOMCE (Ley Orgánica 8/2013)",
+        "La LOMLOE (Ley Orgánica 3/2020)"
+      ],
+      "correcta": 0,
+      "explicacion": "La propuesta operativa llegó con la LOGSE tras la creación de la «Educación para la Convivencia».",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-046",
+      "tema": 7,
+      "tema_titulo": "De la educación en valores a la convivencia en el centro",
+      "enunciado": "Un desacuerdo en el seno de un grupo pequeño que compromete su capacidad de funcionar se clasifica como conflicto:",
+      "opciones": [
+        "Interpersonal",
+        "Intergrupal",
+        "Intragrupal",
+        "Intrapersonal"
+      ],
+      "correcta": 2,
+      "explicacion": "Intergrupal es el conflicto entre colectivos grandes; interpersonal, entre dos o más personas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-047",
+      "tema": 7,
+      "tema_titulo": "De la educación en valores a la convivencia en el centro",
+      "enunciado": "Según Díaz Aguado (2006), una característica que incrementa la gravedad del acoso escolar respecto a otras conductas violentas es que:",
+      "opciones": [
+        "Es siempre un acontecimiento aislado entre dos alumnos",
+        "Solo afecta al agresor y a la víctima sin intervención del grupo",
+        "Se produce entre iguales con equilibrio de fuerzas",
+        "Se repite y prolonga en el tiempo, y se mantiene por el desconocimiento o la pasividad de quienes rodean a los agresores"
+      ],
+      "correcta": 3,
+      "explicacion": "El acoso implica conductas diversas, es provocado por un individuo apoyado en un grupo contra una víctima indefensa.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-048",
+      "tema": 7,
+      "tema_titulo": "De la educación en valores a la convivencia en el centro",
+      "enunciado": "En el protocolo de acoso escolar de la Comunidad de Madrid, tras abrirse el protocolo, el director designa a un único docente que dispone de un plazo máximo de:",
+      "opciones": [
+        "Un mes para elaborar el plan de intervención",
+        "Cinco días naturales para cerrar el caso",
+        "Tres días lectivos para informar a las familias",
+        "Quince días lectivos para obtener la información necesaria"
+      ],
+      "correcta": 3,
+      "explicacion": "También se comunica al Servicio de Inspección Educativa y a la Unidad de Convivencia y Contra el Acoso Escolar.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-049",
+      "tema": 7,
+      "tema_titulo": "De la educación en valores a la convivencia en el centro",
+      "enunciado": "El Plan Director para la convivencia y mejora de la seguridad en los centros educativos se coordina en el centro, a petición de este, con la figura del:",
+      "opciones": [
+        "Presidente del AMPA",
+        "Jefe de estudios adjunto",
+        "Coordinador de bienestar y protección",
+        "Inspector de zona"
+      ],
+      "correcta": 2,
+      "explicacion": "El plan, del Ministerio del Interior, refuerza la colaboración con las Fuerzas y Cuerpos de Seguridad del Estado (LO 8/2021).",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-050",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "¿A quién se debe la clasificación de las funciones de la evaluación en sumativa y formativa?",
+      "opciones": [
+        "Stufflebeam (1971)",
+        "Bloom (1971)",
+        "Scriven (1967)",
+        "Tyler (1950)"
+      ],
+      "correcta": 2,
+      "explicacion": "La sumativa emite un juicio final sobre procesos concluidos; la formativa supervisa el proceso para mejorarlo de forma inmediata.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-051",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "La evaluación ipsativa es aquella que:",
+      "opciones": [
+        "Compara al estudiante con el promedio de un grupo de referencia",
+        "Compara el rendimiento actual del estudiante con sus propios resultados previos",
+        "Mide el cumplimiento de las competencias fijadas en la programación",
+        "La realiza una entidad ajena al centro"
+      ],
+      "correcta": 1,
+      "explicacion": "La referenciada en la norma compara con un grupo (p. ej. PISA); la basada en objetivos mide el logro de lo programado.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-052",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "En el modelo de retroalimentación, el feed forward responde a la pregunta:",
+      "opciones": [
+        "¿Qué calificación he obtenido?",
+        "¿Cómo lo estoy haciendo?",
+        "¿Cuál es el siguiente paso?",
+        "¿Hacia dónde voy?"
+      ],
+      "correcta": 2,
+      "explicacion": "Feed up: objetivos y criterios; feedback: distancia entre desempeño y meta; feed forward: pautas concretas de mejora.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-053",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "Según la matriz de calidad del feedback, un comentario centrado en la persona («Eres muy descuidado»):",
+      "opciones": [
+        "Es útil en pruebas objetivas",
+        "Tiene un impacto nocivo o bajo y debe evitarse porque no informa sobre cómo mejorar la tarea",
+        "Es el más eficaz para desarrollar la autonomía",
+        "Es recomendable en la práctica diaria"
+      ],
+      "correcta": 1,
+      "explicacion": "El feedback centrado en el proceso o la autorregulación tiene mayor impacto.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-054",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "¿Cuál de las siguientes afirmaciones describe la calificación frente a la evaluación educativa?",
+      "opciones": [
+        "Es un acto puntual y terminal que traduce el logro a una escala numérica o nominal con fines de acreditación e información",
+        "Se basa en rúbricas, portafolios y diarios de aprendizaje",
+        "Tiene como agentes al docente, al alumnado y a sus compañeros",
+        "Es un proceso continuo y cualitativo orientado a diagnosticar y reorientar"
+      ],
+      "correcta": 0,
+      "explicacion": "La evaluación es un proceso continuo y formativo; la calificación es su traducción administrativa.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-055",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "¿Cuáles son los tres pilares metodológicos de la evaluación competencial?",
+      "opciones": [
+        "Autenticidad de las tareas, diversificación de medios e instrumentos y criterios públicos y transparentes",
+        "Memorización de contenidos, pruebas objetivas y calificación numérica",
+        "Heteroevaluación, examen final y recuperación",
+        "Autoevaluación, coevaluación y evaluación externa"
+      ],
+      "correcta": 0,
+      "explicacion": "La evaluación competencial verifica la movilización de conocimientos, destrezas y actitudes en situaciones contextualizadas.",
+      "origen": "Banco generado"
+    },
+    {
+      "id": "PCE-056",
+      "tema": 8,
+      "tema_titulo": "Evaluación educativa",
+      "enunciado": "¿Cuál de los siguientes es un indicador clave de la calidad educativa?",
+      "opciones": [
+        "El tamaño de las instalaciones deportivas",
+        "El número de proyectos aprobados por el Claustro",
+        "La antigüedad media del profesorado",
+        "El clima escolar y la convivencia"
+      ],
+      "correcta": 3,
+      "explicacion": "Los seis indicadores son rendimiento, competencia docente, infraestructura y recursos, clima y convivencia, equidad e inclusión e implicación de la comunidad.",
+      "origen": "Banco generado"
+    }
+  ]
+}
