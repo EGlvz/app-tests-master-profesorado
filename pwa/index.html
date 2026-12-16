@@ -274,6 +274,31 @@ main{padding:clamp(16px,2.4vw,30px) 0 60px}
 .ritem .a.y b{color:var(--red)}.ritem .a.k b{color:var(--green)}.ritem .a.n b{color:var(--steel)}
 .ritem .x{margin:8px 0 0;font-size:15px;color:var(--steel-lt)}
 
+/* verdict: status row + lamp gauge + cheer */
+.vrd{margin:18px 0 4px;padding:14px 0 2px;border-top:1px solid var(--rule)}
+.vrd .fl{--cw:clamp(17px,2.1vw,26px);--cg:3px;--fw:800}
+.vrd.pass .fl{--fc:var(--green)}.vrd.sob .fl{--fc:var(--amber)}.vrd.fail .fl{--fc:var(--red)}
+.lamps{position:relative;display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;margin:14px 0 0;max-width:30em}
+.lamps i{height:9px;border-radius:1.5px;background:#17181b;box-shadow:inset 0 1px 1px rgba(0,0,0,.8),0 1px 0 rgba(255,255,255,.03);transition:background-color .18s ease-out,box-shadow .18s ease-out}
+.lamps i.on{background:var(--lc)}
+.lamps i.on.glow{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 1px 6px -1px var(--lc)}
+.vrd.pass .lamps{--lc:var(--green)}.vrd.sob .lamps{--lc:var(--amber)}.vrd.fail .lamps{--lc:var(--red)}
+.lamps i.gap{box-shadow:inset 0 0 0 1px rgba(255,176,0,.45)}
+.lamps i.gap.pulse{animation:gap .9s cubic-bezier(.16,1,.3,1) both}
+@keyframes gap{0%{background:#17181b}35%{background:var(--amber-dim);box-shadow:inset 0 0 0 1px var(--amber)}100%{background:#17181b}}
+.lamps i.wave{animation:wave .5s cubic-bezier(.16,1,.3,1)}
+@keyframes wave{0%{filter:none}40%{filter:brightness(1.7) saturate(1.2)}100%{filter:none}}
+.lamps .five{position:absolute;left:calc(50% - 1.5px);top:-5px;bottom:-5px;width:1px;background:var(--steel-lt)}
+.lamps .five b{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:2px;font:600 11px/1 var(--text);color:var(--steel-lt)}
+.cheer{margin:24px 0 0;font:500 clamp(19px,1.6vw,22px)/1.35 var(--text);color:var(--white);text-wrap:balance;max-width:28em}
+.cheer.in{animation:cheer .55s cubic-bezier(.16,1,.3,1) both}
+@keyframes cheer{from{clip-path:inset(0 100% 0 0);opacity:.3}to{clip-path:inset(0 0 0 0);opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  .lamps i.wave,.lamps i.gap.pulse{animation:none}
+  .cheer.in{animation:fadein .3s ease-out both}
+  @keyframes fadein{from{opacity:0}to{opacity:1}}
+}
+
 /* dialog */
 dialog{border:1px solid #3c4046;border-radius:4px;background:var(--flap);color:var(--ink);padding:22px;max-width:min(440px,calc(100vw - 32px));box-shadow:0 20px 50px rgba(0,0,0,.6)}
 dialog::backdrop{background:rgba(0,0,0,.6)}
@@ -581,7 +606,43 @@ async function finish(force){
   const asigs=[...new Set(r.items.map(it=>BY.id[it.id].a))];
   const h={id:r.id,ts:Date.now(),key:histKey(asigs),label:`${N} preg. · ${r.cfg.modo==='momento'?'al momento':'al final'}${r.cfg.penal?' · restan':''}${r.repaso?' · repaso de fallos':''}`,
     total:N,ok,ko,blank:N-ok-ko,nota:Math.round(nota*100)/100,dur:Math.round(r.el),cfg:r.cfg,items:r.items.map(it=>it.id),ans:r.items.map((_,k)=>r.ans[k]??null)};
-  pushHist(h);S.result=h;S.run=null;S.view='result';S.rfilter=h.ko||h.blank?'fallos':'todas';save();render();window.scrollTo(0,0);
+  pushHist(h);S.result=h;S.fresh=h.id;S.run=null;S.view='result';S.rfilter=h.ko||h.blank?'fallos':'todas';save();render();window.scrollTo(0,0);
+}
+
+
+/* ---------- verdict ---------- */
+const CHEER={
+  sob:['Sobresaliente. Este tema ya es tuyo.','Brillante. Así se llega al examen.','Enhorabuena: esto ya lo dominas.','Hoy te has ganado el descanso.','Nota de las que dan gusto. Sigue así.'],
+  pass:['Lo que has estudiado se nota.','Bien hecho, un test más superado.','Vas por buen camino. Sigue a este ritmo.','Superado. Repasa los fallos y la próxima sube.','Ese esfuerzo ya está dando fruto.','Superado con todas las de la ley.'],
+  fail:['Hoy no ha salido, pero ya sabes qué repasar.','Cada fallo de hoy es un acierto el día del examen.','Te faltan {f} puntos, y están en los fallos de abajo.','Respira, repasa los fallos y vuelve a intentarlo.','Nadie aprende sin equivocarse. A por otro intento.','Un tropiezo no es el examen. Sigue practicando.','Lo más difícil ya lo has hecho: sentarte a practicar.']
+};
+function verdict(h){
+  const n=h.nota,k=n>=9?'sob':n>=5?'pass':'fail';
+  const word=n>=9?'SOBRESALIENTE':n>=7?'NOTABLE':n>=5?'APROBADO':'SUSPENSO';
+  let x=0;for(const ch of String(h.id))x=(x*31+ch.charCodeAt(0))>>>0;
+  const list=CHEER[k];const text=list[x%list.length].replace('{f}',fmtNota(Math.max(.1,5-n)));
+  return {k,word,text,lit:Math.max(0,Math.min(20,Math.round(n*2)))};
+}
+function statHTML(h){
+  const v=verdict(h);
+  const lamps=Array.from({length:20},(_,i)=>`<i class="${i<v.lit?'on glow':''}${v.k==='fail'&&i>=v.lit&&i<10?' gap':''}"></i>`).join('');
+  return `<div class="vrd ${v.k}" id="stat" role="status"><span class="sr">${esc(v.word.charAt(0)+v.word.slice(1).toLowerCase())}. </span><span class="fl" id="statfl" aria-hidden="true">${flap(v.word)}</span>
+    <div class="lamps" aria-hidden="true">${lamps}<span class="five"><b>5</b></span></div>
+    <p class="cheer" id="cheer">${esc(v.text)}</p></div>`;
+}
+function playVerdict(h){
+  const st=$('#stat');if(!st)return;const v=verdict(h);
+  const ls=[...st.querySelectorAll('.lamps i')],ch=$('#cheer'),fl=$('#statfl');
+  const at=(ms,f)=>setTimeout(f,ms);
+  if(RM.matches){ch.classList.add('in');return}
+  ls.forEach(l=>l.classList.remove('on','glow'));ch.style.opacity='0';
+  fl.innerHTML=flap(' '.repeat(v.word.length));
+  at(480,()=>flipTo(fl,v.word));
+  ls.slice(0,v.lit).forEach((l,i)=>at(620+i*42,()=>l.classList.add('on','glow')));
+  const end=620+v.lit*42;
+  if(v.k==='fail')ls.forEach((l,i)=>{if(l.classList.contains('gap'))at(end+120+(i-v.lit)*45,()=>l.classList.add('pulse'))});
+  else ls.slice(0,v.lit).forEach((l,i)=>at(end+140+i*22,()=>l.classList.add('wave')));
+  at(Math.max(1250,end+200),()=>{ch.style.opacity='';ch.classList.add('in')});
 }
 
 /* ---------- results ---------- */
@@ -605,6 +666,7 @@ function renderResult(){
       <section class="board">
         <div class="bh"><h2>Resultado</h2><span class="meta">${fmtDate(h.ts)} · ${fmtT(h.dur)}</span></div>
         <div class="sc"><div class="note"><div class="lbl">Nota</div><span class="fl" id="notafl">${flap(fmtNota(h.nota).padStart(4,' '))}</span></div><div><div class="lbl">Aciertos</div><span class="fl" id="okfl">${flap(pad(h.ok,2)+'/'+pad(h.total,2))}</span></div></div>
+        ${statHTML(h)}
         <p class="verdict">${h.ok} acierto${h.ok===1?'':'s'}, ${h.ko} fallo${h.ko===1?'':'s'}${h.blank?' y '+h.blank+' en blanco':''}.<br><span>${weakest&&weakest[1].ok<weakest[1].t?'Donde más fallas: '+esc(weakest[0])+' ('+esc(weakest[1].title)+').':'Sin fallos repetidos en ningún tema.'}${h.cfg?.penal?' Los fallos restan.':''}</span></p>
         <div class="sub">Por procedencia</div>
         <div class="mix" style="margin:0">${org.test.t?bar('De los tests',org.test):''}${org.inv.t?bar('Inventadas',org.inv):''}</div>
@@ -632,7 +694,7 @@ function render(){
   $('#navnew').setAttribute('aria-current',S.view==='config');
   $('#navhist').setAttribute('aria-current',S.view==='hist');
   if(S.view!==lastView&&S.view==='result'){const a=$('#notafl'),b=$('#okfl');if(a){const v=a.textContent;a.innerHTML=flap('    '.slice(0,[...v].length/1));}
-    setTimeout(()=>{flipTo($('#notafl'),fmtNota(S.result.nota).padStart(4,' '));flipTo($('#okfl'),pad(S.result.ok,2)+'/'+pad(S.result.total,2))},60)}
+    setTimeout(()=>{flipTo($('#notafl'),fmtNota(S.result.nota).padStart(4,' '));flipTo($('#okfl'),pad(S.result.ok,2)+'/'+pad(S.result.total,2))},60);if(S.fresh===S.result.id){S.fresh=null;playVerdict(S.result)}}
   lastView=S.view;
 }
 function rerenderConfig(prevN){render();const el=$('#bign');if(el&&prevN!=null){const now=el.textContent;el.innerHTML=flap(prevN);flipTo(el,now)}}
