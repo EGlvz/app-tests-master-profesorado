@@ -1,7 +1,7 @@
 {
  "asignatura": "EESF",
  "nombre": "Educación y entorno social y familiar",
- "version": 1,
+ "version": 2,
  "preguntas": [
   {
    "id": "EESF-X001",
@@ -776,6 +776,646 @@
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real"
+  },
+  {
+   "id": "EESF-X051",
+   "tema": 1,
+   "enunciado": "En la Atenas clásica, la formación incluía gramática, música y gimnasia. ¿Qué finalidad expresa mejor el sentido de la paideia ateniense?",
+   "opciones": [
+    "Especializar al alumnado en los oficios que exigía la administración de la polis.",
+    "Preparar al ciudadano para la guerra como finalidad prioritaria de la enseñanza.",
+    "Concentrar la formación cívica en la lectura e interpretación de textos jurídicos.",
+    "Formar integralmente al ciudadano para participar en la vida pública y cultural."
+   ],
+   "correcta": 3,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "La paideia ateniense formaba ciudadanos capaces de contribuir a la vida pública y cultural, no solo transmitía conocimientos."
+  },
+  {
+   "id": "EESF-X052",
+   "tema": 3,
+   "enunciado": "En un centro se aplica una norma escrita de asistencia y se establecen consecuencias por incumplirla. ¿Qué pilar de la institución educativa, según Scott, predomina en este caso?",
+   "opciones": [
+    "El regulativo, porque la conducta se ordena mediante reglas y sanciones.",
+    "El normativo, porque la conducta se ajusta a un deber moral compartido.",
+    "El cognitivo, porque la conducta se apoya en una creencia dada por supuesta.",
+    "El cultural, porque la conducta reproduce una tradición transmitida entre generaciones."
+   ],
+   "correcta": 0,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "El pilar regulativo es el entramado de leyes, normas y sanciones. El temario pone justo el ejemplo de la obligación de asistir a clase."
+  },
+  {
+   "id": "EESF-X053",
+   "tema": 2,
+   "enunciado": "Una tutora y la familia de un alumno acuerdan pautas comunes de trabajo entre el hogar y la escuela. ¿En qué nivel del modelo de Bronfenbrenner se sitúa esa relación?",
+   "opciones": [
+    "En el microsistema, porque describe una interacción dentro de un único entorno inmediato.",
+    "En el mesosistema, porque conecta dos entornos de participación directa.",
+    "En el exosistema, porque conecta ámbitos ajenos a la vida cotidiana del alumno.",
+    "En el macrosistema, porque expresa los valores generales de la sociedad."
+   ],
+   "correcta": 1,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "El mesosistema recoge las interrelaciones entre microsistemas, por ejemplo entre familia y escuela."
+  },
+  {
+   "id": "EESF-X054",
+   "tema": 4,
+   "enunciado": "Varios adolescentes adoptan expresiones y modelos de éxito presentes en las series que ven por ocio. ¿Por qué ejemplifica esto la idea de «escuela paralela»?",
+   "opciones": [
+    "Porque los medios transmiten referencias culturales mediante aprendizajes informales.",
+    "Porque el consumo audiovisual convierte las series en actividades de educación no formal planificadas.",
+    "Porque los mensajes audiovisuales influyen sobre todo cuando se trabajan en una asignatura.",
+    "Porque los contenidos mediáticos producen los aprendizajes previstos en el currículo escolar."
+   ],
+   "correcta": 0,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "La escuela paralela es el conjunto de vías por las que, al margen de la escuela, llegan al alumnado informaciones y cierta formación cultural. Es educación informal."
+  },
+  {
+   "id": "EESF-X055",
+   "tema": 3,
+   "enunciado": "Una asociación ofrece un taller voluntario de fotografía con objetivos y sesiones planificadas, fuera de las enseñanzas regladas. ¿Qué modalidad educativa representa?",
+   "opciones": [
+    "Socialización espontánea entre iguales.",
+    "Educación formal.",
+    "Educación informal.",
+    "Educación no formal."
+   ],
+   "correcta": 3,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "Lo no formal funciona al margen del sistema oficial, pero de manera organizada y con fines educativos concretos, como los talleres."
+  },
+  {
+   "id": "EESF-X056",
+   "tema": 1,
+   "enunciado": "Un grupo aprende a resolver conflictos escuchando perspectivas distintas y cooperando en torno a objetivos comunes. ¿Qué pilar del aprendizaje se trabaja más directamente?",
+   "opciones": [
+    "Aprender a conocer.",
+    "Aprender a vivir juntos.",
+    "Aprender a hacer.",
+    "Aprender a ser."
+   ],
+   "correcta": 1,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Aprender a vivir juntos fomenta la comprensión, la tolerancia, el respeto y la cooperación (Informe Delors)."
+  },
+  {
+   "id": "EESF-X057",
+   "tema": 4,
+   "enunciado": "En el siglo XIX, un periódico daba prioridad a unos acontecimientos y relegaba otros. ¿Qué muestra esta práctica sobre su función socializadora?",
+   "opciones": [
+    "Que la prensa transmitía valores mediante los editoriales sin intervenir en la selección de noticias.",
+    "Que el público establecía sus prioridades informativas con independencia de la cobertura.",
+    "Que la selección y jerarquización de noticias orientaban la atención pública.",
+    "Que la influencia del periódico dependía principalmente de sus anuncios comerciales."
+   ],
+   "correcta": 2,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "Los periódicos seleccionaban y jerarquizaban las noticias, y así decidían qué merecía la atención pública y fijaban las prioridades colectivas."
+  },
+  {
+   "id": "EESF-X058",
+   "tema": 2,
+   "enunciado": "Durante las comidas, una niña aprende a esperar su turno al observar cómo conversa su familia. ¿Qué tipo de socialización se produce principalmente?",
+   "opciones": [
+    "Secundaria, porque la regla de conversación también se aplica fuera de casa.",
+    "Formal, porque el aprendizaje de normas sociales implica siempre objetivos explícitos.",
+    "Informal, porque la pauta se incorpora en una interacción cotidiana sin enseñanza planificada.",
+    "Formal, porque la repetición de una conducta convierte la rutina en un proceso estructurado."
+   ],
+   "correcta": 2,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "Los procesos informales son espontáneos y no planificados. El temario cita las comidas compartidas como ejemplo de ritual familiar."
+  },
+  {
+   "id": "EESF-X059",
+   "tema": 1,
+   "enunciado": "En la enseñanza medieval, ¿cuál de estas agrupaciones corresponde al trivium?",
+   "opciones": [
+    "Gramática, dialéctica y retórica.",
+    "Dialéctica, aritmética y astronomía.",
+    "Aritmética, geometría y música.",
+    "Gramática, astronomía y geometría."
+   ],
+   "correcta": 0,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Trivium: gramática, dialéctica y retórica. Quadrivium: aritmética, geometría, astronomía y música."
+  },
+  {
+   "id": "EESF-X060",
+   "tema": 4,
+   "enunciado": "Dos estudiantes usan la misma red social, pero cada uno recibe contenidos que refuerzan sus preferencias previas. ¿Qué riesgo señala la unidad sobre la personalización algorítmica?",
+   "opciones": [
+    "Las recomendaciones amplían necesariamente la diversidad de opiniones al incorporar más contenidos.",
+    "La adaptación del contenido a cada perfil reduce por sí misma la influencia de las opiniones afines.",
+    "La exposición reiterada a perspectivas afines puede reforzar sesgos y reducir la diversidad informativa.",
+    "La personalización hace que ambos estudiantes reciban un repertorio informativo común."
+   ],
+   "correcta": 2,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "Las burbujas algorítmicas filtran la información, confirman sesgos y ponen en riesgo la pluralidad informativa."
+  },
+  {
+   "id": "EESF-X061",
+   "tema": 2,
+   "enunciado": "Los miembros de una familia viven en países distintos y mantienen a distancia los vínculos afectivos y las responsabilidades de cuidado. ¿Qué rasgo permite clasificarla como transnacional?",
+   "opciones": [
+    "La incorporación de hijos de relaciones anteriores a un nuevo hogar.",
+    "La alternancia de la residencia de los menores entre dos hogares.",
+    "La convivencia de varias generaciones bajo un mismo techo.",
+    "La continuidad de la vida familiar y de los cuidados a través de fronteras."
+   ],
+   "correcta": 3,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "En la familia transnacional los miembros residen en países distintos y mantienen a distancia vínculos económicos, afectivos y de cuidado."
+  },
+  {
+   "id": "EESF-X062",
+   "tema": 3,
+   "enunciado": "¿Qué rasgo del modelo educativo estadounidense destaca la unidad al compararlo con los modelos surcoreano y finlandés?",
+   "opciones": [
+    "La autonomía de los estados y distritos escolares en un sistema descentralizado.",
+    "La dirección centralizada del sistema para reforzar la cohesión nacional mediante la disciplina.",
+    "La equidad apoyada en servicios comunes y una elevada confianza en el profesorado.",
+    "La organización de la enseñanza alrededor de un currículo uniforme para todos los distritos."
+   ],
+   "correcta": 0,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "En Estados Unidos cada estado y distrito escolar tiene autonomía sobre currículos y políticas. La centralización es propia de Corea del Sur, y la equidad y la confianza en el profesorado, de Finlandia."
+  },
+  {
+   "id": "EESF-X063",
+   "tema": 4,
+   "enunciado": "Una adolescente siente que un creador de contenido es como un amigo, aunque este desconoce quién es ella. ¿Qué caracteriza ese vínculo?",
+   "opciones": [
+    "La amistad se ha consolidado mediante un conocimiento mutuo.",
+    "La cercanía emocional percibida es unidireccional.",
+    "La identificación nace de la pertenencia a un grupo presencial de iguales.",
+    "El vínculo se basa en la colaboración habitual para producir contenidos."
+   ],
+   "correcta": 1,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "Es una relación parasocial: un vínculo emocional unidireccional con alguien que desconoce la existencia de quien le sigue."
+  },
+  {
+   "id": "EESF-X064",
+   "tema": 1,
+   "enunciado": "Un programa prepara al alumnado para manejar nuevas herramientas de su sector y adaptarse a cambios en los procesos productivos. ¿Qué función de la educación destaca en ese propósito?",
+   "opciones": [
+    "La socializadora.",
+    "La económica.",
+    "La política.",
+    "La cultural."
+   ],
+   "correcta": 1,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "La función económica prepara para el mercado laboral y para adaptarse a los avances tecnológicos y a los cambios en los sistemas productivos."
+  },
+  {
+   "id": "EESF-X065",
+   "tema": 3,
+   "enunciado": "¿Qué respuesta educativa se ajusta mejor a las demandas de la sociedad del conocimiento que plantea la unidad?",
+   "opciones": [
+    "Ampliar el acceso a dispositivos y reservar la evaluación de fuentes al profesorado.",
+    "Enseñar a localizar, contrastar y utilizar información, y a construir conocimiento en colaboración.",
+    "Concentrar la competencia digital en la rapidez de manejo de aplicaciones.",
+    "Priorizar la memorización de información para reducir el trabajo con fuentes diversas."
+   ],
+   "correcta": 1,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "La escuela debe enseñar a seleccionar información relevante, analizar y contrastar las fuentes y trabajar de forma colaborativa."
+  },
+  {
+   "id": "EESF-X066",
+   "tema": 2,
+   "enunciado": "Dos estudiantes muestran una motivación similar, pero uno dispone en casa de libros y recursos para recibir apoyo académico. ¿Cómo interpreta la unidad esa diferencia?",
+   "opciones": [
+    "El acceso al mismo centro compensa por sí solo las diferencias de recursos familiares.",
+    "La diferencia muestra que la motivación del estudiante depende del tipo de familia en el que vive.",
+    "La disponibilidad de apoyo familiar determina el rendimiento con independencia del contexto escolar.",
+    "La distribución desigual de recursos culturales y económicos puede generar oportunidades educativas distintas."
+   ],
+   "correcta": 3,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "El origen familiar condiciona el acceso a recursos educativos, culturales y económicos. Las familias con más capital pueden ofrecer más apoyo académico."
+  },
+  {
+   "id": "EESF-X067",
+   "tema": 1,
+   "enunciado": "Si se quiere conciliar educare y educere en la práctica docente, ¿qué decisión resulta más coherente?",
+   "opciones": [
+    "Aumentar la transmisión de contenidos y reservar la iniciativa del alumnado para actividades extracurriculares.",
+    "Separar la enseñanza de contenidos del desarrollo personal y evaluar ambos como procesos independientes.",
+    "Aportar orientación y conocimientos, y crear oportunidades para desarrollar las capacidades del alumnado.",
+    "Organizar el aprendizaje autónomo prescindiendo de la orientación y la instrucción del profesorado."
+   ],
+   "correcta": 2,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Educare aporta la transmisión de saberes y la guía. Educere, el desarrollo de las capacidades y la autonomía. En la práctica actual se complementan."
+  },
+  {
+   "id": "EESF-X068",
+   "tema": 2,
+   "enunciado": "Un centro quiere convertir las reuniones esporádicas con las familias en un modelo de corresponsabilidad educativa. ¿Qué medida encaja mejor con ese propósito?",
+   "opciones": [
+    "Establecer un diálogo regular, acordar objetivos y coordinar las actuaciones.",
+    "Aumentar los avisos unidireccionales sobre resultados y asistencia.",
+    "Pedir a las familias que apliquen en casa las pautas fijadas exclusivamente por el centro.",
+    "Concentrar la comunicación con las familias en los momentos de evaluación final."
+   ],
+   "correcta": 0,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "La corresponsabilidad no se limita a acudir a reuniones: pide un diálogo permanente, objetivos compartidos y estrategias coordinadas."
+  },
+  {
+   "id": "EESF-X069",
+   "tema": 4,
+   "enunciado": "¿Qué actividad responde mejor al reto de la desinformación que plantea la unidad?",
+   "opciones": [
+    "Priorizar que el alumnado identifique el formato de la publicación y reproduzca su mensaje central.",
+    "Comprobar el número de veces que se ha compartido y usar ese dato como criterio de fiabilidad.",
+    "Rastrear el origen de una noticia, contrastarla y revisar cómo los sesgos propios influyen en su aceptación.",
+    "Examinar si perfiles afines coinciden con la noticia y tomar el acuerdo como verificación."
+   ],
+   "correcta": 2,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "No basta con enseñar a verificar fuentes: el alumnado debe reconocer también sus propios sesgos cognitivos."
+  },
+  {
+   "id": "EESF-X070",
+   "tema": 3,
+   "enunciado": "¿Qué combinación caracteriza al modelo finlandés según la comparación presentada en la unidad?",
+   "opciones": [
+    "Autonomía de los distritos con diferencias de recursos según su capacidad económica.",
+    "Equidad basada en la competencia entre centros y en controles externos frecuentes.",
+    "Selección temprana y refuerzo de la competitividad mediante preparación extraescolar.",
+    "Equidad, confianza en el profesorado y apoyos ajustados a las necesidades del alumnado."
+   ],
+   "correcta": 3,
+   "origen": "Examen A EESF.docx",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "Finlandia se apoya en la equidad, la confianza en los docentes y programas de refuerzo ajustados a cada estudiante, casi sin controles externos."
+  },
+  {
+   "id": "EESF-X071",
+   "tema": 4,
+   "enunciado": "Los espectadores imitaban la estética y los gestos de estrellas del cine clásico. ¿Qué función cumple el star system en este ejemplo?",
+   "opciones": [
+    "Uniforma la programación para que los hogares vean las mismas emisiones simultáneamente.",
+    "Transforma la exhibición cinematográfica en una modalidad de enseñanza reglada.",
+    "Convierte a las figuras cinematográficas en referentes de comportamiento e identidad.",
+    "Reduce la influencia de los personajes al desvincularlos de la imagen pública de los intérpretes."
+   ],
+   "correcta": 2,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "El star system convirtió a las estrellas en iconos cuyas formas de vestir, gestos y actitudes imitaban millones de espectadores."
+  },
+  {
+   "id": "EESF-X072",
+   "tema": 2,
+   "enunciado": "Un cambio de turnos en el trabajo de una madre altera las rutinas de estudio de su hija, que no participa en ese ámbito laboral. ¿Qué nivel del modelo de Bronfenbrenner permite analizar esa influencia?",
+   "opciones": [
+    "El microsistema.",
+    "El macrosistema.",
+    "El exosistema.",
+    "El mesosistema."
+   ],
+   "correcta": 2,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "El exosistema incluye contextos en los que la persona no participa directamente pero que le influyen, como el entorno laboral de los padres."
+  },
+  {
+   "id": "EESF-X073",
+   "tema": 1,
+   "enunciado": "En lugar de explicar directamente una respuesta, una docente encadena preguntas para que el alumnado examine sus ideas y llegue a formularla. ¿Con qué método histórico se relaciona esta práctica?",
+   "opciones": [
+    "La instrucción gramatical de la paideia.",
+    "La formación retórica del trivium.",
+    "La enseñanza de las disciplinas del quadrivium.",
+    "La mayéutica socrática."
+   ],
+   "correcta": 3,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "La mayéutica de Sócrates se basa en preguntas que ayudan al interlocutor a descubrir el conocimiento por sí mismo."
+  },
+  {
+   "id": "EESF-X074",
+   "tema": 3,
+   "enunciado": "Un centro enseña las materias y certifica los aprendizajes. En su vida cotidiana, también transmite expectativas sobre quién debe tomar la palabra y quién debe obedecer. ¿Qué función ilustra este segundo efecto?",
+   "opciones": [
+    "La certificadora, porque los hábitos se recogen en las titulaciones oficiales.",
+    "La instructiva, porque los hábitos proceden de los contenidos de cada materia.",
+    "La implícita, porque las rutinas transmiten normas y relaciones de autoridad.",
+    "La explícita, porque cualquier pauta repetida forma parte del currículo prescrito."
+   ],
+   "correcta": 2,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "Las funciones implícitas no aparecen en los documentos oficiales: las rutinas y la relación entre profesorado y alumnado consolidan valores y formas de autoridad."
+  },
+  {
+   "id": "EESF-X075",
+   "tema": 2,
+   "enunciado": "Cuando un niño aprende a nombrar emociones y relaciones en su familia, ¿qué función de la socialización primaria está interviniendo de manera más directa?",
+   "opciones": [
+    "La negociación entre la familia y la escuela de normas institucionales.",
+    "La adquisición de pautas de consumo a través de los medios de comunicación.",
+    "La preparación para roles especializados propios del mundo laboral.",
+    "La transmisión del lenguaje y de sistemas simbólicos para interpretar la experiencia."
+   ],
+   "correcta": 3,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "La familia transmite el lenguaje y los sistemas simbólicos: en ella el niño aprende a nombrar objetos, emociones y relaciones."
+  },
+  {
+   "id": "EESF-X076",
+   "tema": 4,
+   "enunciado": "Según la unidad, ¿cómo ejercieron las radionovelas una función socializadora en España durante el franquismo?",
+   "opciones": [
+    "Sustituyeron las rutinas colectivas por un consumo individual a demanda.",
+    "Promovieron principalmente la alfabetización mediante lecciones de lectura y escritura regladas.",
+    "Estructuraron una oferta personalizada según el historial de escucha de cada hogar.",
+    "Difundieron modelos de feminidad y valores tradicionales a través de relatos incorporados a la vida doméstica."
+   ],
+   "correcta": 3,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "Durante el franquismo, las radionovelas difundieron el nacionalcatolicismo y los modelos de feminidad hegemónicos dentro del ámbito doméstico."
+  },
+  {
+   "id": "EESF-X077",
+   "tema": 3,
+   "enunciado": "El profesorado considera un deber respetar al alumnado, incluso donde esa expectativa no está detallada en una norma escrita. ¿Qué pilar de Scott explica mejor esta conducta?",
+   "opciones": [
+    "El cognitivo, porque se define por una interpretación sobre la movilidad social.",
+    "El normativo, porque remite a valores y expectativas sobre cómo se debe actuar.",
+    "El instructivo, porque orienta la selección de contenidos curriculares.",
+    "El regulativo, porque toda práctica compartida deriva de una sanción formal."
+   ],
+   "correcta": 1,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "El pilar normativo reúne valores y expectativas que generan un deber moral, aunque no estén recogidos en ninguna ley."
+  },
+  {
+   "id": "EESF-X078",
+   "tema": 1,
+   "enunciado": "Una profesora pide al alumnado que justifique sus decisiones, valore sus fortalezas y explore cómo desarrollar su autonomía. ¿Qué pilar del aprendizaje se trabaja más directamente?",
+   "opciones": [
+    "Aprender a ser.",
+    "Aprender a conocer.",
+    "Aprender a hacer.",
+    "Aprender a vivir juntos."
+   ],
+   "correcta": 0,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Aprender a ser favorece el desarrollo de la personalidad, la autonomía, la creatividad y la responsabilidad ética."
+  },
+  {
+   "id": "EESF-X079",
+   "tema": 3,
+   "enunciado": "En el caso surcoreano estudiado, el alumnado de un instituto selectivo prolonga la jornada asistiendo a academias privadas. ¿Qué rasgo del modelo ilustra principalmente?",
+   "opciones": [
+    "La autonomía territorial de los distritos para definir el funcionamiento de los centros.",
+    "La exigencia académica y la competencia asociadas a la búsqueda de la excelencia.",
+    "La confianza en una evaluación con escasa presión y apoyos centrados en el bienestar.",
+    "La disminución de la presión académica mediante la sustitución de las clases ordinarias."
+   ],
+   "correcta": 1,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "El temario pone como ejemplo el instituto Daewon de Seúl: acceso selectivo, academias privadas por la tarde y fuerte presión para alcanzar la excelencia."
+  },
+  {
+   "id": "EESF-X080",
+   "tema": 1,
+   "enunciado": "Un centro organiza una deliberación sobre un problema del barrio para que el alumnado aprenda a argumentar y participar en decisiones colectivas. ¿Qué función educativa se trabaja de manera más directa?",
+   "opciones": [
+    "La cultural, al centrar la actividad en la conservación del patrimonio local.",
+    "La política, al desarrollar capacidades para la participación democrática.",
+    "La económica, al especializar al alumnado para el mercado de trabajo.",
+    "La instructiva, al limitar la tarea al aprendizaje de las instituciones de gobierno."
+   ],
+   "correcta": 1,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "La función política desarrolla habilidades para la participación democrática, el debate público y la deliberación colectiva."
+  },
+  {
+   "id": "EESF-X081",
+   "tema": 2,
+   "enunciado": "¿Qué relación establece la unidad entre la transición demográfica española y el predominio de la familia nuclear?",
+   "opciones": [
+    "La industrialización y el éxodo rural favorecieron hogares más reducidos en el medio urbano.",
+    "El descenso de la movilidad territorial reforzó la continuidad de la familia troncal.",
+    "La expansión de las explotaciones agrarias favoreció la convivencia de más generaciones en las ciudades.",
+    "La transición consolidó como forma predominante los hogares unipersonales desde su inicio."
+   ],
+   "correcta": 0,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "La industrialización y el éxodo rural rompieron la familia extensa del medio rural y consolidaron la familia nuclear en las ciudades."
+  },
+  {
+   "id": "EESF-X082",
+   "tema": 4,
+   "enunciado": "¿Qué diferencia refleja mejor el paso de la televisión de masas al consumo audiovisual digital descrito en la unidad?",
+   "opciones": [
+    "Se pasó de ritmos de consumo decididos por cada usuario a una programación en franjas fijas.",
+    "Se pasó de una oferta fragmentada por perfiles a la concentración de la audiencia en unos pocos canales.",
+    "Se pasó de horarios y referencias compartidas a repertorios más individualizados y consumidos a demanda.",
+    "Se pasó de recomendaciones personalizadas a una programación común para toda la audiencia."
+   ],
+   "correcta": 2,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "La televisión reunía a la audiencia en programas simultáneos. Internet y las plataformas trajeron un consumo individual, personalizado y bajo demanda."
+  },
+  {
+   "id": "EESF-X083",
+   "tema": 1,
+   "enunciado": "En el marco de los cuatro pilares del aprendizaje, ¿qué actividad responde de manera más directa a «aprender a hacer»?",
+   "opciones": [
+    "Reflexionar sobre la propia identidad y tomar decisiones con autonomía.",
+    "Analizar prejuicios y ensayar formas de convivencia respetuosa.",
+    "Explorar estrategias de estudio para comprender mejor lo que se lee.",
+    "Aplicar conocimientos y herramientas para diseñar y probar una solución a un problema práctico."
+   ],
+   "correcta": 3,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Aprender a hacer es adquirir competencias prácticas para la acción, el trabajo colaborativo y la resolución creativa de problemas."
+  },
+  {
+   "id": "EESF-X084",
+   "tema": 3,
+   "enunciado": "En una comunidad se da por sentado que la educación es una vía de ascenso social. ¿A qué pilar de Scott corresponde principalmente esta idea?",
+   "opciones": [
+    "Al cognitivo, porque es una creencia compartida que da sentido a la institución.",
+    "Al normativo, porque especifica el deber profesional de cada docente.",
+    "Al regulativo, porque equivale a una obligación establecida por ley.",
+    "Al certificador, porque se formula como un requisito oficial para obtener un título."
+   ],
+   "correcta": 0,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "El pilar cognitivo son las creencias y supuestos que dan sentido a la institución. El temario cita justo la educación como llave para ascender socialmente."
+  },
+  {
+   "id": "EESF-X085",
+   "tema": 4,
+   "enunciado": "Una plataforma ofrece recompensas imprevisibles y notificaciones estratégicas para que sus usuarios vuelvan con frecuencia. ¿Qué mecanismo describe la unidad?",
+   "opciones": [
+    "Un diseño persuasivo que emplea refuerzos intermitentes para prolongar el uso.",
+    "Una vuelta a los horarios fijos de programación propios de la televisión de masas.",
+    "Una segmentación informativa cuyo fin principal es mostrar opiniones contrapuestas.",
+    "Un vínculo parasocial derivado de la interacción mutua con cada creador."
+   ],
+   "correcta": 0,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "El diseño adictivo usa recompensas intermitentes y notificaciones estratégicas para alargar la permanencia en la plataforma."
+  },
+  {
+   "id": "EESF-X086",
+   "tema": 2,
+   "enunciado": "Al valorar el entorno familiar de un estudiante, ¿qué actuación es coherente con la perspectiva de la unidad sobre diversidad familiar?",
+   "opciones": [
+    "Examinar la calidad de los vínculos, los apoyos y las condiciones de convivencia, además de la estructura familiar.",
+    "Usar el modelo nuclear como pauta para clasificar el potencial educativo de cada hogar.",
+    "Predecir su bienestar principalmente a partir del número de progenitores que conviven con él.",
+    "Valorar la convivencia atendiendo solo a los vínculos de parentesco legal."
+   ],
+   "correcta": 0,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "Importa menos la forma de la familia que la calidad de las relaciones y el apoyo que da a los niños."
+  },
+  {
+   "id": "EESF-X087",
+   "tema": 4,
+   "enunciado": "Una alumna borra una publicación que la representa porque obtiene pocas reacciones. ¿Qué mecanismo ayuda a interpretar esta decisión?",
+   "opciones": [
+    "La personalización del contenido convierte las reacciones en indicadores objetivos de calidad.",
+    "La aprobación visible funciona como señal pública que influye en la construcción de la identidad digital.",
+    "La fragmentación de audiencias elimina el peso de la comparación social en las publicaciones.",
+    "La relación parasocial garantiza que la audiencia conozca personalmente a la alumna."
+   ],
+   "correcta": 1,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "Cada publicación funciona como una «microprueba» pública cuya aprobación se mide al instante e influye en la identidad digital."
+  },
+  {
+   "id": "EESF-X088",
+   "tema": 1,
+   "enunciado": "¿Qué situación ejemplifica de manera más directa la función cultural de la educación?",
+   "opciones": [
+    "Preparar al alumnado para debatir y participar en una votación escolar.",
+    "Adquirir competencias técnicas para responder a cambios del mercado laboral.",
+    "Practicar rutinas de convivencia para facilitar la integración en el grupo.",
+    "Transmitir e interpretar expresiones del patrimonio cultural para mantenerlas vivas entre generaciones."
+   ],
+   "correcta": 3,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "La función cultural se centra en transmitir, preservar y desarrollar el patrimonio cultural entre generaciones."
+  },
+  {
+   "id": "EESF-X089",
+   "tema": 2,
+   "enunciado": "Una familia declara que las tareas se reparten por igual, pero el alumnado observa que las mujeres asumen de manera habitual la mayor parte de los cuidados. ¿Qué permite analizar mejor este contraste?",
+   "opciones": [
+    "La asignación cotidiana de tareas pertenece exclusivamente a la socialización secundaria.",
+    "La transmisión implícita de roles de género puede entrar en tensión con las normas expresadas.",
+    "La observación de los cuidados se convierte en un proceso de socialización formal por ser repetida.",
+    "La formulación de una regla explícita desplaza automáticamente el aprendizaje de las rutinas."
+   ],
+   "correcta": 1,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "La socialización informal transmite roles de forma implícita en la vida cotidiana, y puede entrar en conflicto con las normas expresadas."
+  },
+  {
+   "id": "EESF-X090",
+   "tema": 3,
+   "enunciado": "Un centro anuncia una innovación para proyectar una imagen de modernidad, aunque esta apenas se refleja en las aulas. ¿Qué interpretación propone la perspectiva institucional recogida en la unidad?",
+   "opciones": [
+    "La modernización consiste en sustituir las normas institucionales por iniciativas individuales.",
+    "La implantación depende de que la innovación se transmita exclusivamente mediante reglas informales.",
+    "La innovación puede cumplir una función de legitimación aunque su aplicación cotidiana sea limitada.",
+    "El anuncio demuestra que se han modificado de forma efectiva las prácticas de enseñanza."
+   ],
+   "correcta": 2,
+   "origen": "Examen B EESF.docx",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "La innovación puede actuar como «escaparate racional»: da prestigio y legitimidad a la institución aunque su impacto real sea escaso."
   }
  ]
 }
