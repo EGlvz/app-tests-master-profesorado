@@ -1,7 +1,7 @@
 {
  "asignatura": "EESF",
  "nombre": "Educación y entorno social y familiar",
- "version": 2,
+ "version": 3,
  "preguntas": [
   {
    "id": "EESF-X001",
@@ -1416,6 +1416,326 @@
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
    "explicacion": "La innovación puede actuar como «escaparate racional»: da prestigio y legitimidad a la institución aunque su impacto real sea escaso."
+  },
+  {
+   "id": "EESF-X091",
+   "tema": 1,
+   "enunciado": "Para comprender la historia de la educación, es fundamental comenzar en Mesopotamia y Egipto, porque:",
+   "opciones": [
+    "Son las primeras civilizaciones donde surgieron los primeros sistemas organizados de enseñanza.",
+    "Fueron las únicas sociedades antiguas sin desigualdades sociales en el acceso a la educación.",
+    "Desarrollaron sistemas educativos basados en el aprendizaje oral, sin escritura.",
+    "Implantaron una educación obligatoria y universal para toda la población."
+   ],
+   "correcta": 0,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "En Mesopotamia y Egipto surgieron los primeros sistemas organizados de enseñanza. La educación era un privilegio de las élites, no universal."
+  },
+  {
+   "id": "EESF-X092",
+   "tema": 1,
+   "enunciado": "¿Cuál de las siguientes es una de las características principales de la educación en el Antiguo Egipto?",
+   "opciones": [
+    "El conocimiento se bifurcó en dos vías.",
+    "El sistema educativo asumía las características de la agogé.",
+    "El sistema educativo asumía las características de la paideia.",
+    "El sistema educativo se centraba en el isomorfismo."
+   ],
+   "correcta": 0,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Egipto bifurcó el conocimiento en dos vías: la sacerdotal (jeroglíficos, astronomía, matemáticas) y la funcionarial (escritura hierática y geometría práctica)."
+  },
+  {
+   "id": "EESF-X093",
+   "tema": 1,
+   "enunciado": "A diferencia de los griegos, que valoraban el saber por sí mismo, los romanos concebían la educación como…",
+   "opciones": [
+    "el desarrollo de una educación centrada en el conocimiento abstracto.",
+    "un sistema orientado principalmente a la reflexión teórica.",
+    "la búsqueda del conocimiento sin relación con la vida social o política.",
+    "la formación de ciudadanos útiles para la vida."
+   ],
+   "correcta": 3,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Los romanos buscaban la utilitas, la utilidad práctica: formar para la vida pública y para hablar y persuadir."
+  },
+  {
+   "id": "EESF-X094",
+   "tema": 1,
+   "enunciado": "Las madrazas, en el contexto histórico de la educación, se caracterizan principalmente por:",
+   "opciones": [
+    "Ser instituciones educativas del mundo islámico.",
+    "Ser instituciones educativas de Esparta.",
+    "Implantar un sistema educativo laico.",
+    "Implantar un sistema educativo universal."
+   ],
+   "correcta": 0,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Las madrasas eran instituciones educativas superiores del mundo islámico, fundadas desde el siglo XI en ciudades como Bagdad."
+  },
+  {
+   "id": "EESF-X095",
+   "tema": 1,
+   "enunciado": "Desde el punto de vista etimológico, la palabra “educación” tiene su origen en los vocablos latinos “educare” y “educere”, ambos con significados complementarios. ¿Qué significa el término “educere”?",
+   "opciones": [
+    "Criar o nutrir al niño durante su desarrollo.",
+    "Alimentar y cuidar físicamente al menor.",
+    "Conducir hacia fuera o sacar desde dentro las potencialidades del individuo.",
+    "Enseñar contenidos académicos específicos como las matemáticas."
+   ],
+   "correcta": 2,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Educere significa sacar o conducir hacia fuera, y se asocia al desarrollo de las potencialidades. Educare es criar, alimentar y transmitir."
+  },
+  {
+   "id": "EESF-X096",
+   "tema": 1,
+   "enunciado": "Émile Durkheim (1858–1917) concibió la educación como un fenómeno eminentemente social, en el que las generaciones adultas transmiten a los jóvenes valores, normas y costumbres que garantizan la cohesión social. Según esta perspectiva, la educación se caracteriza por ser:",
+   "opciones": [
+    "Un proceso espontáneo.",
+    "Una construcción social orientada a la transmisión cultural y la integración del individuo en la sociedad.",
+    "Una actividad centrada en la adquisición de conocimientos técnicos y profesionales.",
+    "Un mecanismo destinado a la formación física y biológica del individuo, fundamentado en las teorías de Paulo Freire."
+   ],
+   "correcta": 1,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Para Durkheim la educación no es un proceso espontáneo, sino una construcción social que hace interiorizar roles y reglas y asegura la integración."
+  },
+  {
+   "id": "EESF-X097",
+   "tema": 1,
+   "enunciado": "¿A qué tipo de socialización pertenece la escuela?",
+   "opciones": [
+    "A la socialización primaria.",
+    "A la socialización secundaria.",
+    "A la socialización terciaria.",
+    "A la socialización informal."
+   ],
+   "correcta": 1,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "La socialización secundaria se da al incorporarse a nuevos espacios, como la escuela o los grupos de iguales. La primaria corresponde sobre todo a la familia."
+  },
+  {
+   "id": "EESF-X098",
+   "tema": 1,
+   "enunciado": "El concepto de eudaimonía, en la filosofía griega (especialmente en Aristóteles), hace referencia a:",
+   "opciones": [
+    "La felicidad entendida como realización plena del ser humano.",
+    "La búsqueda del placer inmediato como fin principal de la vida.",
+    "El cumplimiento de normas sociales impuestas por la comunidad.",
+    "El desarrollo de la educación formal."
+   ],
+   "correcta": 0,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Para Aristóteles, la eudaimonía es la felicidad entendida como realización plena del potencial humano a través de la virtud."
+  },
+  {
+   "id": "EESF-X099",
+   "tema": 2,
+   "enunciado": "Bronfenbrenner concibe el entorno como una serie de sistemas anidados, desde los más inmediatos hasta los más amplios, todos ellos influyendo en el desarrollo de la persona. En este contexto, ¿qué caracteriza al “mesosistema”?",
+   "opciones": [
+    "Hace referencia a las interrelaciones entre los distintos microsistemas.",
+    "Hace referencia exclusivamente al entorno familiar del individuo.",
+    "Hace referencia a los cambios y transiciones vitales a lo largo del tiempo.",
+    "Hace referencia a los valores, creencias, normas y leyes de la cultura o sociedad."
+   ],
+   "correcta": 0,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "El mesosistema son las interrelaciones entre microsistemas, como familia y escuela. Los cambios en el tiempo son el cronosistema, y los valores y leyes, el macrosistema."
+  },
+  {
+   "id": "EESF-X100",
+   "tema": 2,
+   "enunciado": "Diversos autores señalan que las concepciones tradicionales sobre la familia han sido androcéntricas y etnocéntricas. ¿Qué significan estos dos conceptos?",
+   "opciones": [
+    "El enfoque androcéntrico promueve la igualdad de género, mientras que el etnocéntrico defiende la diversidad cultural.",
+    "El enfoque androcéntrico se basa en la familia extensa, mientras que el etnocéntrico se centra en la familia nuclear.",
+    "El enfoque androcéntrico sitúa al hombre como referencia central, mientras que el etnocéntrico considera superior la propia cultura frente a otras.",
+    "El enfoque androcéntrico hace referencia a factores biológicos, mientras que el etnocéntrico se limita a aspectos económicos."
+   ],
+   "correcta": 2,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "La visión androcéntrica se centra en los hombres y la etnocéntrica toma como referencia la propia cultura, en este caso los valores occidentales."
+  },
+  {
+   "id": "EESF-X101",
+   "tema": 2,
+   "enunciado": "¿A qué tipo de familia corresponde una estructura centrada en mujeres como principales figuras de autoridad y sustento económico?",
+   "opciones": [
+    "Familia nuclear.",
+    "Familia matrifocal.",
+    "Familia patriarcal.",
+    "Familia androcéntrica."
+   ],
+   "correcta": 1,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "Las familias matrifocales se centran en mujeres (madres, abuelas) como figuras de autoridad y sustento económico."
+  },
+  {
+   "id": "EESF-X102",
+   "tema": 2,
+   "enunciado": "Carla es docente en la escuela ABC y en su aula hay alumnado de diferentes nacionalidades y contextos culturales. Una de sus alumnas, Ana, de nacionalidad francesa, vive en Santa Cruz de Tenerife con su madre. ¿A qué tipo de estructura familiar corresponde la situación de Ana?",
+   "opciones": [
+    "Familia monoparental.",
+    "Familia nuclear.",
+    "Familia extensa.",
+    "Familia patriarcal."
+   ],
+   "correcta": 0,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "En la familia monoparental un solo progenitor convive con uno o varios descendientes. La nacionalidad de Ana no influye en la clasificación."
+  },
+  {
+   "id": "EESF-X103",
+   "tema": 2,
+   "enunciado": "Según la Convención sobre los Derechos del Niño (1989), el reconocimiento del derecho de participación implica un cambio en la concepción de la infancia. ¿Cuál de las siguientes afirmaciones refleja de manera más completa este cambio de paradigma?",
+   "opciones": [
+    "El paso de considerar a los menores como sujetos pasivos de protección a reconocerlos como sujetos activos de derechos.",
+    "La sustitución del papel de la familia por instituciones educativas en la toma de decisiones relacionadas con los menores.",
+    "La concesión a los menores de plena autonomía para decidir sin la mediación de adultos en cualquier ámbito.",
+    "La limitación del derecho de participación a contextos formales como la escuela, excluyendo el entorno familiar."
+   ],
+   "correcta": 0,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "La Convención supera la idea de la infancia como etapa de protección pasiva y reconoce a los menores como sujetos activos de derechos."
+  },
+  {
+   "id": "EESF-X104",
+   "tema": 2,
+   "enunciado": "El tipo de familia depende del contexto sociohistórico. Para comprender los modelos familiares en España, es necesario atender a su evolución demográfica. ¿Qué características predominan en la etapa demográfica primitiva y en la etapa demográfica evolucionada?",
+   "opciones": [
+    "En la etapa primitiva predominan familias nucleares con baja natalidad, mientras que en la evolucionada predominan familias tradicionales.",
+    "En la etapa primitiva predominan modelos individualistas, mientras que en la evolucionada surge una pluralidad de formas familiares adaptadas a la sociedad contemporánea.",
+    "En la etapa primitiva predominan familias extensas, mientras que en la evolucionada surge una pluralidad de formas familiares.",
+    "En ambas etapas surge una pluralidad de formas familiares adaptadas a la sociedad contemporánea."
+   ],
+   "correcta": 2,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "En la etapa primitiva predominaba la familia extensa o troncal. En la evolucionada, desde 1975, aparece una pluralidad de formas familiares."
+  },
+  {
+   "id": "EESF-X105",
+   "tema": 3,
+   "enunciado": "El concepto de isomorfismo institucional aplicado al ámbito educativo implica que:",
+   "opciones": [
+    "Cada institución educativa desarrolla modelos únicos adaptados a su contexto social inmediato.",
+    "Las instituciones escolares tienden a homogeneizar sus estructuras y prácticas como consecuencia de beneficios pedagógicos derivados del pensamiento confuciano.",
+    "Las escuelas se mantienen independientes de las influencias sociales, políticas y culturales externas.",
+    "Las instituciones escolares tienden a homogeneizar sus estructuras y prácticas."
+   ],
+   "correcta": 3,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "El isomorfismo institucional (DiMaggio y Powell, 1983) explica la uniformidad entre centros. No tiene relación con el pensamiento confuciano ni con beneficios pedagógicos."
+  },
+  {
+   "id": "EESF-X106",
+   "tema": 3,
+   "enunciado": "Desde una perspectiva comparada, el sistema educativo de Estados Unidos se distingue por:",
+   "opciones": [
+    "Una organización descentralizada.",
+    "Un modelo centralizado, influido por las relaciones parasociales.",
+    "La homogeneidad estructural y curricular.",
+    "La ausencia de mecanismos de evaluación."
+   ],
+   "correcta": 0,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "En Estados Unidos cada estado y distrito escolar tiene autonomía para diseñar sus currículos y políticas educativas."
+  },
+  {
+   "id": "EESF-X107",
+   "tema": 3,
+   "enunciado": "Las instituciones deben cumplir una serie de características fundamentales. Una de ellas es la normatividad. ¿Cuál es el significado de este concepto en el ámbito institucional?",
+   "opciones": [
+    "Las instituciones tienen una existencia prolongada en el tiempo, que trasciende la vida de las personas que las integran.",
+    "Las instituciones cuentan con roles, funciones y jerarquías bien definidas que les dan forma.",
+    "Las instituciones son reconocidas y aceptadas por la comunidad, lo que les otorga autoridad.",
+    "Las instituciones establecen reglas y crean expectativas de conducta aceptadas por la mayoría de los miembros de la sociedad."
+   ],
+   "correcta": 3,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "La normatividad consiste en establecer reglas y expectativas de conducta. Las demás opciones describen la durabilidad, la arquitectura organizacional y la legitimidad social."
+  },
+  {
+   "id": "EESF-X108",
+   "tema": 4,
+   "enunciado": "El concepto de “escuela paralela” hace referencia a:",
+   "opciones": [
+    "La “escuela fábrica”.",
+    "El conjunto de influencias educativas que provienen de los medios de comunicación.",
+    "La familia (padres, hermanos, abuelos, tíos, primos, etc.), siendo particularmente visibles en las familias extensas y monoparentales.",
+    "La educación que se desarrolla dentro del ámbito escolar formal."
+   ],
+   "correcta": 1,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "La escuela paralela es el conjunto de vías por las que, al margen de la escuela, llegan al alumnado informaciones y cierta formación cultural, sobre todo a través de los medios."
+  },
+  {
+   "id": "EESF-X109",
+   "tema": 3,
+   "enunciado": "¿Cuál de las siguientes afirmaciones es falsa?",
+   "opciones": [
+    "Las instituciones tienen una existencia prolongada en el tiempo, que trasciende la vida de las personas que las integran. Por otro lado, las instituciones cuentan con roles, funciones y jerarquías bien definidas que les dan forma.",
+    "El Neoinstitucionalismo Sociológico ha puesto el acento en cómo las instituciones no sólo son reglas de juego para regular la acción social, sino que también están marcadas y construyen significados, identidades y valores de legitimación.",
+    "La institución educativa puede concebirse como un entorno dinámico en el que confluyen tradiciones, reglas, valores y formas de pensar, y donde se combinan aspectos prácticos y significados simbólicos.",
+    "A diferencia del modelo estadounidense, el sistema surcoreano se asienta en valores colectivos, una disciplina rigurosa, una fuerte cohesión social y descentralización."
+   ],
+   "correcta": 3,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
+   "origen_tipo": "real",
+   "explicacion": "Es falsa porque el sistema surcoreano está fuertemente centralizado. La descentralización es propia de Estados Unidos."
+  },
+  {
+   "id": "EESF-X110",
+   "tema": 4,
+   "enunciado": "¿Cuál de las siguientes afirmaciones es falsa?",
+   "opciones": [
+    "Cuando hablamos de sociedad del conocimiento, nos referimos a un modelo social en el que la generación, el uso y la difusión del saber se convierten en el motor fundamental del desarrollo.",
+    "La educación desde una perspectiva institucionalista implica reconocer tanto su papel en la reproducción de las estructuras sociales, como su potencial para ser un motor de innovación, crítica y cambio cultural.",
+    "El contexto digital ha creado nuevas formas de influencia. Los influencers establecen \"relaciones parasociales\" con sus seguidores, generando vínculos emocionales recíprocos y reales.",
+    "Las redes sociales generaron nuevas formas de validación social basadas en métricas cuantificables (likes, comentarios, seguidores) que influían en la autoestima y la construcción identitaria de los usuarios, especialmente de los más jóvenes."
+   ],
+   "correcta": 2,
+   "origen": "Test repaso EESF 17-12-2026.pdf",
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "Es falsa porque los vínculos parasociales son unidireccionales: el influencer desconoce la existencia de cada seguidor."
   }
  ]
 }
