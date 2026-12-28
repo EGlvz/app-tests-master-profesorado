@@ -10,6 +10,7 @@ for kind,pat in (('test','Extraidas_*.json'),('inv','Banco_preguntas_*.json')):
     for f in sorted(glob.glob(src+'/'+pat)):
         d=json.load(open(f)); a=d['asignatura']
         for q in d['preguntas']:
+            if q.get('tema') is not None and q.get('tema_titulo'): meta[a]['t'].setdefault(str(q['tema']),q['tema_titulo'])
             k=norm(q['enunciado'])+'|'+'|'.join(norm(o) for o in q['opciones'])
             if k in seen: dup+=1; continue
             seen.add(k)

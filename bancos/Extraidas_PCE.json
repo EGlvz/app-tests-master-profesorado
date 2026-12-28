@@ -2492,6 +2492,694 @@
    "tema_titulo": "Evaluación educativa",
    "origen_tipo": "real",
    "explicacion": "La PAU solo pretende valorar el conocimiento al final de un proceso, no mejorar la enseñanza-aprendizaje."
+  },
+  {
+   "id": "PCE-X156",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuál es el orden correcto en la sucesión de leyes educativas?",
+   "opciones": [
+    "LGE, LOECE, LODE, LOGSE, LOPEG, LOCE, LOE, LOMCE, LOMLOE",
+    "LGE, LOECE, LODE, LOPEG, LOGSE, LOCE, LOE, LOMCE, LOMLOE",
+    "LGE, LODE, LOECE, LOGSE, LOPEG, LOCE, LOE, LOMCE, LOMLOE",
+    "LGE, LOECE, LODE, LOGSE, LOPEG, LOE, LOCE, LOMCE, LOMLOE"
+   ],
+   "correcta": 0,
+   "explicacion": "1970, 1980, 1985, 1990, 1995, 2002, 2006, 2013 y 2020.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X157",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Por quiénes está formado el equipo directivo en la LOMLOE?",
+   "opciones": [
+    "Director, jefatura de estudios y profesorado (claustro)",
+    "Director, secretario y jefatura de estudios",
+    "Solo el director",
+    "Director y jefatura de estudios"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 131: director, jefe de estudios, secretario y los cargos que determinen las Administraciones educativas.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X158",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "En el modelo sociotécnico:",
+   "opciones": [
+    "El poder se ejerce de abajo arriba",
+    "El poder se ejerce de arriba abajo",
+    "El equipo directivo está al servicio del conjunto",
+    "Todas las opciones son correctas"
+   ],
+   "correcta": 1,
+   "explicacion": "Las otras características son propias del modelo sociocomunicacional.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X159",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Qué ley de educación española crea los centros concertados?",
+   "opciones": [
+    "Ley Orgánica del Derecho a la Educación (LODE)",
+    "Ley General de Educación (LGE)",
+    "Ley Orgánica que modifica la Ley Orgánica de Educación (LOMLOE)",
+    "Ley Orgánica del Estatuto de Centros Escolares (LOECE)"
+   ],
+   "correcta": 0,
+   "explicacion": "La LODE (1985) reguló los centros concertados y creó los consejos escolares.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X160",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "En la actual ley de educación, LOMLOE:",
+   "opciones": [
+    "Todo proyecto educativo debe incluir un plan de mejora del centro",
+    "El claustro amplía su ámbito de decisión y de participación",
+    "Todas las opciones son correctas",
+    "Se modifica el procedimiento de selección del director"
+   ],
+   "correcta": 2,
+   "explicacion": "Las tres medidas forman parte de los cambios que introduce la LOMLOE en los centros.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X161",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuál de las siguientes NO es una función del departamento de orientación y atención a la diversidad?",
+   "opciones": [
+    "Establecer el plan de orientación y acción tutorial",
+    "Impulsar la adopción y seguimiento de medidas educativas que fomenten el reconocimiento y protección de los derechos de la infancia",
+    "Asesorar en los aspectos pedagógicos del centro",
+    "Realizar la evaluación psicopedagógica del alumnado"
+   ],
+   "correcta": 1,
+   "explicacion": "Impulsar los derechos de la infancia es competencia del Consejo Escolar (art. 127 f).",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X162",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿En qué modelo tiene el equipo directivo más preocupación por la gestión administrativa?",
+   "opciones": [
+    "Ninguna de las otras opciones es correcta",
+    "Modelo sociotécnico",
+    "La gestión administrativa no tiene relación con los modelos",
+    "Modelo sociocomunicacional"
+   ],
+   "correcta": 1,
+   "explicacion": "El sociotécnico se caracteriza por un equipo directivo preocupado sobre todo por la gestión administrativa.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X163",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuál de los siguientes elementos es un factor externo que condiciona la organización del centro?",
+   "opciones": [
+    "Política educativa",
+    "Relaciones de colaboración e interdependencia entre el profesorado",
+    "Profesorado a nivel individual",
+    "Composición social y cultural del alumnado"
+   ],
+   "correcta": 0,
+   "explicacion": "Los otros tres forman el contexto interno escolar (Bolívar, 2010).",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X164",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuáles son las modificaciones más representativas de la LOMLOE?",
+   "opciones": [
+    "Educación para el desarrollo sostenible",
+    "Evaluaciones censales y muestrales",
+    "Todas las opciones son correctas",
+    "Desaparición de los estándares de aprendizaje y de las reválidas"
+   ],
+   "correcta": 2,
+   "explicacion": "La LOMLOE elimina las reválidas, incorpora el desarrollo sostenible y prevé evaluaciones censales y muestrales.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X165",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "Los órganos de un centro educativo son:",
+   "opciones": [
+    "Un centro no se compone de órganos",
+    "De gobierno, de coordinación docente y de representación y participación",
+    "De gobierno, de coordinación docente y de alumnado",
+    "De gobierno, de consejo escolar y de representación y participación"
+   ],
+   "correcta": 1,
+   "explicacion": "El Consejo Escolar no es un tipo aparte: es un órgano de gobierno colegiado.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X166",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "De entre las funciones del secretario, ¿cuál de estas NO le corresponde?",
+   "opciones": [
+    "Responsabilizarse del régimen económico",
+    "Custodiar toda la documentación del centro",
+    "Adquirir material y equipamiento",
+    "Coordinar la docencia"
+   ],
+   "correcta": 3,
+   "explicacion": "Coordinar las actividades académicas corresponde a la jefatura de estudios.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X167",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Qué miembro del equipo directivo se encarga de elaborar el horario del centro, planificar la evaluación y garantizar el cumplimiento de las programaciones didácticas?",
+   "opciones": [
+    "Todos por igual",
+    "Director/a",
+    "Secretaría",
+    "Jefatura de estudios"
+   ],
+   "correcta": 3,
+   "explicacion": "La jefatura de estudios elabora los horarios académicos y vela por su cumplimiento.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X168",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuál es uno de los principales cambios introducidos por la LOMLOE en el sistema educativo español?",
+   "opciones": [
+    "Fomento de la educación inclusiva y la equidad",
+    "Eliminación de la educación secundaria obligatoria",
+    "Aumento de la duración de la educación primaria",
+    "Reducción de la inversión en la educación pública"
+   ],
+   "correcta": 0,
+   "explicacion": "La mayor inclusión y equidad es uno de los aspectos clave de la ley Celaá.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X169",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿A qué organismo pertenece la función de establecer el plan de orientación y acción tutorial?",
+   "opciones": [
+    "Departamento de actividades complementarias y extraescolares",
+    "Departamento de orientación y atención a la diversidad",
+    "Departamentos didácticos",
+    "Comisión de coordinación pedagógica"
+   ],
+   "correcta": 1,
+   "explicacion": "El departamento de orientación apoya la acción tutorial y la orientación académica y profesional.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X170",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "Una de las competencias de los departamentos de actividades complementarias y extraescolares es:",
+   "opciones": [
+    "Gestionar los recursos",
+    "Facilitar el conjunto de actividades educativas específicas",
+    "Asistir a los padres trabajadores en el cuidado de los niños",
+    "Ayudar al estudiantado a realizar sus deberes"
+   ],
+   "correcta": 1,
+   "explicacion": "Este departamento promueve y organiza las actividades que complementan las clases.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X171",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Qué participantes tienen derecho a voto en el consejo escolar?",
+   "opciones": [
+    "Director/a, jefe/a de estudios, un concejal o representante del Ayuntamiento, profesorado, padres, madres, alumnos, el secretario/a y un representante del personal de administración y servicios",
+    "Director/a, jefe/a de estudios, un concejal o representante del Ayuntamiento, profesorado, padres, madres, alumnos y un representante del personal de administración y servicios",
+    "Ninguna de las otras opciones es correcta",
+    "Director/a, jefe/a de estudios, profesorado, padres, madres, alumnos, el secretario/a y un representante del personal de administración y servicios"
+   ],
+   "correcta": 1,
+   "explicacion": "El secretario asiste con voz pero sin voto (art. 126).",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X172",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "Los órganos de representación del centro son:",
+   "opciones": [
+    "Asociaciones de familias (como el AMPA) y junta de delegados",
+    "Junta de delegados y jefe de estudios",
+    "Director y AMPA",
+    "Director, jefe de estudios y secretario"
+   ],
+   "correcta": 0,
+   "explicacion": "El director, el jefe de estudios y el secretario son órganos de gobierno unipersonales.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X173",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "Indica cuál es la composición del Consejo Escolar:",
+   "opciones": [
+    "Director/a, jefe/a de estudios, secretario/a, profesorado, familias, un representante del personal de administración y servicios y un concejal o representante del Ayuntamiento. El alumnado puede ser elegido miembro a partir del primer curso de la ESO",
+    "Director/a, jefe/a de estudios, secretario/a, profesorado, familias, un representante del personal de administración y servicios y un concejal o representante del Ayuntamiento. El alumnado nunca puede ser elegido miembro",
+    "Director/a, jefe/a de estudios, profesorado, familias, un representante del personal de administración y servicios y un concejal o representante del Ayuntamiento. El alumnado puede ser elegido miembro a partir del primer curso de la ESO",
+    "Director/a, jefe/a de estudios, secretario/a, profesorado y familias. El alumnado puede ser elegido miembro a partir del primer curso de la ESO"
+   ],
+   "correcta": 0,
+   "explicacion": "El secretario también forma parte del Consejo, aunque sin voto (art. 126).",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X174",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "Dentro de las competencias del consejo escolar está:",
+   "opciones": [
+    "Aprobar la programación general anual",
+    "Todas las opciones son correctas",
+    "Aprobar el presupuesto",
+    "Participar en la selección del director"
+   ],
+   "correcta": 1,
+   "explicacion": "El Consejo Escolar aprueba la PGA y el proyecto de gestión, y participa en la selección del director (art. 127).",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X175",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuál es la ley educativa vigente en España?",
+   "opciones": [
+    "LOCE",
+    "LOMCE",
+    "LOMLOE",
+    "LODE"
+   ],
+   "correcta": 2,
+   "explicacion": "La LOMLOE (2020) modifica la LOE y deroga la LOMCE.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X176",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuál de las siguientes NO es una finalidad del AMPA?",
+   "opciones": [
+    "Promover la calidad de la educación impartida",
+    "Potenciar la participación de las familias en el centro y en los órganos de gobierno",
+    "Colaborar en las diferentes actividades educativas de los centros",
+    "Realizar acciones formativas exclusivamente para el profesorado"
+   ],
+   "correcta": 3,
+   "explicacion": "El AMPA es una asociación de familias; formar al profesorado no es su cometido.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X177",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuál NO es una competencia del director del centro?",
+   "opciones": [
+    "Dirigir y coordinar las actividades del centro",
+    "Ostentar la representación del centro",
+    "Adquirir material y equipamiento",
+    "Proponer el nombramiento y cese de los miembros del equipo directivo"
+   ],
+   "correcta": 2,
+   "explicacion": "El material y el equipamiento corresponden a la secretaría.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X178",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuáles son los factores de cambio en la evolución de los modelos organizativos?",
+   "opciones": [
+    "Todas las opciones son correctas",
+    "Dinámica de comunicación",
+    "Distribución del poder",
+    "Dinámica de la participación"
+   ],
+   "correcta": 0,
+   "explicacion": "Son los tres cambios que señala Debón Lamarque (1996).",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X179",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "Según la LOMLOE, las competencias del director o directora son:",
+   "opciones": [
+    "Ejercer la dirección pedagógica y promover la innovación educativa",
+    "Ostentar la representación del centro",
+    "Dirigir y coordinar todas las actividades del centro",
+    "Todas las opciones son correctas"
+   ],
+   "correcta": 3,
+   "explicacion": "Las tres figuran en el artículo 132.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X180",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Qué ley introduce la educación competencial en España, aunque no la desarrolla?",
+   "opciones": [
+    "LOE",
+    "Ninguna de las otras opciones es correcta",
+    "LOMLOE",
+    "LOMCE"
+   ],
+   "correcta": 0,
+   "explicacion": "La LOE (2006) introdujo las competencias básicas.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X181",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "En el Estatuto de Centros Escolares (LOECE, 1980), los órganos colegiados se componen de:",
+   "opciones": [
+    "Solo consejo de dirección y claustro",
+    "Consejo de dirección, claustro y junta económica",
+    "Ninguna de las otras opciones es correcta",
+    "Solo consejo de dirección y junta económica"
+   ],
+   "correcta": 1,
+   "explicacion": "Lo establece el artículo 24.3 de la LOECE.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X182",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "Custodiar toda la documentación del centro, adquirir material y equipamiento, ejercer la jefatura del personal de administración y servicios y responsabilizarse del régimen económico son tareas que corresponden a:",
+   "opciones": [
+    "Jefatura de estudios",
+    "Los tres cargos por igual",
+    "Secretaría",
+    "Dirección"
+   ],
+   "correcta": 2,
+   "explicacion": "Son funciones del secretario o secretaria, por delegación del director en el caso del personal.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X183",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿A qué tipo de órganos del centro escolar pertenece la asociación de padres y madres de alumnos?",
+   "opciones": [
+    "Órganos de representación y participación",
+    "Órganos de coordinación docente",
+    "Ninguna de las otras opciones es correcta",
+    "Órganos de gobierno"
+   ],
+   "correcta": 0,
+   "explicacion": "El AMPA canaliza la participación de las familias, no el gobierno del centro.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X184",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿En qué ley aparece la figura del claustro?",
+   "opciones": [
+    "Ley General de Educación, 1970",
+    "Ley Orgánica del Derecho a la Educación, 1985",
+    "Ley Orgánica del Estatuto de Centros Escolares, 1980",
+    "Ley Orgánica de Ordenación General del Sistema Educativo, 1990"
+   ],
+   "correcta": 0,
+   "explicacion": "De las cuatro leyes es la más antigua, y ya contemplaba el claustro de profesores.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X185",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Qué se propone en la Ley Orgánica 3/2020 de Educación con relación a la perspectiva de género y la coeducación?",
+   "opciones": [
+    "Todas las opciones son correctas",
+    "Introducir en educación secundaria la orientación educativa y profesional con perspectiva inclusiva y no sexista",
+    "Eliminar la educación sexual de los planes de estudio",
+    "Fomentar la discriminación de género en el aula"
+   ],
+   "correcta": 1,
+   "explicacion": "La LOMLOE incluye la coeducación y la igualdad de género entre sus enfoques.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X186",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuál es uno de los ejes transversales de la Ley Orgánica 3/2020 de Educación?",
+   "opciones": [
+    "Educación para el desarrollo sostenible",
+    "Educación para la salud",
+    "Educación para la seguridad vial",
+    "Educación para la cultura"
+   ],
+   "correcta": 0,
+   "explicacion": "Los otros enfoques son: derechos de la infancia, igualdad de género, mejora continua con aprendizaje personalizado y competencia digital.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X187",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Qué se entiende por «comunidad educativa» en el contexto de la organización y estructura de los centros?",
+   "opciones": [
+    "El conjunto de personas que se benefician del centro educativo: estudiantes y sus familias",
+    "El conjunto de personas que participan en el proceso educativo: estudiantes, docentes, familias, personal no docente, etc.",
+    "El conjunto de quienes financian el centro educativo: Administraciones públicas, empresas privadas, etc.",
+    "El conjunto de personas que trabajan en el centro educativo: directivos, administrativos, personal de limpieza, etc."
+   ],
+   "correcta": 1,
+   "explicacion": "Incluye a todos los que participan, no solo a quienes trabajan en el centro o se benefician de él.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X188",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuál de las siguientes afirmaciones sobre la LOMLOE es correcta?",
+   "opciones": [
+    "Reduce la educación en valores cívicos y éticos",
+    "Presenta cinco ejes transversales, entre ellos el aprendizaje no competencial",
+    "Aprueba evaluaciones censales en 2.º de primaria y 4.º de ESO con fines de mejora para los centros",
+    "Facilita la FP de forma compatible con la actividad laboral"
+   ],
+   "correcta": 3,
+   "explicacion": "Las evaluaciones de diagnóstico son en 4.º de primaria y 2.º de ESO, y el aprendizaje que promueve es competencial.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X189",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Qué criterios debe cumplir el equipo docente para que su trabajo sea coordinado y común?",
+   "opciones": [
+    "Confianza mutua",
+    "Compromiso",
+    "Todas las opciones son correctas",
+    "Organización"
+   ],
+   "correcta": 2,
+   "explicacion": "Un equipo docente necesita las tres cosas para trabajar de forma coordinada.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X190",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "Los modelos de referencia en la organización escolar son:",
+   "opciones": [
+    "Comunicacional y técnico",
+    "Técnico y social",
+    "Sociotécnico y sociocomunicacional",
+    "Sociotécnico y comunicacional"
+   ],
+   "correcta": 2,
+   "explicacion": "El primero ejerce el poder de arriba abajo y el segundo, de abajo arriba.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X191",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "El contexto interno escolar afecta a la estructura organizativa de los centros. ¿Cuál de las siguientes alternativas corresponde a este contexto?",
+   "opciones": [
+    "La sociedad en general",
+    "La comunidad escolar en su conjunto",
+    "La política educativa",
+    "La composición social y cultural del alumnado"
+   ],
+   "correcta": 3,
+   "explicacion": "La comunidad escolar y la política educativa forman el contexto externo (Bolívar, 2010).",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X192",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Qué caracteriza al modelo sociocomunicacional?",
+   "opciones": [
+    "La relación personal es el instrumento clave de aprendizaje y gestión",
+    "El equipo directivo no está al servicio del conjunto",
+    "Se delimita claramente quién tiene responsabilidad para dirigir",
+    "El poder se ejerce de arriba abajo y no hay negociación"
+   ],
+   "correcta": 0,
+   "explicacion": "Las otras tres describen el modelo sociotécnico.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X193",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿En qué órgano se toman las decisiones de currículo?",
+   "opciones": [
+    "Consejo escolar",
+    "Claustro de alumnos",
+    "Dirección del centro",
+    "Claustro de profesores"
+   ],
+   "correcta": 3,
+   "explicacion": "El claustro aprueba y evalúa la concreción del currículo (art. 129 b).",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X194",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Cuál de las siguientes afirmaciones sobre las leyes de educación es correcta?",
+   "opciones": [
+    "La LOMCE es la actual vigente, aunque la LOMLOE la modifica",
+    "La LOE (2006) sigue vigente: la LOMCE (2013) derogó la LOE y la LOMLOE (2020) modifica la LOMCE",
+    "La LOMLOE es la única vigente: la LOE y la LOMCE ya no se aplican en ningún aspecto educativo",
+    "La LOE (2006) sigue vigente: la LOMCE (2013) la modificó y la LOMLOE (2020) modifica la LOE y deroga la LOMCE"
+   ],
+   "correcta": 3,
+   "explicacion": "La LOMLOE no sustituye a la LOE: es una ley que la modifica.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X195",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿En qué año se aprobó la LOE?",
+   "opciones": [
+    "1990",
+    "1975",
+    "2002",
+    "2006"
+   ],
+   "correcta": 3,
+   "explicacion": "Es la Ley Orgánica 2/2006. En 2002 se aprobó la LOCE y en 1990, la LOGSE.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X196",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "Según la LOMLOE, la selección del director se hace por:",
+   "opciones": [
+    "Votación de las familias",
+    "Ninguna de las otras opciones es correcta",
+    "Concurso de méritos",
+    "Designación directa del claustro"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 135: las Administraciones educativas convocan un concurso de méritos y una comisión hace la selección en el centro.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X197",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "La misión del director o directora en la actualidad es:",
+   "opciones": [
+    "Dirigir y coordinar las actividades del centro",
+    "Elaborar el horario general del instituto",
+    "Custodiar los libros y archivos del centro",
+    "Planificar la evaluación"
+   ],
+   "correcta": 0,
+   "explicacion": "Horarios y evaluación corresponden a la jefatura de estudios, y los archivos, a la secretaría.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X198",
+   "tema": 1,
+   "tema_titulo": "Organización y estructura del centro",
+   "enunciado": "¿Qué órgano de coordinación docente se encarga de coordinar la intervención educativa del profesorado?",
+   "opciones": [
+    "Departamentos didácticos",
+    "Comisión de coordinación pedagógica",
+    "Departamento de orientación y atención a la diversidad",
+    "Equipos docentes"
+   ],
+   "correcta": 3,
+   "explicacion": "El equipo docente reúne al profesorado de un mismo grupo para actuar de forma coordinada.",
+   "origen": "Daypo - Procesos y Contextos UD1 UAX",
+   "origen_tipo": "real"
   }
  ]
 }
