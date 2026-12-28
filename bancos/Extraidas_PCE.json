@@ -1,7 +1,7 @@
 {
  "asignatura": "PCE",
  "nombre": "Procesos y contextos educativos",
- "version": 1,
+ "version": 2,
  "preguntas": [
   {
    "id": "PCE-X001",
@@ -1212,6 +1212,1286 @@
    "tema_estimado": true,
    "tema_titulo": "Organización y estructura del centro",
    "origen_tipo": "real"
+  },
+  {
+   "id": "PCE-X076",
+   "tema": 1,
+   "enunciado": "Según el artículo 131 de la LOMLOE, la dirección de los centros debe ejercerse desde un enfoque...",
+   "opciones": [
+    "Jerárquico, con predominio de la gestión administrativa y los recursos",
+    "Competitivo, orientado a mejorar los resultados en las evaluaciones externas",
+    "Colaborativo, buscando el equilibrio entre las tareas administrativas y las pedagógicas",
+    "Unipersonal, concentrando las decisiones en la figura del director o directora"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real",
+   "explicacion": "El art. 131.1 pide un enfoque colaborativo que busque el equilibrio entre las tareas administrativas y las pedagógicas."
+  },
+  {
+   "id": "PCE-X077",
+   "tema": 1,
+   "enunciado": "¿Quiénes integran el equipo directivo, órgano ejecutivo de gobierno de los centros públicos?",
+   "opciones": [
+    "Director/a, jefe/a de estudios, secretario/a y los cargos que determinen las Administraciones educativas",
+    "Director/a, Claustro de profesores y representantes del Consejo Escolar",
+    "Director/a, jefe/a de estudios, secretario/a y un representante de las familias",
+    "Director/a, jefe/a de estudios y jefes de departamento"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real",
+   "explicacion": "El art. 131 lo integra con director/a, jefe/a de estudios, secretario/a y cuantos cargos determinen las Administraciones educativas."
+  },
+  {
+   "id": "PCE-X078",
+   "tema": 1,
+   "enunciado": "¿Por cuánto tiempo nombra la Administración educativa al director o directora y cómo puede renovarse?",
+   "opciones": [
+    "Tres años, renovables de forma automática si el Claustro lo solicita",
+    "Cuatro años, sin posibilidad de renovación del mandato",
+    "Cinco años, renovables con la aprobación del Claustro de profesores",
+    "Cuatro años, renovables por periodos iguales previa evaluación positiva, oído el Consejo Escolar"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real",
+   "explicacion": "El nombramiento es por cuatro años y puede renovarse por periodos iguales, previa evaluación positiva y oído el Consejo Escolar."
+  },
+  {
+   "id": "PCE-X079",
+   "tema": 1,
+   "enunciado": "¿Cómo se compone la comisión que selecciona al director o directora de un centro público?",
+   "opciones": [
+    "Solo por representantes de la Administración educativa, que valoran los méritos",
+    "Por representantes de la Administración y del centro, con al menos un tercio de profesorado y otro tercio de miembros no docentes del Consejo Escolar",
+    "Por todo el Claustro de profesores, que decide por mayoría absoluta",
+    "Por el Consejo Escolar en pleno, sin presencia de la Administración"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real",
+   "explicacion": "La comisión reúne a representantes de la Administración y del centro: al menos un tercio es profesorado elegido por el Claustro y otro tercio, miembros no docentes elegidos por el Consejo Escolar (art. 135)."
+  },
+  {
+   "id": "PCE-X080",
+   "tema": 1,
+   "enunciado": "¿Cómo es la dinámica de comunicación en el modelo organizativo sociocomunicacional?",
+   "opciones": [
+    "El director acapara la información y la distribuye en un solo sentido",
+    "Se limita a los órganos colegiados, que la trasladan al equipo directivo",
+    "Cualquier miembro de la estructura organizativa es a la vez emisor y receptor de información",
+    "Solo fluye de los niveles bajos hacia la dirección"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real",
+   "explicacion": "En el modelo sociocomunicacional todos son emisores y receptores. Que el director acapare la información es propio del modelo sociotécnico."
+  },
+  {
+   "id": "PCE-X081",
+   "tema": 1,
+   "enunciado": "¿Qué ley educativa fue paralizada tras el cambio de gobierno de 2004 sin llegar a aplicarse en la práctica?",
+   "opciones": [
+    "LOCE (2002)",
+    "LODE (1985)",
+    "LOE (2006)",
+    "LOMCE (2013)"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real",
+   "explicacion": "La LOCE (2002) no llegó a aplicarse en la práctica: quedó paralizada tras el cambio de gobierno de 2004."
+  },
+  {
+   "id": "PCE-X082",
+   "tema": 1,
+   "enunciado": "¿Cuál de estas es una de las tres competencias que la LOMLOE añade a las del director o directora?",
+   "opciones": [
+    "Aprobar y evaluar la programación general anual del centro",
+    "Diseñar la planificación y organización docente del centro, recogida en la programación general anual",
+    "Fijar los criterios de orientación, tutoría, evaluación y recuperación",
+    "Elaborar el anteproyecto de presupuesto del centro"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real",
+   "explicacion": "El art. 132 añade tres: promover experimentaciones e innovaciones, fomentar la cualificación del equipo docente y diseñar la planificación y organización docente recogida en la PGA."
+  },
+  {
+   "id": "PCE-X083",
+   "tema": 1,
+   "enunciado": "¿Qué miembro del Consejo Escolar actúa con voz pero sin voto?",
+   "opciones": [
+    "El jefe o jefa de estudios",
+    "El representante del Ayuntamiento",
+    "El representante del personal de administración y servicios",
+    "El secretario o secretaria del centro"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real",
+   "explicacion": "El secretario o secretaria del centro actúa como secretario del Consejo Escolar, con voz y sin voto (art. 126)."
+  },
+  {
+   "id": "PCE-X084",
+   "tema": 1,
+   "enunciado": "¿Qué requisitos se exigen para acceder a la FP básica?",
+   "opciones": [
+    "Tener entre 15 y 17 años, haber superado 3.º de ESO (excepcionalmente 2.º) y contar con propuesta del equipo docente",
+    "Tener entre 16 y 18 años y el título de Graduado en ESO",
+    "Tener 17 años y superar una prueba de acceso específica",
+    "Haber superado 4.º de ESO y contar con el informe de la familia"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real",
+   "explicacion": "La FP básica se dirige a alumnado de 15 a 17 años con 3.º de ESO superado (excepcionalmente 2.º) y propuesta del equipo docente."
+  },
+  {
+   "id": "PCE-X085",
+   "tema": 1,
+   "enunciado": "¿Qué tipo de liderazgo escolar se centra en el proceso de enseñanza-aprendizaje e implica a profesores y familias como agentes clave?",
+   "opciones": [
+    "Compasivo",
+    "Instructivo y educacional",
+    "Resonante",
+    "Burocrático"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Organización y estructura del centro",
+   "origen_tipo": "real",
+   "explicacion": "Es el liderazgo instructivo y educacional (modelo de Duke), centrado en la enseñanza-aprendizaje y con profesores y familias como agentes clave."
+  },
+  {
+   "id": "PCE-X086",
+   "tema": 2,
+   "enunciado": "¿Qué rasgo describe mejor al docente actual frente al transmisor tradicional?",
+   "opciones": [
+    "Es un transmisor que se apoya en el libro de texto y la memoria con autoridad unidireccional",
+    "Es un facilitador que acompaña el desarrollo integral y el pensamiento crítico del alumnado, con mediación emocional",
+    "Es un especialista cuya función se limita a impartir los contenidos de su materia",
+    "Es un gestor de recursos tecnológicos que sustituye la explicación por herramientas digitales"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real",
+   "explicacion": "El docente actual es un facilitador: desarrollo integral, pensamiento crítico y mediación emocional. El transmisor se apoya en el libro de texto, la memoria y la autoridad unidireccional."
+  },
+  {
+   "id": "PCE-X087",
+   "tema": 2,
+   "enunciado": "¿Qué explica en gran parte la inseguridad que siente el profesorado ante su trabajo?",
+   "opciones": [
+    "El cambio radical de sus funciones esenciales, que ya no consisten en transmitir contenidos",
+    "La excesiva autonomía para decidir sobre los contenidos que imparte",
+    "El desconocimiento de los contenidos de su propia materia",
+    "El desajuste entre las exigencias que se le plantean y los recursos y apoyos que recibe"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real",
+   "explicacion": "Una de las principales causas es la distancia entre las exigencias que se le imponen y los recursos o apoyos que recibe. Las funciones esenciales, en cambio, apenas han variado."
+  },
+  {
+   "id": "PCE-X088",
+   "tema": 2,
+   "enunciado": "¿Cuál de las siguientes es una función básica del profesorado según la LOE modificada por la LOMLOE?",
+   "opciones": [
+    "Atender al desarrollo del alumnado en sus dimensiones intelectual, afectiva, psicomotriz, social y moral",
+    "Seleccionar al director o directora del centro",
+    "Aprobar el proyecto de gestión del centro",
+    "Fijar el calendario y la jornada escolar del centro"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real",
+   "explicacion": "Es una de las funciones que enumera la LOE modificada por la LOMLOE: atender al desarrollo intelectual, afectivo, psicomotriz, social y moral del alumnado."
+  },
+  {
+   "id": "PCE-X089",
+   "tema": 2,
+   "enunciado": "¿Quién elabora documentos como el PEC, el plan de convivencia o el POAT?",
+   "opciones": [
+    "Cada docente, de forma individual, en su programación de aula",
+    "La Administración educativa, sin intervención de los órganos del centro",
+    "Los órganos de gobierno correspondientes del centro, con un diseño que suele estar en manos de los equipos directivos",
+    "El departamento de orientación, en exclusiva"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real",
+   "explicacion": "Los elaboran los órganos de gobierno correspondientes del centro, y su diseño suele estar en manos de los equipos directivos."
+  },
+  {
+   "id": "PCE-X090",
+   "tema": 2,
+   "enunciado": "Para evitar la improvisación, ¿qué debe saber el alumnado en cada sesión de clase?",
+   "opciones": [
+    "Solo los contenidos de la sesión y cómo se calificarán",
+    "La programación anual completa y los criterios de promoción de curso",
+    "Únicamente las tareas que deberá entregar y la fecha del siguiente examen",
+    "Qué va a hacer, qué necesitará, qué contenidos aprenderá, cuál es el objetivo y cuánto tiempo tiene para cada tarea"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real",
+   "explicacion": "El alumno debe saber qué va a hacer, qué va a necesitar, qué contenidos aprenderá, cuál es el objetivo y de cuánto tiempo dispone."
+  },
+  {
+   "id": "PCE-X091",
+   "tema": 2,
+   "enunciado": "En su función de mediador en situaciones de conflicto, especialmente como tutor, el docente...",
+   "opciones": [
+    "Impone las medidas correctoras por delegación de la dirección del centro",
+    "Conoce la realidad familiar del alumno y, si interfiere en su desarrollo, intermedia e incluso orienta a la familia",
+    "Suple las carencias afectivas que el alumno tenga en su entorno familiar",
+    "Forma al alumnado de manera integral en todas sus dimensiones"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real",
+   "explicacion": "Como mediador, el docente conoce la realidad familiar e intermedia si interfiere en el desarrollo del alumno. Suplir carencias afectivas corresponde a otra función, la de figura de apoyo familiar."
+  },
+  {
+   "id": "PCE-X092",
+   "tema": 2,
+   "enunciado": "Según la unidad, ¿con qué suelen estar vinculadas las conductas disruptivas del alumnado?",
+   "opciones": [
+    "Con contextos de vulnerabilidad, trayectorias educativas fragmentadas o experiencias previas de exclusión",
+    "Con una exigencia excesiva del currículo de cada etapa",
+    "Con la ausencia de normas de convivencia escritas en el centro",
+    "Con la falta de capacidad intelectual del alumnado"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real",
+   "explicacion": "El tema las vincula con contextos de vulnerabilidad, trayectorias educativas fragmentadas o experiencias previas de exclusión."
+  },
+  {
+   "id": "PCE-X093",
+   "tema": 2,
+   "enunciado": "¿Qué dificultad plantea la jornada continua en las ciudades para el alumnado menor?",
+   "opciones": [
+    "La imposibilidad de ofrecer actividades extraescolares por la tarde",
+    "El mayor cansancio entre las 16:00 y las 17:00 h",
+    "El horario laboral de las familias: si volvieran a casa a las 14:00 h, muchos estarían solos",
+    "La falta de servicio de comedor en todos los centros urbanos"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real",
+   "explicacion": "En las ciudades, el horario laboral de las familias haría que muchos menores estuvieran solos si volvieran a casa a las 14:00 h."
+  },
+  {
+   "id": "PCE-X094",
+   "tema": 2,
+   "enunciado": "¿Qué ventaja aducen los defensores de la jornada continua?",
+   "opciones": [
+    "Que el alumnado pasa menos tiempo sin supervisión adulta",
+    "Que el rendimiento del alumnado es mayor y el cansancio menor que en la jornada partida",
+    "Que se necesita menos coordinación entre las familias y el centro",
+    "Que aumenta el número de horas lectivas del curso"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real",
+   "explicacion": "Sus defensores alegan mayor rendimiento y menos cansancio que en la jornada partida."
+  },
+  {
+   "id": "PCE-X095",
+   "tema": 2,
+   "enunciado": "Según la unidad, ¿en qué consiste mejorar como docente?",
+   "opciones": [
+    "En adaptarse al tipo de alumnado de cada etapa, con sus debilidades y fortalezas, y no solo en usar más herramientas tecnológicas",
+    "En incorporar el mayor número posible de herramientas tecnológicas en cada sesión",
+    "En anticiparse siempre a cualquier cambio social antes de que se produzca",
+    "En centrarse en transmitir el temario completo de su asignatura"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Funciones del profesor en el centro",
+   "origen_tipo": "real",
+   "explicacion": "Mejorar como docente no significa utilizar más herramientas tecnológicas, sino adaptarse al tipo de alumnado de cada etapa, con sus debilidades y fortalezas."
+  },
+  {
+   "id": "PCE-X096",
+   "tema": 3,
+   "enunciado": "¿Qué diferencia al PEC de los planes de centro (convivencia, acción tutorial, atención a la diversidad, mejora)?",
+   "opciones": [
+    "El PEC detalla las actuaciones diarias y los planes fijan la identidad del centro",
+    "El PEC sustituye a los planes en los centros de menor tamaño",
+    "El PEC regula solo el currículo académico y los planes la gestión económica",
+    "El PEC define la identidad institucional y los planes la concretan de forma operativa"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real",
+   "explicacion": "El PEC define la identidad institucional y los distintos planes de centro la concretan de forma operativa."
+  },
+  {
+   "id": "PCE-X097",
+   "tema": 3,
+   "enunciado": "Al diseñar la estructura organizativa de un centro, ¿qué proceso se recomienda?",
+   "opciones": [
+    "Copiar el organigrama de otro centro y asignar las tareas después",
+    "Identificar las tareas y funciones indispensables para los objetivos y, después, determinar las unidades o equipos necesarios",
+    "Crear los órganos previstos en los manuales de la Administración y repartir las funciones más tarde",
+    "Concentrar todas las funciones en el equipo directivo para facilitar la coordinación"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real",
+   "explicacion": "Primero se identifican las tareas y funciones indispensables para los objetivos y después se determinan las unidades o equipos que las llevarán a cabo."
+  },
+  {
+   "id": "PCE-X098",
+   "tema": 3,
+   "enunciado": "¿Cuál es la secuencia correcta de las fases de elaboración del PEC?",
+   "opciones": [
+    "Planificación, diagnosis, motivación y sensibilización, aprobación, adopción de acuerdos y difusión",
+    "Diagnosis, motivación y sensibilización, planificación, difusión, aprobación y adopción de acuerdos",
+    "Motivación y sensibilización, planificación, diagnosis, adopción de acuerdos, aprobación y difusión",
+    "Motivación y sensibilización, diagnosis, planificación, aprobación, adopción de acuerdos y difusión"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real",
+   "explicacion": "El orden del tema es: motivación y sensibilización, planificación, diagnosis, adopción de acuerdos, aprobación y difusión. La planificación va antes que la diagnosis."
+  },
+  {
+   "id": "PCE-X099",
+   "tema": 3,
+   "enunciado": "¿Qué carácter tiene la aprobación del PEC?",
+   "opciones": [
+    "Marca las pautas de partida: el PEC es un proyecto dinámico que nunca se da por cerrado de forma definitiva",
+    "Lo cierra de forma definitiva hasta que cambie la ley educativa",
+    "Corresponde a la Administración educativa sin ratificación de un órgano colegiado",
+    "Solo es necesaria cuando el centro modifica su ideario"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real",
+   "explicacion": "La aprobación solo marca las pautas de partida, porque el PEC es un proyecto dinámico que nunca se da por cerrado de forma definitiva."
+  },
+  {
+   "id": "PCE-X100",
+   "tema": 3,
+   "enunciado": "¿Qué compromisos deben promover los centros según el artículo 121 de la LOE?",
+   "opciones": [
+    "Compromisos entre varios centros para compartir plantilla de profesorado",
+    "Compromisos educativos entre las familias o tutores legales y el centro para mejorar el rendimiento académico",
+    "Compromisos económicos entre las familias y la asociación de madres y padres",
+    "Compromisos entre el Claustro y la Administración sobre los horarios"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real",
+   "explicacion": "Los centros promoverán compromisos educativos entre las familias o tutores legales y el centro para mejorar el rendimiento académico."
+  },
+  {
+   "id": "PCE-X101",
+   "tema": 3,
+   "enunciado": "¿Qué deben evitar los objetivos generales del PEC?",
+   "opciones": [
+    "Las referencias a la orientación académica y personal del alumnado",
+    "La proyección a medio o largo plazo",
+    "Cualquier alusión a las señas de identidad del centro",
+    "Frases genéricas como «alumnos felices» y simples citas de las leyes educativas"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real",
+   "explicacion": "Hay que evitar clichés y frases genéricas como «alumnos felices» y las simples citas de leyes educativas."
+  },
+  {
+   "id": "PCE-X102",
+   "tema": 3,
+   "enunciado": "¿Qué representa la estructura informal de un centro?",
+   "opciones": [
+    "Lo que realmente sucede: relaciones espontáneas, alianzas, redes de afinidad y asunciones compartidas",
+    "Lo que debería suceder según la norma y los documentos institucionales",
+    "El conjunto de órganos unipersonales y colegiados previstos por la ley",
+    "Los servicios complementarios del centro, como comedor y transporte"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real",
+   "explicacion": "La estructura informal es lo que realmente sucede; la formal establece lo que debería suceder según la norma."
+  },
+  {
+   "id": "PCE-X103",
+   "tema": 3,
+   "enunciado": "¿Por qué se dice que la cultura escolar actúa como un «filtro invisible»?",
+   "opciones": [
+    "Porque oculta al equipo directivo las decisiones del Consejo Escolar",
+    "Porque impide que las familias conozcan el ideario del centro",
+    "Porque determina cómo se acoge un nuevo PEC: una cultura individualista puede paralizar una innovación aprobada en el Claustro",
+    "Porque sustituye a la normativa cuando esta no se cumple"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real",
+   "explicacion": "La cultura determina cómo se acoge un nuevo PEC: si es individualista o resistente al cambio, puede paralizar una innovación aprobada en el Claustro."
+  },
+  {
+   "id": "PCE-X104",
+   "tema": 3,
+   "enunciado": "¿Qué es el «celularismo» docente?",
+   "opciones": [
+    "Una organización del profesorado en equipos de nivel muy estructurados",
+    "Un reparto de tareas por departamentos para ahorrar tiempo de coordinación",
+    "Un modelo de formación basado en cursos teóricos descontextualizados",
+    "Una cultura de aislamiento en la que cada profesor trabaja a puerta cerrada en su materia o aula"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real",
+   "explicacion": "El «celularismo» es el aislamiento docente: cada profesor trabaja a puerta cerrada en su materia o aula."
+  },
+  {
+   "id": "PCE-X105",
+   "tema": 3,
+   "enunciado": "¿En qué consiste el planteamiento deductivo de elaboración del PEC?",
+   "opciones": [
+    "En responder a cuestiones muy concretas curriculares, administrativas, organizativas o normativas",
+    "En ejecutar acciones planificadas a corto y medio plazo hacia un ideal de centro",
+    "En construir acuerdos sobre la definición institucional, desde las señas de identidad hasta los propósitos, y ajustarla después al marco curricular",
+    "En combinar elementos de los otros tres planteamientos desde el inicio del proyecto"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+   "origen_tipo": "real",
+   "explicacion": "El planteamiento deductivo parte de acuerdos sobre la definición institucional y luego se ajusta al marco curricular. No se confunde con el inductivo, que responde a cuestiones muy concretas del centro, ni con el de planes específicos."
+  },
+  {
+   "id": "PCE-X106",
+   "tema": 4,
+   "enunciado": "Según la LOMLOE, ¿qué alumnado se considera con necesidad específica de apoyo educativo (NEAE)?",
+   "opciones": [
+    "El que presenta necesidades educativas especiales, retraso madurativo, trastornos de aprendizaje, altas capacidades, incorporación tardía u otras condiciones",
+    "Solo el alumnado con una discapacidad reconocida mediante dictamen",
+    "El alumnado cuyos resultados quedan por debajo de la media del grupo",
+    "El alumnado que repite curso o participa en programas de refuerzo"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real",
+   "explicacion": "La LOMLOE incluye, entre otros, necesidades educativas especiales, retraso madurativo, trastornos de aprendizaje, altas capacidades e incorporación tardía."
+  },
+  {
+   "id": "PCE-X107",
+   "tema": 4,
+   "enunciado": "¿Cuál de estos objetivos de un plan de mejora está formulado según los criterios SMART?",
+   "opciones": [
+    "Mejorar la comprensión lectora del alumnado de la etapa",
+    "Conseguir que todo el alumnado de ESO sea feliz en el centro",
+    "Incrementar un 15 % la comprensión lectora en 1.º de ESO durante el próximo curso mediante metodologías activas",
+    "Elevar los resultados de todas las materias hasta el máximo posible"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real",
+   "explicacion": "Es el único específico, medible y con plazo: un 15 %, en 1.º de ESO y durante el próximo curso."
+  },
+  {
+   "id": "PCE-X108",
+   "tema": 4,
+   "enunciado": "Las medidas correctoras ante el incumplimiento de las normas de convivencia deben ser...",
+   "opciones": [
+    "Sancionadoras, con el fin de reforzar la autoridad del profesorado",
+    "Educativas y recuperadoras, proporcionadas a la falta y respetuosas con los derechos del resto del alumnado",
+    "Idénticas para todo el alumnado, sin considerar sus condiciones personales",
+    "Orientadas a apartar al alumnado implicado de la vida del centro"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real",
+   "explicacion": "Según el art. 124, tendrán carácter educativo y recuperador, serán proporcionadas a la falta y garantizarán los derechos del resto del alumnado."
+  },
+  {
+   "id": "PCE-X109",
+   "tema": 4,
+   "enunciado": "¿Qué ocurre en la fase de premediación de un proceso de mediación escolar?",
+   "opciones": [
+    "Las partes firman un acuerdo escrito y evaluable",
+    "Se generan alternativas de solución mediante lluvia de ideas",
+    "Cada parte expone su vivencia ante la otra con ayuda del parafraseo",
+    "Se acoge a las partes por separado, se valora si el conflicto es mediable y se obtiene su consentimiento voluntario"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real",
+   "explicacion": "En la premediación se acoge a las partes por separado, se evalúa si el conflicto es mediable y se obtiene el consentimiento voluntario."
+  },
+  {
+   "id": "PCE-X110",
+   "tema": 4,
+   "enunciado": "¿Qué actuaciones incluye la prevención secundaria dentro del plan de convivencia?",
+   "opciones": [
+    "Aprendizaje cooperativo y establecimiento participativo de las normas de aula",
+    "Aplicación inmediata de los protocolos de acoso y violencia de género",
+    "Sociogramas, alumnado ayudante o tutoría entre iguales y vigilancia activa en recreos y pasillos",
+    "Elaboración del reglamento de régimen interno"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real",
+   "explicacion": "La prevención secundaria busca la detección precoz: sociogramas, alumnado ayudante o tutoría entre iguales y vigilancia activa. La cooperación en el aula es prevención primaria y los protocolos, terciaria."
+  },
+  {
+   "id": "PCE-X111",
+   "tema": 4,
+   "enunciado": "En el plan de acción de un plan de mejora, ¿qué debe incluir cada actuación?",
+   "opciones": [
+    "Responsables, recursos, temporalización e indicadores de seguimiento",
+    "Presupuesto, calendario escolar y criterios de promoción",
+    "Resultados del curso anterior y objetivos SMART",
+    "Responsables, memoria final y encuestas de satisfacción"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real",
+   "explicacion": "Cada actuación deberá incluir responsables, recursos, temporalización e indicadores de seguimiento."
+  },
+  {
+   "id": "PCE-X112",
+   "tema": 4,
+   "enunciado": "¿Qué documento recoge las conclusiones de la evaluación de la PGA y sirve de punto de partida para el curso siguiente?",
+   "opciones": [
+    "El reglamento de régimen interno",
+    "El proyecto educativo de centro",
+    "El plan de convivencia",
+    "La memoria final de curso"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real",
+   "explicacion": "Las conclusiones de la evaluación de la PGA se incorporan a la memoria final de curso, punto de partida para planificar el curso siguiente."
+  },
+  {
+   "id": "PCE-X113",
+   "tema": 4,
+   "enunciado": "¿Qué establece el artículo 124 de la LOMLOE sobre el coordinador o coordinadora de bienestar y protección?",
+   "opciones": [
+    "Solo es obligatorio en los centros públicos de educación secundaria",
+    "Debe designarse en todos los centros educativos, independientemente de su titularidad",
+    "Lo elige el Consejo Escolar entre los representantes de las familias",
+    "Solo se designa en centros con casos de acoso registrados"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real",
+   "explicacion": "El coordinador o coordinadora de bienestar y protección debe designarse en todos los centros educativos, sea cual sea su titularidad."
+  },
+  {
+   "id": "PCE-X114",
+   "tema": 4,
+   "enunciado": "¿Qué función cumple el departamento de orientación en la promoción del bienestar emocional?",
+   "opciones": [
+    "Aplica las medidas correctoras a las faltas leves",
+    "Elabora el presupuesto de las actividades de orientación",
+    "Asesora técnicamente a profesorado y familias, detecta desajustes de forma precoz y deriva a servicios de salud mental infanto-juvenil si es necesario",
+    "Sustituye al tutor en las sesiones semanales de tutoría"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real",
+   "explicacion": "El departamento asesora a profesorado y familias, detecta de forma precoz los desajustes emocionales y deriva a salud mental infanto-juvenil si la gravedad lo requiere."
+  },
+  {
+   "id": "PCE-X115",
+   "tema": 4,
+   "enunciado": "¿Qué documentos pertenecen al ámbito de la organización y el funcionamiento del centro?",
+   "opciones": [
+    "El plan de acción tutorial y el plan de atención a la diversidad",
+    "Los presupuestos de innovación y mejora del centro",
+    "El proyecto educativo y la concreción curricular",
+    "El reglamento de régimen interno y el plan de convivencia"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Programas en la escuela",
+   "origen_tipo": "real",
+   "explicacion": "Ese ámbito comprende el reglamento de régimen interno y el plan de convivencia. El PEC, la concreción curricular, el PAT y el PAD son de planificación educativa."
+  },
+  {
+   "id": "PCE-X116",
+   "tema": 5,
+   "enunciado": "¿Qué es el plan de orientación académica y profesional (POAP)?",
+   "opciones": [
+    "El documento que coordina las evaluaciones y las juntas de profesores del curso",
+    "El documento estratégico que articula la orientación académica y profesional para ajustar intereses y capacidades a la realidad laboral",
+    "El programa de actividades complementarias y extraescolares de cada grupo",
+    "El registro con los datos académicos y personales de cada alumno de la etapa"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real",
+   "explicacion": "El POAP articula la orientación académica y profesional para que intereses, capacidades y expectativas sintonicen con la realidad laboral."
+  },
+  {
+   "id": "PCE-X117",
+   "tema": 5,
+   "enunciado": "¿Qué características debe reunir el plan de acción tutorial (PAT)?",
+   "opciones": [
+    "Ser concreto y sistematizado, consensuado, contextualizado, flexible y evaluable",
+    "Estar centrado en las necesidades del tutor y mantenerse cerrado durante todo el curso",
+    "Ser elaborado en exclusiva por el orientador y aplicarse de forma uniforme a todos los grupos",
+    "Limitarse a la hora de tutoría, sin vínculo con el currículo"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real",
+   "explicacion": "El PAT debe ser concreto y sistematizado, consensuado, contextualizado, flexible y evaluable, además de integrado en el currículo."
+  },
+  {
+   "id": "PCE-X118",
+   "tema": 5,
+   "enunciado": "En el PAT, ¿quién es el responsable del nivel de curso?",
+   "opciones": [
+    "El equipo directivo, con la colaboración de las familias",
+    "Los tutores de la etapa, con el profesorado de la etapa",
+    "El orientador, que actúa en solitario con cada grupo",
+    "El tutor del grupo-clase, en colaboración con el profesorado del grupo y el departamento de orientación"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real",
+   "explicacion": "En el nivel de curso responde el tutor del grupo-clase, con el profesorado del grupo y el departamento de orientación."
+  },
+  {
+   "id": "PCE-X119",
+   "tema": 5,
+   "enunciado": "¿Cuándo recibe el alumnado de ESO el consejo orientador?",
+   "opciones": [
+    "Solo al finalizar el bachillerato",
+    "Al finalizar 1.º y 3.º de ESO",
+    "Al finalizar 2.º de ESO y, de nuevo, al concluir la etapa",
+    "Únicamente cuando la familia solicita un cambio de itinerario"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real",
+   "explicacion": "Se entrega al finalizar 2.º de ESO y de nuevo al concluir la etapa o la escolarización obligatoria."
+  },
+  {
+   "id": "PCE-X120",
+   "tema": 5,
+   "enunciado": "¿Qué titulación se exige al profesor orientador responsable del departamento de orientación?",
+   "opciones": [
+    "Psicología, pedagogía o psicopedagogía",
+    "Magisterio de educación especial",
+    "Trabajo social o educación social",
+    "Cualquier licenciatura relacionada con la formación y orientación laboral"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real",
+   "explicacion": "Se exige titulación en psicología, pedagogía o psicopedagogía. Magisterio de educación especial es el requisito del profesorado de apoyo."
+  },
+  {
+   "id": "PCE-X121",
+   "tema": 5,
+   "enunciado": "¿De qué tres factores depende la decisión de las familias de implicarse en la educación secundaria?",
+   "opciones": [
+    "Del nivel de estudios, el horario laboral y la distancia al centro",
+    "De la construcción de su rol parental, su sentido de eficacia y las invitaciones explícitas del centro y del profesorado",
+    "De las calificaciones, la edad y la conducta de su hijo o hija",
+    "De su pertenencia al AMPA, al Consejo Escolar o al Claustro"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real",
+   "explicacion": "Según Hoover-Dempsey y Sandler (2005), depende del rol parental, del sentido de eficacia y de las invitaciones explícitas del centro y del profesorado."
+  },
+  {
+   "id": "PCE-X122",
+   "tema": 5,
+   "enunciado": "¿Qué pilar de la confianza escuela-familia exige coherencia entre los acuerdos de la tutoría y las acciones posteriores en el aula o en la junta de profesores?",
+   "opciones": [
+    "Benevolencia",
+    "Competencia profesional",
+    "Fiabilidad",
+    "Respeto"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real",
+   "explicacion": "La fiabilidad consiste en mantener la coherencia entre los acuerdos de la tutoría y las acciones posteriores."
+  },
+  {
+   "id": "PCE-X123",
+   "tema": 5,
+   "enunciado": "¿Qué estructura requiere la entrevista tutorial con las familias?",
+   "opciones": [
+    "Conversación espontánea y sin datos previos, para no condicionar a la familia",
+    "Exposición de las calificaciones, comunicación de las conductas disruptivas y cierre de la reunión",
+    "Entrevista dirigida por el orientador, con el tutor como mero observador",
+    "Preparación previa con datos del equipo docente, acogida empática, análisis de fortalezas y áreas de mejora, compromisos compartidos y seguimiento"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real",
+   "explicacion": "Requiere una estructura formalizada: preparación con datos del equipo docente, acogida empática, análisis conjunto, compromisos y seguimiento."
+  },
+  {
+   "id": "PCE-X124",
+   "tema": 5,
+   "enunciado": "¿Cuál de estos es un instrumento de observación directa del alumnado?",
+   "opciones": [
+    "El portafolio o registro acumulativo",
+    "El registro anecdótico o de incidencias",
+    "El cuaderno de tutoría",
+    "El cuaderno de clase"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real",
+   "explicacion": "El registro anecdótico es de observación directa; el portafolio y los cuadernos son de observación indirecta."
+  },
+  {
+   "id": "PCE-X125",
+   "tema": 5,
+   "enunciado": "¿Qué aporta la tutoría entre iguales (peer tutoring)?",
+   "opciones": [
+    "Aprendizaje cognitivo, metacognitivo y psicoafectivo, tanto para quien actúa de tutor como para el tutorado",
+    "Beneficios solo para el tutorado, que recibe el apoyo de un compañero",
+    "La sustitución de la acción tutorial del profesor por la del alumnado",
+    "Un aprendizaje exclusivamente cognitivo basado en la repetición"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+   "origen_tipo": "real",
+   "explicacion": "La tutoría entre iguales ofrece aprendizaje cognitivo, metacognitivo y psicoafectivo tanto al tutor como al tutorado."
+  },
+  {
+   "id": "PCE-X126",
+   "tema": 6,
+   "enunciado": "¿Cuál es la misión de la didáctica como disciplina teórica?",
+   "opciones": [
+    "Organizar y secuenciar los contenidos del currículo oficial de cada etapa",
+    "Medir el rendimiento académico del alumnado mediante pruebas estandarizadas",
+    "Describir las prácticas de enseñanza, explicarlas y fundamentar normas para resolver los problemas que plantean al profesorado",
+    "Elaborar los recursos didácticos propios de cada asignatura"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real",
+   "explicacion": "Según De Camilloni (2007), la didáctica describe y explica las prácticas de enseñanza y fundamenta normas para resolver los problemas que plantean a los profesores."
+  },
+  {
+   "id": "PCE-X127",
+   "tema": 6,
+   "enunciado": "En la clase invertida (flipped classroom), ¿cómo se reparte el trabajo?",
+   "opciones": [
+    "La explicación teórica se realiza íntegramente en clase y las tareas prácticas se hacen en casa",
+    "El alumnado trabaja de forma individual en clase sin orientación del docente",
+    "La sesión presencial se dedica a observar a modelos expertos y a repetir sus procedimientos",
+    "El alumnado estudia los materiales de forma autónoma fuera del aula y el tiempo de clase se dedica a casos, problemas y proyectos con acompañamiento docente"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real",
+   "explicacion": "La teoría se estudia de forma autónoma fuera del aula y el tiempo de clase se dedica a casos, problemas y actividades prácticas con apoyo docente."
+  },
+  {
+   "id": "PCE-X128",
+   "tema": 6,
+   "enunciado": "¿Qué enfoque psicopedagógico resalta el contexto social y entiende el aprendizaje como participación en prácticas sociales y culturales?",
+   "opciones": [
+    "Socioculturalismo",
+    "Conductismo",
+    "Cognitivismo",
+    "Humanismo"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real",
+   "explicacion": "El socioculturalismo resalta el contexto social y entiende que aprender implica participar en prácticas sociales y culturales."
+  },
+  {
+   "id": "PCE-X129",
+   "tema": 6,
+   "enunciado": "En el modelo 3P, ¿cuáles son los factores presagio?",
+   "opciones": [
+    "La interacción entre estudiantes y entre estudiantes y profesores",
+    "El estudiante, el profesor y el contexto",
+    "Los resultados cuantitativos y cualitativos de la actividad didáctica",
+    "El clima de aula, la comunicación y la motivación"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real",
+   "explicacion": "Los factores presagio son previos a la interacción didáctica: estudiante, profesor y contexto. Las interacciones son proceso y los resultados, producto."
+  },
+  {
+   "id": "PCE-X130",
+   "tema": 6,
+   "enunciado": "¿Qué cuatro factores median la transmisión de las expectativas del docente a su conducta en el aula (efecto Pigmalión)?",
+   "opciones": [
+    "Rúbricas, coevaluación, normas de aula y tiempos de espera",
+    "Estudiante, profesor, contexto y producto",
+    "Observación, demostración, memorización y reproducción",
+    "Clima socioemocional y comunicación no verbal, información que se ofrece, oportunidades de respuesta y retroalimentación"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real",
+   "explicacion": "Los cuatro factores son el clima socioemocional y la comunicación no verbal, la información que se ofrece, las oportunidades de respuesta y la retroalimentación."
+  },
+  {
+   "id": "PCE-X131",
+   "tema": 6,
+   "enunciado": "Un docente establece las normas de forma unilateral y da opción a los alumnos de intervenir, pero sin comprometerse a modificarlas. ¿Qué estilo disciplinario aplica?",
+   "opciones": [
+    "Disciplina consensuada",
+    "Disciplina impuesta",
+    "Disciplina aceptada",
+    "Autodisciplina"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real",
+   "explicacion": "Es la disciplina aceptada. En la impuesta no hay posibilidad de intervención y en la consensuada las normas se deciden entre todos."
+  },
+  {
+   "id": "PCE-X132",
+   "tema": 6,
+   "enunciado": "¿Qué afirmación describe el estilo educativo crítico?",
+   "opciones": [
+    "Prioriza la atención al alumnado de mayor rendimiento y actúa como juez",
+    "Defiende la equidad absoluta y sostiene que las iniciativas individuales no bastan sin una transformación estructural del sistema",
+    "Se muestra permeable a la Escuela Nueva y se repliega si el entorno no se compromete",
+    "Toma el libro de texto como eje exclusivo y percibe la innovación como amenaza"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real",
+   "explicacion": "El estilo crítico se rige por la equidad absoluta y considera insuficientes las iniciativas individuales sin una transformación estructural del sistema (Trillo, 1994)."
+  },
+  {
+   "id": "PCE-X133",
+   "tema": 6,
+   "enunciado": "¿Cómo debe estructurarse la presentación de una clase expositiva?",
+   "opciones": [
+    "Introducción, desarrollo y cierre con un pequeño repaso de lo explicado",
+    "Demostración, ejercitación guiada y evaluación",
+    "Motivación, práctica cooperativa y autoevaluación",
+    "Planteamiento de un problema, debate y síntesis elaborada por el alumnado"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real",
+   "explicacion": "La clase expositiva se organiza en introducción, desarrollo y cierre, con un pequeño repaso final de lo explicado."
+  },
+  {
+   "id": "PCE-X134",
+   "tema": 6,
+   "enunciado": "Ante un procedimiento complejo, ¿qué estrategia recomienda la unidad para una demostración?",
+   "opciones": [
+    "Mostrar varias alternativas a la vez para que el alumnado elija",
+    "Presentarlo completo una sola vez para evitar interrupciones",
+    "Fragmentar la enseñanza en pequeñas unidades y presentar un único camino lineal, sin desvíos",
+    "Dejar que el alumnado lo descubra sin un modelo previo"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real",
+   "explicacion": "Conviene fragmentar la enseñanza en pequeñas unidades y presentar un único camino lineal, sin desvíos ni alternativas que confundan."
+  },
+  {
+   "id": "PCE-X135",
+   "tema": 6,
+   "enunciado": "¿Qué características deben tener las rutinas de colaboración entre el profesorado?",
+   "opciones": [
+    "Obligatorias, reguladas por la Administración y orientadas al control",
+    "Espontáneas, voluntarias y orientadas al desarrollo",
+    "Puntuales, impuestas por la dirección y orientadas a los resultados",
+    "Formales, limitadas a las reuniones de departamento y orientadas a la evaluación"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Didáctica y estrategias en el aula",
+   "origen_tipo": "real",
+   "explicacion": "Según Hargreaves (1998), deben ser espontáneas, voluntarias y orientadas al desarrollo; no pueden surgir por imposición administrativa."
+  },
+  {
+   "id": "PCE-X136",
+   "tema": 7,
+   "enunciado": "¿Para qué sirven los protocolos institucionales de actuación en un centro educativo?",
+   "opciones": [
+    "Para reemplazar el plan de convivencia cuando el centro cuenta con pocos recursos",
+    "Para trasladar la responsabilidad de proteger al alumnado a organismos externos",
+    "Para simplificar los trámites administrativos del centro y evitar la burocracia",
+    "Para garantizar una respuesta coordinada, rigurosa y reglada ante situaciones de riesgo o vulneración de derechos del alumnado"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real",
+   "explicacion": "Los protocolos son una red de protección y garantía de derechos: ofrecen una respuesta reglada, rigurosa y coordinada ante situaciones de riesgo o violencia."
+  },
+  {
+   "id": "PCE-X137",
+   "tema": 7,
+   "enunciado": "¿Qué distingue al acoso escolar de otras conductas violentas puntuales entre estudiantes?",
+   "opciones": [
+    "Forma parte de un proceso que se repite y se prolonga en el tiempo contra una víctima indefensa que no puede salir sola de la situación",
+    "Exige siempre agresiones físicas, que suponen la mayoría de los casos",
+    "Se produce únicamente entre alumnado de cursos distintos",
+    "Ocurre solo en el entorno digital, a través de redes sociales"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real",
+   "explicacion": "El acoso no es un hecho aislado: se repite y se prolonga en el tiempo contra una víctima indefensa que no puede salir por sí misma de la situación."
+  },
+  {
+   "id": "PCE-X138",
+   "tema": 7,
+   "enunciado": "En el protocolo de acoso escolar, ¿qué se hace si tras la recogida de datos no hay indicios suficientes o no son concluyentes?",
+   "opciones": [
+    "Se cierra el protocolo sin más actuaciones",
+    "Se inicia directamente el procedimiento disciplinario",
+    "Se planifica una nueva observación con registro y seguimiento durante un máximo de quince días, con medidas organizativas y de vigilancia provisionales",
+    "Se deriva el caso a la Fiscalía sin esperar más información"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real",
+   "explicacion": "Se planifica una nueva observación, con registro y seguimiento, durante un máximo de quince días y con medidas organizativas y de vigilancia provisionales."
+  },
+  {
+   "id": "PCE-X139",
+   "tema": 7,
+   "enunciado": "En el protocolo ante posibles autolesiones, ¿qué medidas de vigilancia se plantean en el centro?",
+   "opciones": [
+    "Aislar al alumno del grupo-clase mientras dure el protocolo",
+    "Control en vestuarios, baños y comedores, donde el alumno debe ir acompañado, e información al Claustro de la apertura del protocolo",
+    "Comunicar la situación solo a la familia, sin informar al profesorado",
+    "Iniciar de forma inmediata un procedimiento disciplinario"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real",
+   "explicacion": "Se controlan vestuarios, baños y comedores, adonde el alumno debe ir acompañado, y se informa al Claustro de la apertura del protocolo."
+  },
+  {
+   "id": "PCE-X140",
+   "tema": 7,
+   "enunciado": "¿Quiénes forman la comisión técnica que valora los indicios en el protocolo de violencia de género?",
+   "opciones": [
+    "El equipo directivo, la tutoría, la persona responsable de coeducación y el departamento de orientación",
+    "El director, el Claustro completo y los representantes de las familias",
+    "El orientador, el servicio de inspección y las fuerzas de seguridad",
+    "El Consejo Escolar en pleno y el coordinador de bienestar"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real",
+   "explicacion": "La comisión técnica la componen el equipo directivo, la tutoría, la persona responsable de coeducación y el departamento de orientación."
+  },
+  {
+   "id": "PCE-X141",
+   "tema": 7,
+   "enunciado": "¿Cuál es una actividad del Plan Director para la convivencia y mejora de la seguridad en los centros educativos?",
+   "opciones": [
+    "La elaboración del plan de convivencia de cada centro por agentes policiales",
+    "La imposición de sanciones disciplinarias al alumnado implicado",
+    "La evaluación de la competencia profesional del profesorado",
+    "Sesiones educativas para el alumnado y charlas para el profesorado impartidas por profesionales policiales"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real",
+   "explicacion": "El Plan Director incluye sesiones educativas para el alumnado, impartidas por profesionales policiales, y charlas dirigidas al profesorado."
+  },
+  {
+   "id": "PCE-X142",
+   "tema": 7,
+   "enunciado": "¿Qué tipo de conflicto es el núcleo sobre el que operan las teorías de mediación habituales?",
+   "opciones": [
+    "El intrapersonal, dentro del propio individuo",
+    "El intragrupal, dentro de un grupo pequeño",
+    "El interpersonal, entre dos o más personas",
+    "El intergrupal, entre colectivos grandes"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real",
+   "explicacion": "El conflicto interpersonal, entre dos o más personas, es el núcleo sobre el que operan las teorías de mediación habituales."
+  },
+  {
+   "id": "PCE-X143",
+   "tema": 7,
+   "enunciado": "¿Qué función cumple el Observatorio Estatal de la Convivencia Escolar?",
+   "opciones": [
+    "Gestiona los protocolos de acoso de cada centro",
+    "Es un órgano colegiado asesor que diagnostica, analiza y propone estrategias para mejorar la convivencia",
+    "Sanciona a los centros que incumplen su plan de convivencia",
+    "Designa a los coordinadores de bienestar y protección"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real",
+   "explicacion": "Es un órgano colegiado y asesor que diagnostica, analiza y propone estrategias para mejorar la convivencia."
+  },
+  {
+   "id": "PCE-X144",
+   "tema": 7,
+   "enunciado": "¿Qué modelo de intervención didáctica inclusiva considera modificables la mayoría de las diferencias de aprendizaje y planifica un método que compense las desigualdades de partida?",
+   "opciones": [
+    "Modelo compensatorio",
+    "Modelo de adaptación a las diferencias del estudiante",
+    "Modelo de desarrollo de la individualidad",
+    "Modelo adaptativo o inclusivo"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real",
+   "explicacion": "El modelo compensatorio considera modificables la mayoría de las diferencias e intenta compensar las desigualdades de partida."
+  },
+  {
+   "id": "PCE-X145",
+   "tema": 7,
+   "enunciado": "¿Qué riesgo corren los protocolos si se abordan de forma aislada, sin conexión con los demás bloques?",
+   "opciones": [
+    "El moralismo abstracto, inoperante en la práctica diaria del aula",
+    "La reducción del clima escolar a un mero control disciplinario",
+    "La burocratización y la desconexión con la realidad preventiva de la labor docente",
+    "Delegar la atención a la diversidad exclusivamente en especialistas"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "De la educación en valores a la convivencia en el centro",
+   "origen_tipo": "real",
+   "explicacion": "Abordados de forma aislada, los protocolos corren el riesgo de burocratizarse y desconectarse de la realidad preventiva. El control disciplinario es el riesgo del bloque de convivencia."
+  },
+  {
+   "id": "PCE-X146",
+   "tema": 8,
+   "enunciado": "Según el parámetro de medición, ¿qué tipo de evaluación compara el rendimiento actual del estudiante con sus propios resultados previos?",
+   "opciones": [
+    "Evaluación ipsativa",
+    "Evaluación basada en objetivos",
+    "Evaluación referenciada en la norma",
+    "Evaluación diagnóstica"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real",
+   "explicacion": "La evaluación ipsativa compara el rendimiento actual con los propios resultados previos; la normativa lo compara con el de un grupo de referencia."
+  },
+  {
+   "id": "PCE-X147",
+   "tema": 8,
+   "enunciado": "En el diseño curricular competencial, ¿qué papel cumplen los criterios de evaluación?",
+   "opciones": [
+    "Establecen la ponderación de cada actividad en la nota final",
+    "Son los referentes operativos que definen los desempeños esperados y el grado de integración de los saberes básicos",
+    "Son las herramientas físicas con las que se recogen los datos",
+    "Indican los medios y pruebas con los que se obtienen las evidencias"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real",
+   "explicacion": "Los criterios son los referentes operativos: definen el grado de integración de los saberes básicos e indican los desempeños esperados."
+  },
+  {
+   "id": "PCE-X148",
+   "tema": 8,
+   "enunciado": "Según la LOMLOE, ¿cómo debe ser la evaluación y cómo se decide la titulación, promoción y permanencia?",
+   "opciones": [
+    "Sumativa, cuantitativa y comparativa; con decisión del tutor tras oír al equipo docente",
+    "Continua, sumativa y selectiva; con decisión de la dirección previo informe de la inspección",
+    "Diagnóstica, acreditativa y normativa; con decisión del Claustro por mayoría simple",
+    "Continua, formativa e integradora; con decisión colegiada por mayoría de dos tercios"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real",
+   "explicacion": "La evaluación debe ser continua, formativa e integradora, y la decisión de titulación, promoción y permanencia es colegiada, por mayoría de dos tercios."
+  },
+  {
+   "id": "PCE-X149",
+   "tema": 8,
+   "enunciado": "¿Qué tipo de feedback tiene un impacto muy alto y es ideal en bachillerato y FP porque desarrolla la autonomía?",
+   "opciones": [
+    "El centrado en la persona: «Eres muy inteligente»",
+    "El centrado en la calificación: «Tienes un 4, estudia más»",
+    "El centrado en la autorregulación: «¿Qué estrategia de búsqueda puedes utilizar para verificar este dato?»",
+    "El centrado en el resultado: «La respuesta 3 está mal; la correcta es la B»"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real",
+   "explicacion": "El feedback centrado en la autorregulación tiene un impacto muy alto: desarrolla la autonomía y el pensamiento crítico."
+  },
+  {
+   "id": "PCE-X150",
+   "tema": 8,
+   "enunciado": "¿Qué uso de la evaluación de programas consiste en un análisis retrospectivo de proyectos ya concluidos, dirigido a promotores, responsables políticos y público en general?",
+   "opciones": [
+    "Perfeccionamiento",
+    "Recapitulación",
+    "Ejemplificación",
+    "Autoevaluación"
+   ],
+   "correcta": 1,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real",
+   "explicacion": "La recapitulación es el análisis retrospectivo de programas ya concluidos. El perfeccionamiento se dirige sobre todo al profesorado."
+  },
+  {
+   "id": "PCE-X151",
+   "tema": 8,
+   "enunciado": "Según la unidad, ¿cómo tiende a percibirse hoy la memoria de centro?",
+   "opciones": [
+    "Como un trámite administrativo rutinario que enumera actividades sin propiciar la crítica reflexiva ni la innovación",
+    "Como la principal herramienta de reflexión crítica del profesorado",
+    "Como una evaluación externa impuesta por la inspección educativa",
+    "Como un registro individual de la práctica de cada docente"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real",
+   "explicacion": "La memoria de centro tiende a percibirse como un trámite administrativo rutinario, sin crítica reflexiva ni innovación."
+  },
+  {
+   "id": "PCE-X152",
+   "tema": 8,
+   "enunciado": "¿Qué indicador de calidad educativa valora la seguridad, el bienestar, la disciplina y la participación dentro del centro?",
+   "opciones": [
+    "Equidad e inclusión",
+    "Implicación de la comunidad y las familias",
+    "Competencia y desarrollo docente",
+    "Clima escolar y convivencia"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real",
+   "explicacion": "El indicador de clima escolar y convivencia valora la seguridad, el bienestar, la disciplina y la participación dentro del centro."
+  },
+  {
+   "id": "PCE-X153",
+   "tema": 8,
+   "enunciado": "¿Qué modelo de eficacia docente mide la calidad por el grado de discrepancia entre los resultados obtenidos y los objetivos fijados con antelación?",
+   "opciones": [
+    "Modelo de utilización de recursos",
+    "Modelo de rendición de cuentas",
+    "Modelo de tarea y objetivos",
+    "Modelo de aprendizaje continuo"
+   ],
+   "correcta": 2,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real",
+   "explicacion": "El modelo de tarea y objetivos mide la discrepancia entre los resultados obtenidos y los objetivos fijados con anterioridad."
+  },
+  {
+   "id": "PCE-X154",
+   "tema": 8,
+   "enunciado": "En el ejemplo de la unidad sobre medios, técnicas e instrumentos, ¿qué es una técnica de evaluación?",
+   "opciones": [
+    "La observación directa por parte del docente (heteroevaluación)",
+    "La exposición oral ante el gran grupo",
+    "La lista de cotejo",
+    "La ponderación porcentual de cada actividad en la nota"
+   ],
+   "correcta": 0,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real",
+   "explicacion": "En el ejemplo del tema, la observación directa es la técnica, la exposición oral es el medio y la lista de cotejo, el instrumento."
+  },
+  {
+   "id": "PCE-X155",
+   "tema": 8,
+   "enunciado": "¿Qué ejemplo ilustra la evaluación sumativa según la unidad?",
+   "opciones": [
+    "Un test inicial de matemáticas al comenzar el curso",
+    "La corrección de trabajos o exámenes parciales durante el aprendizaje",
+    "Un diario de aprendizaje elaborado por el propio estudiante",
+    "La prueba de acceso a la universidad (PAU), que valora el conocimiento al final de un proceso"
+   ],
+   "correcta": 3,
+   "origen": "Test repaso PCE UD1-UD8.docx",
+   "tema_titulo": "Evaluación educativa",
+   "origen_tipo": "real",
+   "explicacion": "La PAU solo pretende valorar el conocimiento al final de un proceso, no mejorar la enseñanza-aprendizaje."
   }
  ]
 }
