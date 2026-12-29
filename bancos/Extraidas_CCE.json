@@ -343,7 +343,7 @@
     "Organización del sistema educativo.",
     "Escolarización obligatoria hasta los 14 años."
    ],
-   "correcta": 0,
+   "correcta": 3,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
    "origen_tipo": "real"
@@ -355,7 +355,7 @@
    "opciones": [
     "La libertad de cátedra.",
     "La secularización educativa.",
-    "xC) La centralización universitaria y el control absolutista.",
+    "La centralización universitaria y el control absolutista.",
     "La enseñanza mixta."
    ],
    "correcta": 2,
@@ -673,7 +673,7 @@
     "El Gobierno, previa consulta a las comunidades autónomas.",
     "Las diputaciones provinciales."
    ],
-   "correcta": 1,
+   "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
    "origen_tipo": "real"
@@ -718,7 +718,7 @@
     "Competencias específicas.",
     "Métodos pedagógicos."
    ],
-   "correcta": 0,
+   "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
    "origen_tipo": "real"
@@ -1333,7 +1333,7 @@
     "Calendario de exámenes trimestrales.",
     "Plantilla de corrección docente."
    ],
-   "correcta": 2,
+   "correcta": 0,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
    "origen_tipo": "real"
@@ -1378,7 +1378,7 @@
     "Sustituir el Proyecto Educativo de Centro.",
     "Recoger decisiones organizativas del curso."
    ],
-   "correcta": 0,
+   "correcta": 2,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
    "origen_tipo": "real"
@@ -1393,7 +1393,7 @@
     "Los equipos de inspección.",
     "Las familias."
    ],
-   "correcta": 3,
+   "correcta": 0,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
    "origen_tipo": "real"
@@ -1408,7 +1408,7 @@
     "Reglamento de Régimen Interno.",
     "Programación didáctica."
    ],
-   "correcta": 1,
+   "correcta": 3,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
    "origen_tipo": "real"
@@ -1659,7 +1659,7 @@
    "enunciado": "Según el artículo 6 de la LOMLOE, las Administraciones educativas revisarán periódicamente los currículos para:",
    "opciones": [
     "Reducir el número de competencias específicas.",
-    "xb) Adaptarlos a los avances del conocimiento y nuevas exigencias sociales.",
+    "Adaptarlos a los avances del conocimiento y nuevas exigencias sociales.",
     "Homogeneizarlos internacionalmente.",
     "Sustituir los saberes básicos por contenidos."
    ],
@@ -1674,7 +1674,7 @@
    "enunciado": "¿Cuál de las siguientes materias NO aparece entre las comunes de 1.º a 3.º de ESO?",
    "opciones": [
     "Tecnología y Digitalización.",
-    "xb) Economía y Emprendimiento.",
+    "Economía y Emprendimiento.",
     "Física y Química.",
     "Música."
    ],
@@ -1690,7 +1690,7 @@
    "opciones": [
     "La elección de itinerarios universitarios exclusivamente.",
     "La incorporación a la vida laboral únicamente.",
-    "xc) Los estudios postobligatorios y la incorporación a la vida laboral.",
+    "Los estudios postobligatorios y la incorporación a la vida laboral.",
     "La preparación de la EBAU."
    ],
    "correcta": 2,
@@ -1718,7 +1718,7 @@
    "tema": 5,
    "enunciado": "Según Ferreres y González Soto (2006), los objetivos son:",
    "opciones": [
-    "xa) Referentes para evaluar competencias específicas.",
+    "Referentes para evaluar competencias específicas.",
     "Los elementos de mayor poder decisorio del diseño educativo.",
     "Instrumentos de evaluación continua.",
     "Estrategias metodológicas."
@@ -2774,7 +2774,7 @@
     "LOGSE",
     "LODE"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
    "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
@@ -2820,7 +2820,7 @@
     "Los catedráticos del krausismo",
     "Los profesores de la escuela pública."
    ],
-   "correcta": 2,
+   "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
    "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
@@ -3229,7 +3229,7 @@
     "Proyecto Educativo de Centro.",
     "Adaptación curricular significativa."
    ],
-   "correcta": 1,
+   "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
    "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
@@ -3309,7 +3309,7 @@
     "Tercer nivel de concreción curricular.",
     "Cuarto nivel de concreción curricular."
    ],
-   "correcta": 1,
+   "correcta": 3,
    "origen": "Test difícil (50 preguntas).docx",
    "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
@@ -3432,7 +3432,7 @@
    "tema": 6,
    "enunciado": "En cuarto de ESO, el alumnado debe cursar necesariamente:",
    "opciones": [
-    "xa) Economía y Emprendimiento.",
+    "Economía y Emprendimiento.",
     "Matemáticas A o B.",
     "Latín.",
     "Tecnología."
@@ -3613,7 +3613,7 @@
     "Alumnado con adquisición rápida de contenidos.",
     "Familias y tutores legales."
    ],
-   "correcta": 0,
+   "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
    "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
