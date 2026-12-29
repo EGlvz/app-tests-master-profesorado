@@ -4258,6 +4258,566 @@
    "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
    "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X280",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "Según el preámbulo de la LOMLOE, ¿cuál es el objetivo último de los enfoques que adopta la ley?",
+   "opciones": [
+    "Reforzar la autonomía financiera de los centros.",
+    "Reforzar la equidad y la capacidad inclusiva del sistema.",
+    "Reforzar las pruebas externas al final de cada etapa.",
+    "Reforzar la especialización temprana del alumnado."
+   ],
+   "correcta": 1,
+   "explicacion": "El preámbulo señala como objetivo último reforzar la equidad y la capacidad inclusiva del sistema, con la educación comprensiva como eje vertebrador.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X281",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "¿En qué año se aprobó la LOMLOE?",
+   "opciones": [
+    "2013",
+    "2022",
+    "2006",
+    "2020"
+   ],
+   "correcta": 3,
+   "explicacion": "Es la Ley Orgánica 3/2020, de 29 de diciembre. La LOE es de 2006 y la LOMCE, de 2013.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X282",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "¿En qué artículo de la LOE, modificada por la LOMLOE, se recogen los principios del sistema educativo español?",
+   "opciones": [
+    "Artículo 1",
+    "Artículo 27",
+    "Artículo 6",
+    "Artículo 125"
+   ],
+   "correcta": 0,
+   "explicacion": "Los principios figuran en el artículo 1 de la LOE. El artículo 27 es el de la Constitución, el 6 trata del currículo y el 125, de la PGA.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X283",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "¿A cuántos artículos de la LOE afecta la LOMLOE, modificándolos parcialmente o dándoles nueva redacción?",
+   "opciones": [
+    "67",
+    "99",
+    "77",
+    "19"
+   ],
+   "correcta": 2,
+   "explicacion": "La LOMLOE tiene un artículo único con noventa y nueve apartados que modifican setenta y siete artículos de la LOE.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X284",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "¿Qué garantiza el principio de equidad recogido en el artículo 1 de la LOE?",
+   "opciones": [
+    "La obtención del mismo título por todo el alumnado.",
+    "La igualdad de oportunidades para el pleno desarrollo de la personalidad.",
+    "La uniformidad de los métodos de enseñanza en todos los centros.",
+    "La gratuidad de todas las enseñanzas no universitarias."
+   ],
+   "correcta": 1,
+   "explicacion": "El temario define la equidad como la que garantiza la igualdad de oportunidades para el pleno desarrollo de la personalidad.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X285",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "¿Qué ley dejó sin efecto la LOMCE?",
+   "opciones": [
+    "La LOE.",
+    "La LOCE.",
+    "La LOMLOE.",
+    "La LOGSE."
+   ],
+   "correcta": 2,
+   "explicacion": "La LOMLOE, de 2020, deja sin efecto la LOMCE y modifica la LOE.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X286",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "Entre los principios del sistema educativo actual, la educación se concibe como:",
+   "opciones": [
+    "Un aprendizaje permanente.",
+    "Una preparación exclusiva para el empleo.",
+    "Una etapa limitada a la infancia.",
+    "Un servicio reservado a la enseñanza pública."
+   ],
+   "correcta": 0,
+   "explicacion": "El artículo 1 de la LOE recoge «la concepción de la educación como un aprendizaje permanente».",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X287",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "¿Cómo consideran la función docente los principios del sistema educativo español?",
+   "opciones": [
+    "Como una función subordinada a las decisiones de las corporaciones locales.",
+    "Como una tarea técnica limitada a aplicar los decretos de currículo.",
+    "Como una labor evaluada únicamente por los resultados del alumnado.",
+    "Como factor esencial de la calidad de la educación, con reconocimiento social y apoyo a su tarea."
+   ],
+   "correcta": 3,
+   "explicacion": "La letra m) del artículo 1 de la LOE incluye la función docente como factor esencial de la calidad, el reconocimiento social del profesorado y el apoyo a su tarea.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X288",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "En materia de relaciones entre Administraciones, los principios del artículo 1 de la LOE incluyen:",
+   "opciones": [
+    "La gestión exclusiva de la educación por los ayuntamientos.",
+    "La gestión exclusiva de la educación por el Estado.",
+    "La competencia entre comunidades autónomas por los recursos.",
+    "La cooperación entre el Estado y las comunidades autónomas."
+   ],
+   "correcta": 3,
+   "explicacion": "El artículo 1 recoge la cooperación entre el Estado y las comunidades autónomas, y también con las corporaciones locales.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X289",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "Con la LOMLOE, la materia de Educación en Valores Cívicos y Éticos:",
+   "opciones": [
+    "Se elimina de la ESO.",
+    "Se cursa en uno de los cursos de la ESO.",
+    "Se cursa solo como alternativa a Religión.",
+    "Se cursa únicamente en Bachillerato."
+   ],
+   "correcta": 1,
+   "explicacion": "Se cursa en uno de los cursos de la ESO, sin configurarse como alternativa directa a Religión.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X290",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "El compromiso de la LOMLOE con el desarrollo sostenible se plantea de acuerdo con:",
+   "opciones": [
+    "El proyecto DeSeCo.",
+    "El proyecto CHEERS.",
+    "La Agenda 2030.",
+    "El Informe Delors."
+   ],
+   "correcta": 2,
+   "explicacion": "Uno de los valores de la LOMLOE es el compromiso con el desarrollo sostenible, de acuerdo con la Agenda 2030.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X291",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "¿Qué eliminó la LOMLOE en relación con la obtención de los títulos de ESO y Bachillerato?",
+   "opciones": [
+    "Las pruebas finales de etapa.",
+    "Los programas de diversificación curricular.",
+    "Los ciclos en Primaria.",
+    "Las enseñanzas mínimas."
+   ],
+   "correcta": 0,
+   "explicacion": "Se eliminan las pruebas finales o reválidas que había introducido la LOMCE. La diversificación y los ciclos de Primaria, en cambio, se recuperan.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X292",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "¿Para qué se establece la flexibilidad como principio del sistema educativo?",
+   "opciones": [
+    "Para adecuar la educación a la diversidad del alumnado y a los cambios que experimenta la sociedad.",
+    "Para sustituir la evaluación por la autoevaluación del alumnado.",
+    "Para reducir las enseñanzas mínimas fijadas por el Estado.",
+    "Para que cada centro decida qué etapas son obligatorias."
+   ],
+   "correcta": 0,
+   "explicacion": "La flexibilidad permite adecuar la educación a las aptitudes, intereses, expectativas y necesidades del alumnado, y a los cambios del alumnado y la sociedad.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X293",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "El principio de cumplimiento efectivo de los derechos de la infancia se remite a lo establecido en:",
+   "opciones": [
+    "La Recomendación europea sobre competencias clave.",
+    "La Constitución de 1812.",
+    "La Convención sobre los Derechos del Niño.",
+    "El Real Decreto 217/2022."
+   ],
+   "correcta": 2,
+   "explicacion": "El artículo 1 de la LOE, modificado por la LOMLOE, se remite a la Convención sobre los Derechos del Niño.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X294",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "El enfoque transversal que plantea la LOMLOE está orientado a que todo el alumnado:",
+   "opciones": [
+    "Elija su especialidad antes de la ESO.",
+    "Tenga garantías de éxito en la educación.",
+    "Supere una prueba externa común.",
+    "Siga un mismo itinerario hasta el Bachillerato."
+   ],
+   "correcta": 1,
+   "explicacion": "Se busca el éxito de todo el alumnado mediante la mejora continua de los centros y una mayor personalización del aprendizaje.",
+   "origen": "Daypo - Currículos y complementos Tema 2 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X295",
+   "tema": 2,
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "enunciado": "¿Qué ley orgánica de 2013 reformó parcialmente la LOE sin sustituirla?",
+   "opciones": [
+    "La LOMLOE.",
+    "La LODE.",
+    "La LOCE.",
+    "La LOMCE."
+   ],
+   "correcta": 3,
+   "explicacion": "La Ley Orgánica 8/2013 (LOMCE) solo alteró algunos aspectos de la LOE, que siguió vigente.",
+   "origen": "Daypo - Currículos y complementos Tema 3 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X296",
+   "tema": 3,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "enunciado": "¿Cuántas competencias básicas había en el currículo antes de que la LOMCE fijara siete competencias clave?",
+   "opciones": [
+    "10",
+    "5",
+    "8",
+    "6"
+   ],
+   "correcta": 2,
+   "explicacion": "Según el temario, con la LOMCE se pasa de 8 competencias básicas a 7 competencias clave.",
+   "origen": "Daypo - Currículos y complementos Tema 3 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X297",
+   "tema": 3,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "enunciado": "¿Cuál de las siguientes NO figura entre las competencias concretadas a partir del Consejo de Estocolmo de 2001?",
+   "opciones": [
+    "Competencia emocional.",
+    "Comunicación en lengua materna.",
+    "Competencia digital.",
+    "Aprender a aprender."
+   ],
+   "correcta": 0,
+   "explicacion": "La lista resultante tiene ocho competencias y no incluye ninguna competencia emocional.",
+   "origen": "Daypo - Currículos y complementos Tema 3 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X298",
+   "tema": 3,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "enunciado": "Según la LOMLOE, la competencia en comunicación lingüística supone:",
+   "opciones": [
+    "Utilizar distintas lenguas de forma eficaz para el aprendizaje y la comunicación.",
+    "Interactuar de forma oral, escrita, signada o multimodal de manera coherente y adecuada en diferentes contextos.",
+    "Crear contenidos digitales y participar en la educación mediática.",
+    "Comprender cómo se expresan las ideas en las manifestaciones artísticas de distintas culturas."
+   ],
+   "correcta": 1,
+   "explicacion": "Es la definición de la comunicación lingüística. El uso de distintas lenguas corresponde a la competencia plurilingüe.",
+   "origen": "Daypo - Currículos y complementos Tema 3 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X299",
+   "tema": 3,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "enunciado": "En el conocimiento competencial, el componente de base actitudinal está formado por:",
+   "opciones": [
+    "Destrezas físicas y mentales.",
+    "Datos y procedimientos experimentales.",
+    "Conceptos, principios y teorías.",
+    "Valores sociales y culturales."
+   ],
+   "correcta": 3,
+   "explicacion": "La base actitudinal son los valores sociales y culturales; la conceptual, los conceptos y teorías; la procedimental, las destrezas.",
+   "origen": "Daypo - Currículos y complementos Tema 3 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X300",
+   "tema": 3,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "enunciado": "¿Con qué pilares de la educación se relaciona el componente actitudinal de las competencias?",
+   "opciones": [
+    "Aprender a convivir y aprender a ser.",
+    "Aprender a conocer y aprender a hacer.",
+    "Aprender a hacer y aprender a emprender.",
+    "Aprender a conocer y aprender a competir."
+   ],
+   "correcta": 0,
+   "explicacion": "El componente actitudinal implica «aprender a convivir y aprender a ser». Aprender a conocer corresponde a la base conceptual y aprender a hacer, a la procedimental.",
+   "origen": "Daypo - Currículos y complementos Tema 3 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X301",
+   "tema": 3,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "enunciado": "¿Qué competencia clave supone comprender y respetar cómo las ideas y las emociones se expresan de forma creativa en distintas culturas?",
+   "opciones": [
+    "Competencia ciudadana.",
+    "Competencia plurilingüe.",
+    "Competencia emprendedora.",
+    "Competencia en conciencia y expresión culturales."
+   ],
+   "correcta": 3,
+   "explicacion": "Es la competencia en conciencia y expresión culturales, que abarca las manifestaciones artísticas y culturales.",
+   "origen": "Daypo - Currículos y complementos Tema 3 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X302",
+   "tema": 3,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "enunciado": "Según el planteamiento de Delors y la UNESCO, el aprendizaje a lo largo de toda la vida responde a la necesidad de:",
+   "opciones": [
+    "Acumular títulos y certificados.",
+    "Sustituir la educación escolar por la laboral.",
+    "Desenvolverse en un mundo cambiante.",
+    "Competir con otros sistemas educativos."
+   ],
+   "correcta": 2,
+   "explicacion": "La educación debía facilitar herramientas para desenvolverse en un mundo cambiante y seguir aprendiendo toda la vida.",
+   "origen": "Daypo - Currículos y complementos Tema 3 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X303",
+   "tema": 3,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "enunciado": "¿Qué implica la competencia personal, social y de aprender a aprender?",
+   "opciones": [
+    "Utilizar distintas lenguas para el aprendizaje y la comunicación.",
+    "Reflexionar sobre uno mismo y gestionar el tiempo y la información eficazmente.",
+    "Memorizar los contenidos esenciales de cada materia.",
+    "Aplicar los métodos de la ingeniería para transformar el entorno."
+   ],
+   "correcta": 1,
+   "explicacion": "Implica reflexionar sobre uno mismo para autoconocerse y crecer, y gestionar el tiempo y la información eficazmente.",
+   "origen": "Daypo - Currículos y complementos Tema 3 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X304",
+   "tema": 4,
+   "tema_titulo": "La concreción curricular",
+   "enunciado": "¿Cuál de los siguientes es un órgano de participación educativa de ámbito nacional?",
+   "opciones": [
+    "El Consejo Escolar del Estado.",
+    "El claustro de profesores.",
+    "El equipo directivo.",
+    "El consejo escolar del centro."
+   ],
+   "correcta": 0,
+   "explicacion": "A nivel macro existen el Consejo Escolar del Estado, los autonómicos y los municipales. Las otras opciones son órganos del centro.",
+   "origen": "Daypo - Currículos y complementos Tema 4 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X305",
+   "tema": 4,
+   "tema_titulo": "La concreción curricular",
+   "enunciado": "En la concreción curricular, ¿qué papel corresponde a las comunidades autónomas?",
+   "opciones": [
+    "Aprobar los reales decretos de enseñanzas mínimas.",
+    "Concretar las enseñanzas mínimas mediante sus decretos de currículo.",
+    "Elaborar el proyecto educativo de cada centro.",
+    "Redactar las unidades didácticas de cada materia."
+   ],
+   "correcta": 1,
+   "explicacion": "El Estado fija las enseñanzas mínimas por real decreto y cada comunidad autónoma las concreta en sus decretos de currículo.",
+   "origen": "Daypo - Currículos y complementos Tema 4 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X306",
+   "tema": 4,
+   "tema_titulo": "La concreción curricular",
+   "enunciado": "¿Cuál de las siguientes es una finalidad de la programación general anual (PGA)?",
+   "opciones": [
+    "Fijar las enseñanzas mínimas de cada etapa.",
+    "Evaluar el rendimiento educativo de la comunidad autónoma.",
+    "Establecer la misión y la visión del centro a largo plazo.",
+    "Concretar y desarrollar, para un curso, los documentos de planificación de más largo plazo."
+   ],
+   "correcta": 3,
+   "explicacion": "La PGA concreta y desarrolla el PEC para un curso. La misión y la visión del centro se establecen en el PEC.",
+   "origen": "Daypo - Currículos y complementos Tema 4 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X307",
+   "tema": 4,
+   "tema_titulo": "La concreción curricular",
+   "enunciado": "¿Qué secuencia ordena correctamente los cuatro niveles de concreción curricular?",
+   "opciones": [
+    "Diseño curricular base; programación y unidades didácticas; PEC y PGA; adaptaciones curriculares.",
+    "PEC y PGA; diseño curricular base; adaptaciones curriculares; programación y unidades didácticas.",
+    "Diseño curricular base; PEC y PGA; programación y unidades didácticas; adaptaciones curriculares.",
+    "Adaptaciones curriculares; programación y unidades didácticas; diseño curricular base; PEC y PGA."
+   ],
+   "correcta": 2,
+   "explicacion": "Se va de lo general a lo particular: Administraciones, centro, aula y alumnado concreto.",
+   "origen": "Daypo - Currículos y complementos Tema 4 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X308",
+   "tema": 4,
+   "tema_titulo": "La concreción curricular",
+   "enunciado": "¿Qué recoge el apartado de concepción pedagógica del PEC?",
+   "opciones": [
+    "El calendario y los responsables de las actuaciones del curso.",
+    "Los principios pedagógicos que orientan las actuaciones educativas del centro.",
+    "La realidad sociocultural del entorno del centro.",
+    "La forma de organización que adopta el centro."
+   ],
+   "correcta": 1,
+   "explicacion": "La realidad sociocultural corresponde a las variables contextuales; la forma de organización, al modelo organizativo; y el calendario de actuaciones, a la PGA.",
+   "origen": "Daypo - Currículos y complementos Tema 4 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X309",
+   "tema": 6,
+   "tema_titulo": "La adaptación curricular",
+   "enunciado": "¿Qué ley regula la ordenación e integración de la Formación Profesional?",
+   "opciones": [
+    "La Ley Orgánica 2/2006.",
+    "La Ley Orgánica 8/2013.",
+    "La Ley Orgánica 3/2022.",
+    "La Ley Orgánica 3/2020."
+   ],
+   "correcta": 2,
+   "explicacion": "Es la Ley Orgánica 3/2022, de 31 de marzo, desarrollada por el Real Decreto 659/2023. Las otras son la LOMLOE, la LOE y la LOMCE.",
+   "origen": "Daypo - Currículos y complementos Tema 6 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X310",
+   "tema": 6,
+   "tema_titulo": "La adaptación curricular",
+   "enunciado": "¿Qué artículo del Real Decreto 217/2022 cita el temario al tratar la atención a las diferencias individuales?",
+   "opciones": [
+    "Artículo 19",
+    "Artículo 22",
+    "Artículo 21",
+    "Artículo 27"
+   ],
+   "correcta": 0,
+   "explicacion": "El artículo 19 encarga a las administraciones educativas la regulación de estas medidas. El 21 trata las dificultades específicas de aprendizaje y el 22, la incorporación tardía.",
+   "origen": "Daypo - Currículos y complementos Tema 6 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X311",
+   "tema": 6,
+   "tema_titulo": "La adaptación curricular",
+   "enunciado": "¿Por qué resulta insuficiente centrar la atención a la diversidad solo en el alumnado con discapacidad?",
+   "opciones": [
+    "Porque las adaptaciones solo se aplican al alumnado con altas capacidades.",
+    "Porque la normativa excluye a ese alumnado de las medidas de atención.",
+    "Porque ese alumnado solo puede atenderse en centros específicos.",
+    "Porque pone el foco en una característica concreta y olvida otras particularidades del alumnado."
+   ],
+   "correcta": 3,
+   "explicacion": "El temario recuerda que habrá muchas otras particularidades que exigen desarrollar al máximo el potencial de cada estudiante.",
+   "origen": "Daypo - Currículos y complementos Tema 6 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X312",
+   "tema": 6,
+   "tema_titulo": "La adaptación curricular",
+   "enunciado": "¿Qué tipo de procesos pedagógicos fomenta el Diseño Universal para el Aprendizaje (DUA)?",
+   "opciones": [
+    "Selectivos, con grupos separados según el rendimiento.",
+    "Flexibles y accesibles, ajustados a las necesidades y los ritmos de aprendizaje.",
+    "Individuales, sin trabajo compartido en el aula.",
+    "Uniformes, con los mismos materiales y tiempos para todos."
+   ],
+   "correcta": 1,
+   "explicacion": "El DUA fomenta procesos flexibles y accesibles que se ajusten a las necesidades, características y ritmos del alumnado.",
+   "origen": "Daypo - Currículos y complementos Tema 6 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X313",
+   "tema": 6,
+   "tema_titulo": "La adaptación curricular",
+   "enunciado": "¿Qué título se obtiene al superar todos los ámbitos de un ciclo formativo de grado básico?",
+   "opciones": [
+    "Técnico Superior.",
+    "Bachiller.",
+    "Graduado en Educación Secundaria Obligatoria.",
+    "Técnico Especialista."
+   ],
+   "correcta": 2,
+   "explicacion": "La superación de la totalidad de los ámbitos conduce al título de Graduado en Educación Secundaria Obligatoria.",
+   "origen": "Daypo - Currículos y complementos Tema 6 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X314",
+   "tema": 6,
+   "tema_titulo": "La adaptación curricular",
+   "enunciado": "Al decidir la escolarización del alumnado con altas capacidades intelectuales, ¿qué se tiene en cuenta?",
+   "opciones": [
+    "La existencia de un desfase curricular de dos años.",
+    "El número de plazas libres en el curso superior.",
+    "La nota media de los tres cursos anteriores.",
+    "El desarrollo de su equilibrio personal y su socialización."
+   ],
+   "correcta": 3,
+   "explicacion": "Se atiende al equilibrio personal y la socialización. El desfase de dos años se exige para las adaptaciones significativas.",
+   "origen": "Daypo - Currículos y complementos Tema 6 UAX",
+   "origen_tipo": "real"
   }
  ]
 }
