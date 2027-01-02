@@ -1,0 +1,476 @@
+[
+ {
+  "id": "CCE-X180",
+  "tema": 2,
+  "enunciado": "Según la LOGSE, la Formación Profesional es una enseñanza de educación:",
+  "opciones": [
+   "Primaria.",
+   "Secundaria.",
+   "Superior."
+  ],
+  "correcta": 2,
+  "origen": "TEST DE REPASO UDs 1 a 4.docx",
+  "tema_estimado": true,
+  "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "CCE-X273",
+  "tema": 2,
+  "enunciado": "La LOMLOE establece que en la Educación Secundaria Obligatoria, la materia de Economía se engloba dentro del área de:",
+  "opciones": [
+   "Educación Física y Deporte.",
+   "Ciencias Sociales y Humanidades.",
+   "Artes y Cultura.",
+   "Ciencias Naturales y Experimentales."
+  ],
+  "correcta": 1,
+  "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X006",
+  "tema": 7,
+  "enunciado": "¿Cuáles son las áreas de intervención de la acción tutorial en la escuela?",
+  "opciones": [
+   "Educación en la convivencia, educación en el equilibrio afectivo, educación de la motivación y el esfuerzo, orientación académica y profesional.",
+   "Prevención de las dificultades de aprendizaje, ajustar la respuesta educativa a las necesidades particulares del alumnado, elaborar un consejo orientador.",
+   "El sistema educativo, las organizaciones, el entorno comunitario.",
+   "La coordinación con el equipo docente, con la gente del barrio, con el grupo de alumnos y con el departamento de orientación."
+  ],
+  "correcta": 0,
+  "origen": "Examen Autoevaluación PCE.docx",
+  "tema_estimado": true,
+  "tema_titulo": "De la educación en valores a la convivencia en el centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X017",
+  "tema": 3,
+  "enunciado": "Las AMPAS son asociaciones:",
+  "opciones": [
+   "Órganos directivos del centro.",
+   "Empresas privadas.",
+   "Con ánimo de lucro.",
+   "Asociaciones sin ánimo de lucro."
+  ],
+  "correcta": 3,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X020",
+  "tema": 8,
+  "enunciado": "¿Qué es una Cualificación Profesional?",
+  "opciones": [
+   "Competencias no evaluables",
+   "Ninguna respuesta es válida",
+   "Competencias profesionales con significación para el empleo que NO son objeto de los correspondientes procedimientos de evaluación y acreditación",
+   "Competencias profesionales con significación para el empleo que son objeto de los correspondientes procedimientos de evaluación y acreditación"
+  ],
+  "correcta": 3,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "fijas": true,
+  "tema_estimado": true,
+  "tema_titulo": "Evaluación educativa",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X022",
+  "tema": 7,
+  "enunciado": "Los fines de los centros de FP:",
+  "opciones": [
+   "Exclusivamente investigación.",
+   "Educación universitaria.",
+   "Formación militar.",
+   "Cualificación, acreditación, orientación."
+  ],
+  "correcta": 3,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "De la educación en valores a la convivencia en el centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X023",
+  "tema": 5,
+  "enunciado": "A qué nos referimos cuando hablamos de Código tutor:",
+  "opciones": [
+   "Solo criterios económicos.",
+   "Beneficencia, no maleficencia, confidencialidad.",
+   "Normativa municipal.",
+   "Ley."
+  ],
+  "correcta": 1,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X026",
+  "tema": 2,
+  "enunciado": "En cuanto al profesorado de la FP",
+  "opciones": [
+   "Si es necesario que tenga titulación",
+   "Ninguna respuesta es válida",
+   "Noesnecesario que tenga una titulación",
+   "No se podrá incorporar profesores especialistas"
+  ],
+  "correcta": 0,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "fijas": true,
+  "tema_estimado": true,
+  "tema_titulo": "Funciones del profesor en el centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X027",
+  "tema": 5,
+  "enunciado": "En el proceso de aprendizaje y atención individualizada",
+  "opciones": [
+   "Corresponde a los profesores promover las medidas necesarias para que la tutoría personal del alumnado y la orientación educativa, psicopedagógica y profesional, constituyan un elemento fundamental en la ordenación de esta etapa",
+   "Noestáregulado a quién corresponde promover este tema",
+   "Corresponde a los padres promover las medidas necesarias para que la tutoría personal del alumnado y la orientación educativa, psicopedagógica y profesional, constituyan un elemento fundamental en la ordenación de esta etapa",
+   "Corresponde a las Administraciones educativas promover las medidas necesarias para que la tutoría personal del alumnado y la orientación educativa, psicopedagógica y profesional, constituyan un elemento fundamental en la ordenación de esta etapa"
+  ],
+  "correcta": 3,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X029",
+  "tema": 1,
+  "enunciado": "Los cambios en la LOPEG son:",
+  "opciones": [
+   "Dirección 2 años.",
+   "Autonomía y dirección 4 años.",
+   "Jubilación 55.",
+   "Sin familias."
+  ],
+  "correcta": 1,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Organización y estructura del centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X032",
+  "tema": 5,
+  "enunciado": "En el bienio conservador se produjo:",
+  "opciones": [
+   "Se prohíben las oposiciones.",
+   "Se deroga el bachillerato.",
+   "La implantación de la coeducación.",
+   "Se suprime la Inspección Central."
+  ],
+  "correcta": 3,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X037",
+  "tema": 4,
+  "enunciado": "El Decreto del 25 de octubre de 1868 consideró la secundaria:",
+  "opciones": [
+   "Exclusivamente técnica.",
+   "Independiente de primaria.",
+   "Obligatoria.",
+   "Suplemento de primaria."
+  ],
+  "correcta": 3,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Programas en la escuela",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X040",
+  "tema": 7,
+  "enunciado": "En cuanto a la oferta de la FP a distancia, ¿cuál de las siguientes afirmaciones no es válida?",
+  "opciones": [
+   "Durante un mismo curso académico, un alumno no podrá estar matriculado en el mismo módulo profesional a distancia y en régimen presencial",
+   "El número máximo de convocatorias será mayor que el establecido para el régimen presencial",
+   "Podrán ser ofertados a distancia los módulos profesionales que se determinen en cada título por la norma (Real Decreto) que lo regule",
+   "Quienes deseen acceder a las enseñanzas de FP en régimen de educación a distancia, tendrán que acreditar que cumplen los requisitos académicos de acceso a la formación profesional de grado medio y de grado superior."
+  ],
+  "correcta": 1,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "De la educación en valores a la convivencia en el centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X042",
+  "tema": 1,
+  "enunciado": "La Ley de Ordenación de la Enseñanza Media, de 26 de febrero de 1953, disponía la creación del Servicio de Orientación Psicotécnica, en cuales de las siguiente NO fijaba sus servicios en:",
+  "opciones": [
+   "Métodos didácticos y educativos",
+   "Selección y orientación escolar y profesional",
+   "Niños con problemas de exclusión social",
+   "Problemas de adaptación e higiene mental."
+  ],
+  "correcta": 2,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Organización y estructura del centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X043",
+  "tema": 1,
+  "enunciado": "La LOMLOE:",
+  "opciones": [
+   "Permite cursar el bachillerato progresivo en 3 años",
+   "Permite cursar el BUP en 3 años",
+   "Permite cursar el bachillerato progresivo en 2 años",
+   "Implanta de nuevo el título de BUP"
+  ],
+  "correcta": 0,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Organización y estructura del centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X045",
+  "tema": 3,
+  "enunciado": "En la LOE y PCPI:",
+  "opciones": [
+   "Solo bachillerato.",
+   "Formación exclusivamente práctica.",
+   "Módulos específicos, generales y voluntarios.",
+   "Exámenes Únicos de acceso. "
+  ],
+  "correcta": 2,
+  "origen": "PCE test evaluación intento 1.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Proyecto educativo de centro (PEC), implicaciones para la práctica docente",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X047",
+  "tema": 7,
+  "enunciado": "La ley educativa española que ha estado en vigor más tiempo es:",
+  "opciones": [
+   "La Ley General de Educación",
+   "La LOGSE",
+   "La ley educativa española que ha estado en vigor más tiempo es",
+   "La LOE"
+  ],
+  "correcta": 0,
+  "origen": "PCE test evaluación intento 2.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "De la educación en valores a la convivencia en el centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X049",
+  "tema": 2,
+  "enunciado": "La dimensión psicológica de la educación:",
+  "opciones": [
+   "Ninguna respuesta es válida",
+   "Se relaciona con las motivaciones del padre",
+   "Se relaciona con las motivaciones del profesor",
+   "Se relaciona con las motivaciones y los intereses del educando"
+  ],
+  "correcta": 3,
+  "origen": "PCE test evaluación intento 2.pdf",
+  "fijas": true,
+  "tema_estimado": true,
+  "tema_titulo": "Funciones del profesor en el centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X052",
+  "tema": 1,
+  "enunciado": "Dentro del catálogo de cualificaciones, la cualificación de nivel 3",
+  "opciones": [
+   "Es la que se imparte en los Centros de formación de Grado Medio (CFGM)",
+   "Es la que se imparte en los estudios universitarios (EEUU)",
+   "Ninguna respuesta es válida",
+   "Es la que se imparte en los Centros de formación de Grado Superior (CFGS)"
+  ],
+  "correcta": 3,
+  "origen": "PCE test evaluación intento 2.pdf",
+  "fijas": true,
+  "tema_estimado": true,
+  "tema_titulo": "Organización y estructura del centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X054",
+  "tema": 1,
+  "enunciado": "En la Ley Moyano, la segunda enseñanza:",
+  "opciones": [
+   "Sereducía a tres años comunes.",
+   "Abarcaba seis años de estudios generales.",
+   "Se impartía solo en universidades.",
+   "Eraun apéndice opcional."
+  ],
+  "correcta": 1,
+  "origen": "PCE test evaluación intento 2.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Organización y estructura del centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X055",
+  "tema": 2,
+  "enunciado": "Entre las funciones de los centros FP:",
+  "opciones": [
+   "Vinculos productivos, FCT, orientación.",
+   "Regular universidad.",
+   "Solo formación teórica.",
+   "Organizar oposiciones."
+  ],
+  "correcta": 0,
+  "origen": "PCE test evaluación intento 2.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Funciones del profesor en el centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X056",
+  "tema": 1,
+  "enunciado": "Sobre el Catálogo de títulos de FP y efectos de los títulos, ¿cuál de las siguientes afirmaciones no es correcta?",
+  "opciones": [
+   "Técnico Superior dará derecho al acceso directo a los estudios universitarios",
+   "Título de Técnico permite el acceso a cualquier Bachillerato, más las convalidaciones de Bachillerato que determine el Gobierno",
+   "Los títulos de Técnico y Técnico Superior tienen carácter oficial, validez académica, profesional España y en toda la UE",
+   "Título de técnico de FP obtendrá el título de Bachiller si supera las materias comunes del Bachillerato"
+  ],
+  "correcta": 2,
+  "origen": "PCE test evaluación intento 2.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Organización y estructura del centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X058",
+  "tema": 4,
+  "enunciado": "El Lema educativo regeneracionista es:",
+  "opciones": [
+   "Universidad o nada.",
+   "Salvar a España por la escuela.",
+   "Todo por la Iglesia.",
+   "Escuela sin patria."
+  ],
+  "correcta": 1,
+  "origen": "PCE test evaluación intento 2.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Programas en la escuela",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X062",
+  "tema": 5,
+  "enunciado": "El CCP lo componen:",
+  "opciones": [
+   "Director, jefe, jefes de departamento.",
+   "Personal administrativo.",
+   "Alumnos.",
+   "Solo el tutor y orientador."
+  ],
+  "correcta": 0,
+  "origen": "PCE test evaluación intento 2.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "La tutoría. Procesos de interacción en el aula",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X064",
+  "tema": 4,
+  "enunciado": "Según la Ley Moyano, la primera enseñanza se dividía en:",
+  "opciones": [
+   "General y orientada.",
+   "Técnica y humanística.",
+   "Elemental y superior.",
+   "Inicial y avanzada."
+  ],
+  "correcta": 2,
+  "origen": "PCE test evaluación intento 2.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Programas en la escuela",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X071",
+  "tema": 2,
+  "enunciado": "Con la LOGSE se modifica:",
+  "opciones": [
+   "Especialización docente.",
+   "Elimina bachillerato.",
+   "Escolaridad 14.",
+   "Elimina infantil."
+  ],
+  "correcta": 0,
+  "origen": "PCE test evaluación intento 2.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Funciones del profesor en el centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "PCE-X072",
+  "tema": 1,
+  "enunciado": "¿Qué es FP para el empleo?",
+  "opciones": [
+   "Acciones de que alguien sea contratado sin recibir formación.",
+   "Acciones de inserción, reinserción y formación permanente de los trabajadores",
+   "Acciones de encaminada a que una persona haga estudios universitarios",
+   "La posibilidad de acceder a la prestación por desempleo"
+  ],
+  "correcta": 1,
+  "origen": "PCE test evaluación intento 2.pdf",
+  "tema_estimado": true,
+  "tema_titulo": "Organización y estructura del centro",
+  "origen_tipo": "real",
+  "motivo": "Sin respaldo en el temario"
+ },
+ {
+  "id": "CCE-X318",
+  "enunciado": "¿Cuál es la relación de la concreción curricular de Economía con otras asignaturas en el nivel de Bachillerato?",
+  "opciones": [
+   "Se encuentra integrada con Matemáticas.",
+   "Comparte temáticas con la asignatura de Historia.",
+   "Es independiente y no tiene vínculos con otras asignaturas.",
+   "No tiene relación con otras asignaturas."
+  ],
+  "correcta": 1,
+  "motivo": "Sin respaldo en el temario (nueva, no incorporada)"
+ }
+]

@@ -1,7 +1,7 @@
 {
  "asignatura": "EESF",
  "nombre": "Educación y entorno social y familiar",
- "version": 3,
+ "version": 4,
  "preguntas": [
   {
    "id": "EESF-X001",
@@ -16,7 +16,8 @@
    "correcta": 1,
    "origen": "Alumnos Preguntas_Unidades_1.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las edubba estaban adjuntas a templos y palacios y formaban a los escribas, figuras clave en la administración del aparato estatal. (Temario: tema 1, pág. 5)"
   },
   {
    "id": "EESF-X002",
@@ -31,7 +32,8 @@
    "correcta": 3,
    "origen": "Alumnos Preguntas_Unidades_1.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La agogé era un sistema estatal y obligatorio que formaba soldados disciplinados y resistentes al servicio del Estado. (Temario: tema 1, pág. 9)"
   },
   {
    "id": "EESF-X003",
@@ -46,7 +48,8 @@
    "correcta": 0,
    "origen": "Alumnos Preguntas_Unidades_1.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Sócrates desarrolló la mayéutica, un método basado en preguntas que ayuda al interlocutor a descubrir por sí mismo el conocimiento. (Temario: tema 1, pág. 8)"
   },
   {
    "id": "EESF-X004",
@@ -58,10 +61,11 @@
     "Gramática, retórica y dialéctica.",
     "Retórica, aritmética y música."
    ],
-   "correcta": 0,
+   "correcta": 2,
    "origen": "Alumnos Preguntas_Unidades_1.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El trivium reunía gramática, dialéctica y retórica; el quadrivium, aritmética, geometría, astronomía y música. (Temario: tema 1, pág. 13)"
   },
   {
    "id": "EESF-X005",
@@ -76,7 +80,8 @@
    "correcta": 1,
    "origen": "Alumnos Preguntas_Unidades_1.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Educare significa alimentar, criar, nutrir y cuidar, y se vincula con la transmisión de saberes y normas. La autonomía corresponde a educere. (Temario: tema 1, págs. 18 y 19)"
   },
   {
    "id": "EESF-X006",
@@ -91,7 +96,8 @@
    "correcta": 0,
    "origen": "Alumnos Preguntas_Unidades_1.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Kant invita a pensar por uno mismo y a liberarse de la tutela ajena: la educación es un espacio para el ejercicio libre de la razón. (Temario: tema 1, pág. 20)"
   },
   {
    "id": "EESF-X007",
@@ -103,10 +109,11 @@
     "Una relación donde docente y estudiantes dialogan para comprender la realidad.",
     "Una relación donde el docente deposita contenidos y el estudiante se limita a recibirlos y reproducirlos."
    ],
-   "correcta": 2,
+   "correcta": 3,
    "origen": "Alumnos Preguntas_Unidades_1.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Freire propone un diálogo horizontal en el que educador y educando construyen juntos el conocimiento, y rechaza la visión bancaria, en la que el docente deposita contenidos y el alumnado solo los recibe. (Temario: tema 1, pág. 20)"
   },
   {
    "id": "EESF-X008",
@@ -121,7 +128,8 @@
    "correcta": 2,
    "origen": "Alumnos Preguntas_Unidades_1.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Aprender a vivir juntos fomenta la comprensión, la tolerancia, el respeto y la cooperación. (Temario: tema 1, pág. 21)"
   },
   {
    "id": "EESF-X009",
@@ -136,7 +144,8 @@
    "correcta": 0,
    "origen": "Alumnos Preguntas_Unidades_1.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La función cultural pone el acento en la transmisión, preservación, desarrollo y promoción del patrimonio cultural. (Temario: tema 1, pág. 28)"
   },
   {
    "id": "EESF-X010",
@@ -151,7 +160,8 @@
    "correcta": 3,
    "origen": "Alumnos Preguntas_Unidades_1.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La educación facilita el acceso a mejores oportunidades y ayuda a cerrar brechas socioeconómicas, pero el resultado depende también de las condiciones sociales. (Temario: tema 1, pág. 30)"
   },
   {
    "id": "EESF-X011",
@@ -165,13 +175,13 @@
    ],
    "correcta": 1,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En las familias matrifocales las mujeres son la figura de autoridad y el sustento económico. (Temario: tema 2, pág. 11)"
   },
   {
    "id": "EESF-X012",
-   "tema": 1,
+   "tema": 2,
    "enunciado": "Según la teoría ecológica del desarrollo humano de Urie Bronfenbrenner, ¿cómo influye el entorno en el desarrollo de una persona?",
    "opciones": [
     "El desarrollo depende principalmente de las características individuales y biológicas de cada persona, independientemente de su entorno.",
@@ -181,9 +191,9 @@
    ],
    "correcta": 2,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
-   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "Para Bronfenbrenner el desarrollo surge de la interacción entre la persona y sistemas anidados, del más cercano al más amplio. (Temario: tema 2, pág. 8)"
   },
   {
    "id": "EESF-X013",
@@ -197,9 +207,9 @@
    ],
    "correcta": 1,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La arquitectura organizacional son los roles, funciones y jerarquías que dan forma a la institución. (Temario: tema 3, pág. 4)"
   },
   {
    "id": "EESF-X014",
@@ -213,13 +223,13 @@
    ],
    "correcta": 0,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El neoinstitucionalismo sostiene que las instituciones, además de regular, construyen significados, identidades y valores. (Temario: tema 3, pág. 9)"
   },
   {
    "id": "EESF-X015",
-   "tema": 1,
+   "tema": 4,
    "enunciado": "Durante la adolescencia, algunos jóvenes siguen diariamente a determinados influencers y sienten que mantienen una relación cercana con ellos, aunque nunca hayan tenido contacto directo. ¿Cómo se denominan este tipo de vínculos?",
    "opciones": [
     "Relaciones de pertenencia.",
@@ -229,9 +239,9 @@
    ],
    "correcta": 2,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
-   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "tema_titulo": "La escuela paralela: medios de comunicación y educación",
+   "origen_tipo": "real",
+   "explicacion": "Son vínculos parasociales: el seguidor siente cercanía con alguien que no lo conoce. (Temario: tema 4, págs. 20 y 23)"
   },
   {
    "id": "EESF-X016",
@@ -245,13 +255,13 @@
    ],
    "correcta": 3,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Atender a la diversidad familiar es reconocer y respetar todos los modelos, sin tomar uno como referencia. (Temario: tema 2, pág. 23)"
   },
   {
    "id": "EESF-X017",
-   "tema": 3,
+   "tema": 1,
    "enunciado": "¿En qué dos grandes vías se clasificaba el conocimiento en el antiguo Egipto?",
    "opciones": [
     "Sacerdotal y funcionarial.",
@@ -261,13 +271,13 @@
    ],
    "correcta": 0,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
-   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
-   "origen_tipo": "real"
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "Egipto dividía el conocimiento en una vía sacerdotal y otra funcionarial. (Temario: tema 1, pág. 6)"
   },
   {
    "id": "EESF-X018",
-   "tema": 3,
+   "tema": 2,
    "enunciado": "¿Cuál de las siguientes opciones define correctamente el concepto de agente socializador?",
    "opciones": [
     "Conjunto de conocimientos académicos que se adquieren en el sistema educativo.",
@@ -277,9 +287,9 @@
    ],
    "correcta": 3,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
-   "tema_titulo": "La institución educativa en la sociedad del conocimiento",
-   "origen_tipo": "real"
+   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
+   "origen_tipo": "real",
+   "explicacion": "Agente socializador es toda persona, grupo o institución que transmite normas, valores y conductas. (Temario: tema 2, pág. 4)"
   },
   {
    "id": "EESF-X019",
@@ -294,9 +304,9 @@
    "correcta": 3,
    "origen": "Examen Autoevaluación EESF.docx",
    "fijas": true,
-   "tema_estimado": true,
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "DiMaggio y Powell describen tres mecanismos de isomorfismo institucional: coercitivo, mimético y normativo. (Temario: tema 3, págs. 12 y 13)"
   },
   {
    "id": "EESF-X020",
@@ -310,9 +320,9 @@
    ],
    "correcta": 0,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Es la definición amplia de institución: normas y estructuras que regulan la vida colectiva. (Temario: tema 3, pág. 4)"
   },
   {
    "id": "EESF-X021",
@@ -326,9 +336,9 @@
    ],
    "correcta": 1,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La herencia confuciana valora el esfuerzo, la disciplina y el respeto a la autoridad. (Temario: tema 3, pág. 18)"
   },
   {
    "id": "EESF-X022",
@@ -343,9 +353,9 @@
    "correcta": 0,
    "origen": "Examen Autoevaluación EESF.docx",
    "fijas": true,
-   "tema_estimado": true,
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las instituciones formales tienen reconocimiento oficial y normas escritas. (Temario: tema 3, pág. 5)"
   },
   {
    "id": "EESF-X023",
@@ -359,9 +369,9 @@
    ],
    "correcta": 0,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "«Educare» es criar o instruir; «educere», sacar hacia fuera las potencialidades. (Temario: tema 1, págs. 18 y 19)"
   },
   {
    "id": "EESF-X024",
@@ -375,9 +385,9 @@
    ],
    "correcta": 2,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La eudaimonía es un fin (la vida plena) y la mayéutica un método (preguntar para descubrir). (Temario: tema 1, págs. 8 y 9)"
   },
   {
    "id": "EESF-X025",
@@ -391,9 +401,9 @@
    ],
    "correcta": 3,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La escuela paralela son los medios, que educan a menudo sin intención pedagógica. (Temario: tema 4, pág. 4)"
   },
   {
    "id": "EESF-X026",
@@ -407,9 +417,9 @@
    ],
    "correcta": 1,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La paideia ateniense buscaba formación cultural y moral; la agogé espartana, disciplina militar. (Temario: tema 1, págs. 7 y 9)"
   },
   {
    "id": "EESF-X027",
@@ -424,13 +434,13 @@
    "correcta": 2,
    "origen": "Examen Autoevaluación EESF.docx",
    "fijas": true,
-   "tema_estimado": true,
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Exosistema: influencia indirecta; macrosistema: valores y cultura; cronosistema: paso del tiempo. (Temario: tema 2, pág. 8)"
   },
   {
    "id": "EESF-X028",
-   "tema": 2,
+   "tema": 1,
    "enunciado": "En la escuela, el alumnado aprende a respetar las normas de convivencia, relacionarse con compañeros de diferentes entornos y asumir nuevos roles sociales. ¿Qué función desempeña la escuela en este proceso?",
    "opciones": [
     "Actúa como agente de socialización primaria.",
@@ -440,9 +450,9 @@
    ],
    "correcta": 1,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
-   "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
-   "origen_tipo": "real"
+   "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
+   "origen_tipo": "real",
+   "explicacion": "La escuela es agente de socialización secundaria; la primaria corresponde a la familia. (Temario: tema 1, pág. 27)"
   },
   {
    "id": "EESF-X029",
@@ -457,9 +467,9 @@
    "correcta": 2,
    "origen": "Examen Autoevaluación EESF.docx",
    "fijas": true,
-   "tema_estimado": true,
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Androcéntrico: el hombre como referencia; etnocéntrico: una cultura como modelo universal. (Temario: tema 2, pág. 12)"
   },
   {
    "id": "EESF-X030",
@@ -473,9 +483,9 @@
    ],
    "correcta": 1,
    "origen": "Examen Autoevaluación EESF.docx",
-   "tema_estimado": true,
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El Informe Delors propone aprender a conocer, a hacer, a convivir y a ser. (Temario: tema 1, pág. 21)"
   },
   {
    "id": "EESF-X031",
@@ -490,7 +500,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las edubba, o casas de las tablillas, surgieron en Mesopotamia hacia el 3500 a. C. para formar a los escribas. (Temario: tema 1, pág. 5)"
   },
   {
    "id": "EESF-X032",
@@ -505,7 +516,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Esparta desarrolló la agogé, un sistema estatal obligatorio cuyo objetivo era formar soldados disciplinados y resistentes. (Temario: tema 1, pág. 9)"
   },
   {
    "id": "EESF-X033",
@@ -520,7 +532,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Atenas y Esparta compartieron el ideal de la areté: la búsqueda de la excelencia integral en lo físico, lo intelectual y lo moral. (Temario: tema 1, pág. 10)"
   },
   {
    "id": "EESF-X034",
@@ -535,7 +548,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los romanos concebían la educación como un medio para alcanzar la utilitas, es decir, la utilidad práctica. (Temario: tema 1, pág. 11)"
   },
   {
    "id": "EESF-X035",
@@ -550,7 +564,8 @@
    "correcta": 2,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El ludi magister enseñaba lectura, escritura y aritmética básica en el ludus litterarius, la escuela elemental, a partir de los siete años. (Temario: tema 1, pág. 11)"
   },
   {
    "id": "EESF-X036",
@@ -565,7 +580,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Sócrates cuestionó el saber utilitario de los sofistas y desarrolló la mayéutica, basada en preguntas para descubrir el conocimiento latente. (Temario: tema 1, pág. 8)"
   },
   {
    "id": "EESF-X037",
@@ -580,7 +596,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Para Aristóteles la educación descansa en tres pilares: naturaleza (disposiciones innatas), hábito (formación del carácter) y razón (guía hacia fines nobles). (Temario: tema 1, pág. 9)"
   },
   {
    "id": "EESF-X038",
@@ -595,7 +612,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La escuela del rhetor pertenece al sistema educativo de la antigua Roma. En la Alta Edad Media el saber se concentró en monasterios y escuelas catedralicias, y el mundo islámico tuvo sus madrasas. (Temario: tema 1, págs. 11 y 12)"
   },
   {
    "id": "EESF-X039",
@@ -610,7 +628,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La escolástica combinaba la lectura comentada (lectio), el debate de cuestiones (quaestio y disputatio) y la resolución del docente (determinatio). (Temario: tema 1, pág. 14)"
   },
   {
    "id": "EESF-X040",
@@ -625,7 +644,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los humanistas defendieron una educación centrada en el desarrollo integral del individuo y revalorizaron las letras clásicas, la filosofía, la historia y las artes. (Temario: tema 1, pág. 15)"
   },
   {
    "id": "EESF-X041",
@@ -640,7 +660,8 @@
    "correcta": 2,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Prusia fue la primera nación en establecer la educación obligatoria; Federico II el Grande dictó esas Regulaciones en 1763. (Temario: tema 1, pág. 17)"
   },
   {
    "id": "EESF-X042",
@@ -655,7 +676,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La imprenta de Gutenberg, del siglo XV, multiplicó los libros de texto y transformó la difusión y el acceso al conocimiento. (Temario: tema 1, pág. 16)"
   },
   {
    "id": "EESF-X043",
@@ -670,7 +692,8 @@
    "correcta": 2,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Educare alude a criar, alimentar y proteger, y se relaciona con la transmisión de saberes y normas. Educere es conducir hacia fuera. (Temario: tema 1, pág. 18)"
   },
   {
    "id": "EESF-X044",
@@ -685,7 +708,8 @@
    "correcta": 1,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Educere significa «sacar, guiar o conducir hacia fuera» y se asocia al desarrollo de las capacidades innatas y la autonomía. (Temario: tema 1, pág. 18)"
   },
   {
    "id": "EESF-X045",
@@ -700,7 +724,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Durkheim concibió la educación como un fenómeno eminentemente social, por el que los adultos transmiten valores, normas y costumbres a los jóvenes. (Temario: tema 1, pág. 20)"
   },
   {
    "id": "EESF-X046",
@@ -715,7 +740,8 @@
    "correcta": 2,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Paulo Freire, en Pedagogía de la autonomía, propone el diálogo horizontal entre educador y educando y rechaza la visión bancaria. (Temario: tema 1, pág. 20)"
   },
   {
    "id": "EESF-X047",
@@ -730,7 +756,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El Informe Delors, La educación encierra un tesoro (1996), articula su propuesta en torno a los cuatro pilares de la educación. (Temario: tema 1, pág. 21)"
   },
   {
    "id": "EESF-X048",
@@ -745,7 +772,8 @@
    "correcta": 3,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los cuatro pilares son aprender a conocer, a hacer, a vivir juntos y a ser. Aprender a memorizar no figura entre ellos. (Temario: tema 1, pág. 21)"
   },
   {
    "id": "EESF-X049",
@@ -760,7 +788,8 @@
    "correcta": 2,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La dimensión individual es el proceso por el que cada persona desarrolla sus capacidades, autonomía, creatividad y sentido crítico. (Temario: tema 1, pág. 23)"
   },
   {
    "id": "EESF-X050",
@@ -775,7 +804,8 @@
    "correcta": 2,
    "origen": "Test_Unidad_1_UAX_Preguntas_y_Solucionario.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La función económica abarca la inserción laboral, la adaptación a los cambios tecnológicos, la productividad y la movilidad social. (Temario: presentación del tema 1, diap. 24)"
   },
   {
    "id": "EESF-X051",
@@ -791,7 +821,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "La paideia ateniense formaba ciudadanos capaces de contribuir a la vida pública y cultural, no solo transmitía conocimientos."
+   "explicacion": "La paideia ateniense formaba ciudadanos capaces de contribuir a la vida pública y cultural, no solo transmitía conocimientos. (Temario: tema 1, pág. 7)"
   },
   {
    "id": "EESF-X052",
@@ -807,7 +837,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "El pilar regulativo es el entramado de leyes, normas y sanciones. El temario pone justo el ejemplo de la obligación de asistir a clase."
+   "explicacion": "El pilar regulativo es el entramado de leyes, normas y sanciones. El temario pone justo el ejemplo de la obligación de asistir a clase. (Temario: tema 3, pág. 12)"
   },
   {
    "id": "EESF-X053",
@@ -823,7 +853,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "El mesosistema recoge las interrelaciones entre microsistemas, por ejemplo entre familia y escuela."
+   "explicacion": "El mesosistema recoge las interrelaciones entre microsistemas, por ejemplo entre familia y escuela. (Temario: tema 2, pág. 8)"
   },
   {
    "id": "EESF-X054",
@@ -839,7 +869,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "La escuela paralela es el conjunto de vías por las que, al margen de la escuela, llegan al alumnado informaciones y cierta formación cultural. Es educación informal."
+   "explicacion": "La escuela paralela es el conjunto de vías por las que, al margen de la escuela, llegan al alumnado informaciones y cierta formación cultural. Es educación informal. (Temario: tema 4, pág. 4)"
   },
   {
    "id": "EESF-X055",
@@ -855,7 +885,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "Lo no formal funciona al margen del sistema oficial, pero de manera organizada y con fines educativos concretos, como los talleres."
+   "explicacion": "Lo no formal funciona al margen del sistema oficial, pero de manera organizada y con fines educativos concretos, como los talleres. (Temario: tema 3, págs. 5 y 7)"
   },
   {
    "id": "EESF-X056",
@@ -871,7 +901,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "Aprender a vivir juntos fomenta la comprensión, la tolerancia, el respeto y la cooperación (Informe Delors)."
+   "explicacion": "Aprender a vivir juntos fomenta la comprensión, la tolerancia, el respeto y la cooperación (Informe Delors). (Temario: tema 1, pág. 21)"
   },
   {
    "id": "EESF-X057",
@@ -887,7 +917,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "Los periódicos seleccionaban y jerarquizaban las noticias, y así decidían qué merecía la atención pública y fijaban las prioridades colectivas."
+   "explicacion": "Los periódicos seleccionaban y jerarquizaban las noticias, y así decidían qué merecía la atención pública y fijaban las prioridades colectivas. (Temario: tema 4, pág. 6)"
   },
   {
    "id": "EESF-X058",
@@ -903,7 +933,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "Los procesos informales son espontáneos y no planificados. El temario cita las comidas compartidas como ejemplo de ritual familiar."
+   "explicacion": "Los procesos informales son espontáneos y no planificados. El temario cita las comidas compartidas como ejemplo de ritual familiar. (Temario: tema 2, pág. 5)"
   },
   {
    "id": "EESF-X059",
@@ -919,7 +949,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "Trivium: gramática, dialéctica y retórica. Quadrivium: aritmética, geometría, astronomía y música."
+   "explicacion": "Trivium: gramática, dialéctica y retórica. Quadrivium: aritmética, geometría, astronomía y música. (Temario: tema 1, pág. 13)"
   },
   {
    "id": "EESF-X060",
@@ -935,7 +965,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "Las burbujas algorítmicas filtran la información, confirman sesgos y ponen en riesgo la pluralidad informativa."
+   "explicacion": "Las burbujas algorítmicas filtran la información, confirman sesgos y ponen en riesgo la pluralidad informativa. (Temario: tema 4, pág. 19)"
   },
   {
    "id": "EESF-X061",
@@ -951,7 +981,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "En la familia transnacional los miembros residen en países distintos y mantienen a distancia vínculos económicos, afectivos y de cuidado."
+   "explicacion": "En la familia transnacional los miembros residen en países distintos y mantienen a distancia vínculos económicos, afectivos y de cuidado. (Temario: tema 2, pág. 21)"
   },
   {
    "id": "EESF-X062",
@@ -967,7 +997,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "En Estados Unidos cada estado y distrito escolar tiene autonomía sobre currículos y políticas. La centralización es propia de Corea del Sur, y la equidad y la confianza en el profesorado, de Finlandia."
+   "explicacion": "En Estados Unidos cada estado y distrito escolar tiene autonomía sobre currículos y políticas. La centralización es propia de Corea del Sur, y la equidad y la confianza en el profesorado, de Finlandia. (Temario: tema 3, pág. 17)"
   },
   {
    "id": "EESF-X063",
@@ -983,7 +1013,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "Es una relación parasocial: un vínculo emocional unidireccional con alguien que desconoce la existencia de quien le sigue."
+   "explicacion": "Es una relación parasocial: un vínculo emocional unidireccional con alguien que desconoce la existencia de quien le sigue. (Temario: tema 4, págs. 20 y 23)"
   },
   {
    "id": "EESF-X064",
@@ -999,7 +1029,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "La función económica prepara para el mercado laboral y para adaptarse a los avances tecnológicos y a los cambios en los sistemas productivos."
+   "explicacion": "La función económica prepara para el mercado laboral y para adaptarse a los avances tecnológicos y a los cambios en los sistemas productivos. (Temario: tema 1, pág. 30)"
   },
   {
    "id": "EESF-X065",
@@ -1015,7 +1045,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "La escuela debe enseñar a seleccionar información relevante, analizar y contrastar las fuentes y trabajar de forma colaborativa."
+   "explicacion": "La escuela debe enseñar a seleccionar información relevante, analizar y contrastar las fuentes y trabajar de forma colaborativa. (Temario: tema 3, págs. 14 y 15)"
   },
   {
    "id": "EESF-X066",
@@ -1031,7 +1061,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "El origen familiar condiciona el acceso a recursos educativos, culturales y económicos. Las familias con más capital pueden ofrecer más apoyo académico."
+   "explicacion": "El origen familiar condiciona el acceso a recursos educativos, culturales y económicos. Las familias con más capital pueden ofrecer más apoyo académico. (Temario: tema 2, pág. 15)"
   },
   {
    "id": "EESF-X067",
@@ -1047,7 +1077,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "Educare aporta la transmisión de saberes y la guía. Educere, el desarrollo de las capacidades y la autonomía. En la práctica actual se complementan."
+   "explicacion": "Educare aporta la transmisión de saberes y la guía. Educere, el desarrollo de las capacidades y la autonomía. En la práctica actual se complementan. (Temario: tema 1, págs. 20 y 22)"
   },
   {
    "id": "EESF-X068",
@@ -1063,7 +1093,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "La corresponsabilidad no se limita a acudir a reuniones: pide un diálogo permanente, objetivos compartidos y estrategias coordinadas."
+   "explicacion": "La corresponsabilidad no se limita a acudir a reuniones: pide un diálogo permanente, objetivos compartidos y estrategias coordinadas. (Temario: tema 2, pág. 25)"
   },
   {
    "id": "EESF-X069",
@@ -1079,7 +1109,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "No basta con enseñar a verificar fuentes: el alumnado debe reconocer también sus propios sesgos cognitivos."
+   "explicacion": "No basta con enseñar a verificar fuentes: el alumnado debe reconocer también sus propios sesgos cognitivos. (Temario: tema 4, págs. 19 y 23)"
   },
   {
    "id": "EESF-X070",
@@ -1095,7 +1125,7 @@
    "origen": "Examen A EESF.docx",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "Finlandia se apoya en la equidad, la confianza en los docentes y programas de refuerzo ajustados a cada estudiante, casi sin controles externos."
+   "explicacion": "Finlandia se apoya en la equidad, la confianza en los docentes y programas de refuerzo ajustados a cada estudiante, casi sin controles externos. (Temario: tema 3, pág. 21)"
   },
   {
    "id": "EESF-X071",
@@ -1111,7 +1141,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "El star system convirtió a las estrellas en iconos cuyas formas de vestir, gestos y actitudes imitaban millones de espectadores."
+   "explicacion": "El star system convirtió a las estrellas en iconos cuyas formas de vestir, gestos y actitudes imitaban millones de espectadores. (Temario: tema 4, pág. 8)"
   },
   {
    "id": "EESF-X072",
@@ -1127,7 +1157,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "El exosistema incluye contextos en los que la persona no participa directamente pero que le influyen, como el entorno laboral de los padres."
+   "explicacion": "El exosistema incluye contextos en los que la persona no participa directamente pero que le influyen, como el entorno laboral de los padres. (Temario: tema 2, pág. 8)"
   },
   {
    "id": "EESF-X073",
@@ -1143,7 +1173,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "La mayéutica de Sócrates se basa en preguntas que ayudan al interlocutor a descubrir el conocimiento por sí mismo."
+   "explicacion": "La mayéutica de Sócrates se basa en preguntas que ayudan al interlocutor a descubrir el conocimiento por sí mismo. (Temario: tema 1, pág. 8)"
   },
   {
    "id": "EESF-X074",
@@ -1159,7 +1189,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "Las funciones implícitas no aparecen en los documentos oficiales: las rutinas y la relación entre profesorado y alumnado consolidan valores y formas de autoridad."
+   "explicacion": "Las funciones implícitas no aparecen en los documentos oficiales: las rutinas y la relación entre profesorado y alumnado consolidan valores y formas de autoridad. (Temario: tema 3, pág. 11)"
   },
   {
    "id": "EESF-X075",
@@ -1175,7 +1205,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "La familia transmite el lenguaje y los sistemas simbólicos: en ella el niño aprende a nombrar objetos, emociones y relaciones."
+   "explicacion": "La familia transmite el lenguaje y los sistemas simbólicos: en ella el niño aprende a nombrar objetos, emociones y relaciones. (Temario: tema 2, pág. 7)"
   },
   {
    "id": "EESF-X076",
@@ -1191,7 +1221,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "Durante el franquismo, las radionovelas difundieron el nacionalcatolicismo y los modelos de feminidad hegemónicos dentro del ámbito doméstico."
+   "explicacion": "Durante el franquismo, las radionovelas difundieron el nacionalcatolicismo y los modelos de feminidad hegemónicos dentro del ámbito doméstico. (Temario: tema 4, pág. 12)"
   },
   {
    "id": "EESF-X077",
@@ -1207,7 +1237,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "El pilar normativo reúne valores y expectativas que generan un deber moral, aunque no estén recogidos en ninguna ley."
+   "explicacion": "El pilar normativo reúne valores y expectativas que generan un deber moral, aunque no estén recogidos en ninguna ley. (Temario: tema 3, pág. 12)"
   },
   {
    "id": "EESF-X078",
@@ -1223,7 +1253,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "Aprender a ser favorece el desarrollo de la personalidad, la autonomía, la creatividad y la responsabilidad ética."
+   "explicacion": "Aprender a ser favorece el desarrollo de la personalidad, la autonomía, la creatividad y la responsabilidad ética. (Temario: tema 1, pág. 21)"
   },
   {
    "id": "EESF-X079",
@@ -1239,7 +1269,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "El temario pone como ejemplo el instituto Daewon de Seúl: acceso selectivo, academias privadas por la tarde y fuerte presión para alcanzar la excelencia."
+   "explicacion": "El temario pone como ejemplo el instituto Daewon de Seúl: acceso selectivo, academias privadas por la tarde y fuerte presión para alcanzar la excelencia. (Temario: tema 3, pág. 19)"
   },
   {
    "id": "EESF-X080",
@@ -1255,7 +1285,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "La función política desarrolla habilidades para la participación democrática, el debate público y la deliberación colectiva."
+   "explicacion": "La función política desarrolla habilidades para la participación democrática, el debate público y la deliberación colectiva. (Temario: tema 1, pág. 30)"
   },
   {
    "id": "EESF-X081",
@@ -1271,7 +1301,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "La industrialización y el éxodo rural rompieron la familia extensa del medio rural y consolidaron la familia nuclear en las ciudades."
+   "explicacion": "La industrialización y el éxodo rural rompieron la familia extensa del medio rural y consolidaron la familia nuclear en las ciudades. (Temario: tema 2, pág. 18)"
   },
   {
    "id": "EESF-X082",
@@ -1287,7 +1317,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "La televisión reunía a la audiencia en programas simultáneos. Internet y las plataformas trajeron un consumo individual, personalizado y bajo demanda."
+   "explicacion": "La televisión reunía a la audiencia en programas simultáneos. Internet y las plataformas trajeron un consumo individual, personalizado y bajo demanda. (Temario: tema 4, págs. 14 y 19)"
   },
   {
    "id": "EESF-X083",
@@ -1303,7 +1333,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "Aprender a hacer es adquirir competencias prácticas para la acción, el trabajo colaborativo y la resolución creativa de problemas."
+   "explicacion": "Aprender a hacer es adquirir competencias prácticas para la acción, el trabajo colaborativo y la resolución creativa de problemas. (Temario: tema 1, pág. 21)"
   },
   {
    "id": "EESF-X084",
@@ -1319,7 +1349,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "El pilar cognitivo son las creencias y supuestos que dan sentido a la institución. El temario cita justo la educación como llave para ascender socialmente."
+   "explicacion": "El pilar cognitivo son las creencias y supuestos que dan sentido a la institución. El temario cita justo la educación como llave para ascender socialmente. (Temario: tema 3, pág. 12)"
   },
   {
    "id": "EESF-X085",
@@ -1335,7 +1365,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "El diseño adictivo usa recompensas intermitentes y notificaciones estratégicas para alargar la permanencia en la plataforma."
+   "explicacion": "El diseño adictivo usa recompensas intermitentes y notificaciones estratégicas para alargar la permanencia en la plataforma. (Temario: tema 4, pág. 21)"
   },
   {
    "id": "EESF-X086",
@@ -1351,7 +1381,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "Importa menos la forma de la familia que la calidad de las relaciones y el apoyo que da a los niños."
+   "explicacion": "Importa menos la forma de la familia que la calidad de las relaciones y el apoyo que da a los niños. (Temario: tema 2, págs. 21 y 23)"
   },
   {
    "id": "EESF-X087",
@@ -1367,7 +1397,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "Cada publicación funciona como una «microprueba» pública cuya aprobación se mide al instante e influye en la identidad digital."
+   "explicacion": "Cada publicación funciona como una «microprueba» pública cuya aprobación se mide al instante e influye en la identidad digital. (Temario: tema 4, pág. 20)"
   },
   {
    "id": "EESF-X088",
@@ -1383,7 +1413,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "La función cultural se centra en transmitir, preservar y desarrollar el patrimonio cultural entre generaciones."
+   "explicacion": "La función cultural se centra en transmitir, preservar y desarrollar el patrimonio cultural entre generaciones. (Temario: tema 1, pág. 28)"
   },
   {
    "id": "EESF-X089",
@@ -1399,7 +1429,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "La socialización informal transmite roles de forma implícita en la vida cotidiana, y puede entrar en conflicto con las normas expresadas."
+   "explicacion": "La socialización informal transmite roles de forma implícita en la vida cotidiana, y puede entrar en conflicto con las normas expresadas. (Temario: tema 2, págs. 5 y 6)"
   },
   {
    "id": "EESF-X090",
@@ -1415,7 +1445,7 @@
    "origen": "Examen B EESF.docx",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "La innovación puede actuar como «escaparate racional»: da prestigio y legitimidad a la institución aunque su impacto real sea escaso."
+   "explicacion": "La innovación puede actuar como «escaparate racional»: da prestigio y legitimidad a la institución aunque su impacto real sea escaso. (Temario: tema 3, pág. 9)"
   },
   {
    "id": "EESF-X091",
@@ -1431,7 +1461,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "En Mesopotamia y Egipto surgieron los primeros sistemas organizados de enseñanza. La educación era un privilegio de las élites, no universal."
+   "explicacion": "En Mesopotamia y Egipto surgieron los primeros sistemas organizados de enseñanza. La educación era un privilegio de las élites, no universal. (Temario: tema 1, pág. 5)"
   },
   {
    "id": "EESF-X092",
@@ -1447,7 +1477,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "Egipto bifurcó el conocimiento en dos vías: la sacerdotal (jeroglíficos, astronomía, matemáticas) y la funcionarial (escritura hierática y geometría práctica)."
+   "explicacion": "Egipto bifurcó el conocimiento en dos vías: la sacerdotal (jeroglíficos, astronomía, matemáticas) y la funcionarial (escritura hierática y geometría práctica). (Temario: tema 1, pág. 6)"
   },
   {
    "id": "EESF-X093",
@@ -1463,7 +1493,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "Los romanos buscaban la utilitas, la utilidad práctica: formar para la vida pública y para hablar y persuadir."
+   "explicacion": "Los romanos buscaban la utilitas, la utilidad práctica: formar para la vida pública y para hablar y persuadir. (Temario: tema 1, pág. 11)"
   },
   {
    "id": "EESF-X094",
@@ -1479,7 +1509,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "Las madrasas eran instituciones educativas superiores del mundo islámico, fundadas desde el siglo XI en ciudades como Bagdad."
+   "explicacion": "Las madrasas eran instituciones educativas superiores del mundo islámico, fundadas desde el siglo XI en ciudades como Bagdad. (Temario: tema 1, pág. 14)"
   },
   {
    "id": "EESF-X095",
@@ -1495,7 +1525,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "Educere significa sacar o conducir hacia fuera, y se asocia al desarrollo de las potencialidades. Educare es criar, alimentar y transmitir."
+   "explicacion": "Educere significa sacar o conducir hacia fuera, y se asocia al desarrollo de las potencialidades. Educare es criar, alimentar y transmitir. (Temario: tema 1, pág. 18)"
   },
   {
    "id": "EESF-X096",
@@ -1511,7 +1541,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "Para Durkheim la educación no es un proceso espontáneo, sino una construcción social que hace interiorizar roles y reglas y asegura la integración."
+   "explicacion": "Para Durkheim la educación no es un proceso espontáneo, sino una construcción social que hace interiorizar roles y reglas y asegura la integración. (Temario: tema 1, pág. 20)"
   },
   {
    "id": "EESF-X097",
@@ -1527,7 +1557,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "La socialización secundaria se da al incorporarse a nuevos espacios, como la escuela o los grupos de iguales. La primaria corresponde sobre todo a la familia."
+   "explicacion": "La socialización secundaria se da al incorporarse a nuevos espacios, como la escuela o los grupos de iguales. La primaria corresponde sobre todo a la familia. (Temario: tema 1, pág. 27)"
   },
   {
    "id": "EESF-X098",
@@ -1543,7 +1573,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "El concepto de \"educación\" y su evolución histórica",
    "origen_tipo": "real",
-   "explicacion": "Para Aristóteles, la eudaimonía es la felicidad entendida como realización plena del potencial humano a través de la virtud."
+   "explicacion": "Para Aristóteles, la eudaimonía es la felicidad entendida como realización plena del potencial humano a través de la virtud. (Temario: tema 1, pág. 9)"
   },
   {
    "id": "EESF-X099",
@@ -1559,7 +1589,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "El mesosistema son las interrelaciones entre microsistemas, como familia y escuela. Los cambios en el tiempo son el cronosistema, y los valores y leyes, el macrosistema."
+   "explicacion": "El mesosistema son las interrelaciones entre microsistemas, como familia y escuela. Los cambios en el tiempo son el cronosistema, y los valores y leyes, el macrosistema. (Temario: tema 2, pág. 8)"
   },
   {
    "id": "EESF-X100",
@@ -1575,7 +1605,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "La visión androcéntrica se centra en los hombres y la etnocéntrica toma como referencia la propia cultura, en este caso los valores occidentales."
+   "explicacion": "La visión androcéntrica se centra en los hombres y la etnocéntrica toma como referencia la propia cultura, en este caso los valores occidentales. (Temario: tema 2, pág. 12)"
   },
   {
    "id": "EESF-X101",
@@ -1591,7 +1621,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "Las familias matrifocales se centran en mujeres (madres, abuelas) como figuras de autoridad y sustento económico."
+   "explicacion": "Las familias matrifocales se centran en mujeres (madres, abuelas) como figuras de autoridad y sustento económico. (Temario: tema 2, pág. 11)"
   },
   {
    "id": "EESF-X102",
@@ -1607,7 +1637,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "En la familia monoparental un solo progenitor convive con uno o varios descendientes. La nacionalidad de Ana no influye en la clasificación."
+   "explicacion": "En la familia monoparental un solo progenitor convive con uno o varios descendientes. La nacionalidad de Ana no influye en la clasificación. (Temario: tema 2, pág. 11)"
   },
   {
    "id": "EESF-X103",
@@ -1623,7 +1653,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "La Convención supera la idea de la infancia como etapa de protección pasiva y reconoce a los menores como sujetos activos de derechos."
+   "explicacion": "La Convención supera la idea de la infancia como etapa de protección pasiva y reconoce a los menores como sujetos activos de derechos. (Temario: tema 2, pág. 24)"
   },
   {
    "id": "EESF-X104",
@@ -1639,7 +1669,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La familia, actor y agente educativo en el siglo XXI",
    "origen_tipo": "real",
-   "explicacion": "En la etapa primitiva predominaba la familia extensa o troncal. En la evolucionada, desde 1975, aparece una pluralidad de formas familiares."
+   "explicacion": "En la etapa primitiva predominaba la familia extensa o troncal. En la evolucionada, desde 1975, aparece una pluralidad de formas familiares. (Temario: tema 2, págs. 17 y 20)"
   },
   {
    "id": "EESF-X105",
@@ -1655,7 +1685,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "El isomorfismo institucional (DiMaggio y Powell, 1983) explica la uniformidad entre centros. No tiene relación con el pensamiento confuciano ni con beneficios pedagógicos."
+   "explicacion": "El isomorfismo institucional (DiMaggio y Powell, 1983) explica la uniformidad entre centros. No tiene relación con el pensamiento confuciano ni con beneficios pedagógicos. (Temario: tema 3, págs. 12 y 13)"
   },
   {
    "id": "EESF-X106",
@@ -1671,7 +1701,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "En Estados Unidos cada estado y distrito escolar tiene autonomía para diseñar sus currículos y políticas educativas."
+   "explicacion": "En Estados Unidos cada estado y distrito escolar tiene autonomía para diseñar sus currículos y políticas educativas. (Temario: tema 3, pág. 16)"
   },
   {
    "id": "EESF-X107",
@@ -1687,7 +1717,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "La normatividad consiste en establecer reglas y expectativas de conducta. Las demás opciones describen la durabilidad, la arquitectura organizacional y la legitimidad social."
+   "explicacion": "La normatividad consiste en establecer reglas y expectativas de conducta. Las demás opciones describen la durabilidad, la arquitectura organizacional y la legitimidad social. (Temario: tema 3, pág. 4)"
   },
   {
    "id": "EESF-X108",
@@ -1703,7 +1733,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "La escuela paralela es el conjunto de vías por las que, al margen de la escuela, llegan al alumnado informaciones y cierta formación cultural, sobre todo a través de los medios."
+   "explicacion": "La escuela paralela es el conjunto de vías por las que, al margen de la escuela, llegan al alumnado informaciones y cierta formación cultural, sobre todo a través de los medios. (Temario: tema 4, pág. 4)"
   },
   {
    "id": "EESF-X109",
@@ -1719,7 +1749,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La institución educativa en la sociedad del conocimiento",
    "origen_tipo": "real",
-   "explicacion": "Es falsa porque el sistema surcoreano está fuertemente centralizado. La descentralización es propia de Estados Unidos."
+   "explicacion": "Es falsa porque el sistema surcoreano está fuertemente centralizado. La descentralización es propia de Estados Unidos. (Temario: tema 3, págs. 17 y 18)"
   },
   {
    "id": "EESF-X110",
@@ -1735,7 +1765,7 @@
    "origen": "Test repaso EESF 17-12-2026.pdf",
    "tema_titulo": "La escuela paralela: medios de comunicación y educación",
    "origen_tipo": "real",
-   "explicacion": "Es falsa porque los vínculos parasociales son unidireccionales: el influencer desconoce la existencia de cada seguidor."
+   "explicacion": "Es falsa porque los vínculos parasociales son unidireccionales: el influencer desconoce la existencia de cada seguidor. (Temario: tema 4, pág. 23)"
   }
  ]
 }

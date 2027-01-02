@@ -1,7 +1,7 @@
 {
  "asignatura": "CCE",
  "nombre": "Currículos y complementos disciplinares en Economía",
- "version": 1,
+ "version": 2,
  "preguntas": [
   {
    "id": "CCE-X001",
@@ -16,7 +16,8 @@
    "correcta": 2,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La educación económica prepara para interpretar decisiones que afectan a familias, empresas y gobiernos. Esa comprensión permite valorar alternativas y actuar con criterio ante un problema real. (Temario: tema 1, pág. 3)"
   },
   {
    "id": "CCE-X002",
@@ -31,7 +32,8 @@
    "correcta": 1,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Analizar un problema económico exige comparar explicaciones y comprobar qué datos sostienen cada una. Así se ejercitan el juicio crítico y la búsqueda de soluciones. (Temario: tema 1, pág. 7)"
   },
   {
    "id": "CCE-X003",
@@ -46,7 +48,8 @@
    "correcta": 2,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Comprender cómo se asignan los recursos permite participar con fundamento en debates públicos, por ejemplo, sobre los efectos de una subida de impuestos. (Temario: tema 1, pág. 5)"
   },
   {
    "id": "CCE-X004",
@@ -61,7 +64,8 @@
    "correcta": 1,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Leer una tabla de precios o interpretar una tasa de desempleo son aplicaciones prácticas del análisis de datos que la unidad propone desarrollar. (Temario: tema 1, pág. 5)"
   },
   {
    "id": "CCE-X005",
@@ -76,7 +80,8 @@
    "correcta": 0,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Conocer la oferta y la demanda de trabajo ayuda a interpretar qué perfiles buscan las empresas y qué factores influyen en las oportunidades de empleo. (Temario: tema 1, pág. 5)"
   },
   {
    "id": "CCE-X006",
@@ -91,7 +96,8 @@
    "correcta": 2,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Reconocer una necesidad sin atender es el punto de partida para proponer un bien o servicio y estudiar si el proyecto puede ser viable. (Temario: tema 1, pág. 5)"
   },
   {
    "id": "CCE-X007",
@@ -106,7 +112,8 @@
    "correcta": 1,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario relaciona a Smith con dos operaciones complementarias: razonar con datos cuantitativos y valorar la solidez de los argumentos basados en ellos. (Temario: tema 1, pág. 6)"
   },
   {
    "id": "CCE-X008",
@@ -121,7 +128,8 @@
    "correcta": 1,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario vincula a Keynes con el uso de estos conceptos para administrar las finanzas personales. Elaborar un presupuesto permite decidir cuánto gastar y cuánto reservar. (Temario: tema 1, pág. 6)"
   },
   {
    "id": "CCE-X009",
@@ -136,7 +144,8 @@
    "correcta": 2,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El grupo contrasta propuestas, reparte tareas y negocia una solución conjunta. Estas acciones desarrollan la colaboración y la capacidad de argumentar. (Temario: tema 1, pág. 6)"
   },
   {
    "id": "CCE-X010",
@@ -151,7 +160,8 @@
    "correcta": 1,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El juicio crítico requiere examinar la evidencia y contrastar puntos de vista antes de aceptar una explicación económica. (Temario: tema 1, pág. 7)"
   },
   {
    "id": "CCE-X011",
@@ -166,7 +176,8 @@
    "correcta": 0,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El razonamiento cuantitativo permite comparar magnitudes, reconocer tendencias y extraer conclusiones de una representación gráfica. (Temario: tema 1, pág. 7)"
   },
   {
    "id": "CCE-X012",
@@ -181,7 +192,8 @@
    "correcta": 2,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La inflación se puede medir mediante la variación de un índice de precios. Por eso sirve de ejemplo de magnitud económica cuantitativa. (Temario: tema 1, pág. 7)"
   },
   {
    "id": "CCE-X013",
@@ -196,7 +208,8 @@
    "correcta": 0,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El presupuesto relaciona ingresos y gastos, mientras que el tipo de interés ayuda a valorar cuánto cuesta un préstamo o cuánto rinde un ahorro. (Temario: tema 1, pág. 8)"
   },
   {
    "id": "CCE-X014",
@@ -211,7 +224,8 @@
    "correcta": 0,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Comprender costes, riesgos y condiciones ayuda a detectar ofertas financieras engañosas y a valorar sus posibles consecuencias. (Temario: tema 1, pág. 9)"
   },
   {
    "id": "CCE-X015",
@@ -226,7 +240,8 @@
    "correcta": 1,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario atribuye a Froyen y Larch la relación entre formación disciplinar y precisión docente. Dominar un concepto permite explicarlo y aclarar dudas sin distorsionarlo. (Temario: tema 1, pág. 9)"
   },
   {
    "id": "CCE-X016",
@@ -241,7 +256,8 @@
    "correcta": 1,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La referencia a Walstad destaca la actualización del profesorado. Seguir los cambios económicos permite elegir ejemplos que expliquen la realidad que observa el alumnado. (Temario: tema 1, pág. 10)"
   },
   {
    "id": "CCE-X017",
@@ -256,7 +272,8 @@
    "correcta": 2,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El apartado sobre formación docente presenta al Council for Economic Education como entidad estadounidense que ofrece programas y recursos para la enseñanza económica. (Temario: tema 1, pág. 10)"
   },
   {
    "id": "CCE-X018",
@@ -271,7 +288,8 @@
    "correcta": 1,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El análisis económico permite anticipar consecuencias y comparar opciones. Una administración puede utilizarlo para valorar a quién beneficia una medida y qué recursos necesita. (Temario: tema 1, pág. 12)"
   },
   {
    "id": "CCE-X019",
@@ -286,7 +304,8 @@
    "correcta": 1,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario incluye la automatización y el crecimiento entre las tendencias que conviene estudiar para comprender cómo cambian la producción y el empleo. (Temario: tema 1, pág. 13)"
   },
   {
    "id": "CCE-X020",
@@ -301,7 +320,8 @@
    "correcta": 0,
    "origen": "Test_Unidad1_Economia_20_preguntas ok.docx",
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El estudio del mercado laboral permite relacionar los perfiles que demandan las empresas con las capacidades disponibles entre quienes buscan empleo. (Temario: tema 1, pág. 17)"
   },
   {
    "id": "CCE-X021",
@@ -316,7 +336,8 @@
    "correcta": 1,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La Constitución gaditana extendía el principio de instrucción primaria a toda la población y preveía planes comunes para el Estado. (Temario: tema 2, pág. 5)"
   },
   {
    "id": "CCE-X022",
@@ -331,7 +352,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El Informe Quintana de 1814 trató de llevar a la práctica los principios de instrucción pública recogidos dos años antes en la Constitución. (Temario: tema 2, pág. 5)"
   },
   {
    "id": "CCE-X023",
@@ -346,7 +368,8 @@
    "correcta": 3,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El Reglamento de 1821 organizó tres grados de enseñanza y recogió la gratuidad de la instrucción pública. La escolarización hasta los 14 años corresponde a reformas posteriores. (Temario: tema 2, pág. 5)"
   },
   {
    "id": "CCE-X024",
@@ -361,7 +384,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El Plan de Calomarde sustituyó el reglamento liberal bajo Fernando VII. Reforzó la centralización de las universidades y la jerarquía en la inspección de las escuelas. (Temario: tema 2, pág. 5)"
   },
   {
    "id": "CCE-X025",
@@ -376,7 +400,8 @@
    "correcta": 1,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El plan de 1836 buscaba secularizar la enseñanza y organizaba la instrucción en tres grados: primario, secundario y superior. (Temario: tema 2, pág. 5)"
   },
   {
    "id": "CCE-X026",
@@ -391,7 +416,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El Plan Pidal de 1845 abandonó la pretensión de extender la universalidad y la gratuidad a todos los grados y sentó bases para la posterior Ley Moyano. (Temario: tema 2, pág. 6)"
   },
   {
    "id": "CCE-X027",
@@ -406,7 +432,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La afirmación es falsa porque la Ley Moyano admitía la iniciativa privada en la enseñanza primaria y secundaria. El Estado se reservaba la gestión de la enseñanza superior. (Temario: tema 2, pág. 6)"
   },
   {
    "id": "CCE-X028",
@@ -421,7 +448,8 @@
    "correcta": 0,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La ley fijó la obligatoriedad entre los seis y los nueve años. También previó gratuidad para las familias que no podían pagar la enseñanza. (Temario: tema 2, pág. 6)"
   },
   {
    "id": "CCE-X029",
@@ -436,7 +464,8 @@
    "correcta": 1,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La revolución de septiembre de 1868, conocida como La Gloriosa, puso fin al reinado de Isabel II y abrió el Sexenio Revolucionario. (Temario: tema 2, pág. 7)"
   },
   {
    "id": "CCE-X030",
@@ -451,7 +480,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La libertad de cátedra formaba parte de la apertura educativa del Sexenio. El decreto reconocía margen al profesorado para decidir cómo enseñar. (Temario: tema 2, pág. 7)"
   },
   {
    "id": "CCE-X031",
@@ -466,7 +496,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Durante la Restauración, la alternancia política dio lugar a medidas educativas que se modificaban al cambiar el gobierno. Eso dificultaba su continuidad. (Temario: tema 2, pág. 7)"
   },
   {
    "id": "CCE-X032",
@@ -481,7 +512,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Giner de los Ríos formó parte de los catedráticos vinculados al krausismo que defendieron la libertad de cátedra e impulsaron la Institución Libre de Enseñanza. (Temario: tema 2, pág. 7)"
   },
   {
    "id": "CCE-X033",
@@ -496,7 +528,8 @@
    "correcta": 1,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El proyecto republicano buscó una escuela laica y mixta, con enseñanza primaria obligatoria y gratuita. La coeducación y la laicidad identifican la opción correcta. (Temario: tema 2, pág. 8)"
   },
   {
    "id": "CCE-X034",
@@ -511,7 +544,8 @@
    "correcta": 3,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La enseñanza de posguerra quedó sometida al control político y religioso. Una libertad de cátedra plena resultaba incompatible con ese control. (Temario: tema 2, pág. 8)"
   },
   {
    "id": "CCE-X035",
@@ -526,7 +560,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La ley de 1945 consolidó la intervención de la Iglesia católica en la enseñanza primaria dentro del modelo confesional de la posguerra. (Temario: tema 2, pág. 21)"
   },
   {
    "id": "CCE-X036",
@@ -541,7 +576,8 @@
    "correcta": 1,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Se conoce como Ley Villar por el ministro José Luis Villar Palasí, que impulsó la reforma educativa de 1970. (Temario: tema 2, pág. 10)"
   },
   {
    "id": "CCE-X037",
@@ -556,7 +592,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La LGE organizó la EGB y el Bachillerato Unificado y Polivalente. La ESO apareció posteriormente con la LOGSE de 1990. (Temario: tema 2, pág. 10)"
   },
   {
    "id": "CCE-X038",
@@ -571,7 +608,8 @@
    "correcta": 1,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El artículo 27 reconoce el derecho a la educación y la libertad de enseñanza. También fija principios como la obligatoriedad y la gratuidad de la enseñanza básica. (Temario: tema 2, págs. 10 y 11)"
   },
   {
    "id": "CCE-X039",
@@ -586,7 +624,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La LODE de 1985 desarrolló el derecho a la educación y articuló la financiación pública de centros privados mediante el régimen de conciertos. (Temario: tema 2, pág. 11)"
   },
   {
    "id": "CCE-X040",
@@ -601,7 +640,8 @@
    "correcta": 1,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La LOGSE prolongó la escolaridad obligatoria dos años y situó su final a los 16, coincidiendo con el término ordinario de la ESO. (Temario: tema 2, pág. 11)"
   },
   {
    "id": "CCE-X041",
@@ -616,7 +656,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La LOCE (2002) quedó paralizada tras el cambio de gobierno y no llegó a aplicarse; se mantuvo la LOGSE. (Temario: tema 2, pág. 12)"
   },
   {
    "id": "CCE-X042",
@@ -631,7 +672,8 @@
    "correcta": 3,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario enumera la defensa de la infancia, la igualdad de género, el éxito educativo, la sostenibilidad y la adaptación digital. La centralización queda fuera de esa relación. (Temario: tema 2, pág. 12)"
   },
   {
    "id": "CCE-X043",
@@ -646,7 +688,8 @@
    "correcta": 3,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La calificación de Religión no computa cuando concurren los expedientes académicos. (Temario: tema 2, pág. 13)"
   },
   {
    "id": "CCE-X044",
@@ -661,7 +704,8 @@
    "correcta": 1,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La relación de competencias clave incorpora expresamente la plurilingüe, que reconoce el uso de distintas lenguas para aprender y comunicarse. (Temario: tema 2, pág. 13)"
   },
   {
    "id": "CCE-X045",
@@ -676,7 +720,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El Gobierno determina los aspectos básicos comunes después de consultar a las comunidades autónomas. Estas desarrollan el currículo en su ámbito. (Temario: tema 2, pág. 14)"
   },
   {
    "id": "CCE-X046",
@@ -688,10 +733,11 @@
     "General.",
     "Tecnológico Superior."
    ],
-   "correcta": 0,
+   "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El Bachillerato se estructura en cuatro modalidades: General, Artes, Ciencias y Tecnología, y Humanidades y Ciencias Sociales. (Temario: tema 2, pág. 15)"
   },
   {
    "id": "CCE-X047",
@@ -706,7 +752,8 @@
    "correcta": 1,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La definición reúne las metas de aprendizaje, los desempeños, los contenidos, los métodos y los referentes de evaluación. Un horario solo distribuye el tiempo para desarrollarlos. (Temario: tema 2, pág. 16)"
   },
   {
    "id": "CCE-X048",
@@ -721,7 +768,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las competencias específicas describen qué debe hacer el alumnado de una materia al movilizar sus saberes. Los criterios permiten valorar el desempeño alcanzado. (Temario: tema 2, pág. 17)"
   },
   {
    "id": "CCE-X049",
@@ -736,7 +784,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las razones expuestas se refieren a interpretar fenómenos, adquirir habilidades prácticas y valorar decisiones económicas. Ninguna plantea desplazar el estudio de la historia. (Temario: tema 2, pág. 17)"
   },
   {
    "id": "CCE-X050",
@@ -751,7 +800,8 @@
    "correcta": 2,
    "origen": "Test_Unidad 2 Las leyes educativas.docx",
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario describe el paso desde contenidos económicos integrados en Ciencias Sociales hasta materias propias con presencia explícita en el currículo. (Temario: tema 2, pág. 20)"
   },
   {
    "id": "CCE-X051",
@@ -766,7 +816,8 @@
    "correcta": 0,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La introducción de la unidad sitúa el desarrollo educativo de este enfoque en los años noventa y menciona a Francia y España como primeros ejemplos. (Temario: tema 3, pág. 3)"
   },
   {
    "id": "CCE-X052",
@@ -781,7 +832,8 @@
    "correcta": 2,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los cuatro pilares son aprender a conocer, a hacer, a vivir juntos y a ser. Competir queda fuera de esa enumeración. (Temario: tema 3, pág. 5)"
   },
   {
    "id": "CCE-X053",
@@ -796,7 +848,8 @@
    "correcta": 0,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En este contexto, una competencia designa la capacidad de actuar adecuadamente ante una tarea, movilizando los recursos que la situación exige. (Temario: tema 3, pág. 5)"
   },
   {
    "id": "CCE-X054",
@@ -811,7 +864,8 @@
    "correcta": 3,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario atribuye a Roegiers la idea de reunir y utilizar recursos diversos para resolver una situación-problema. (Temario: tema 3, pág. 6)"
   },
   {
    "id": "CCE-X055",
@@ -826,7 +880,8 @@
    "correcta": 1,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Pérez Gómez integra los conocimientos y las destrezas con factores como las actitudes y los valores que orientan la actuación. (Temario: tema 3, pág. 6)"
   },
   {
    "id": "CCE-X056",
@@ -841,7 +896,8 @@
    "correcta": 2,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las competencias clave expresan qué desempeños necesita el alumnado para avanzar en su formación y responder a los retos que encuentra. (Temario: tema 3, pág. 6)"
   },
   {
    "id": "CCE-X057",
@@ -856,7 +912,8 @@
    "correcta": 0,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario distingue componentes conceptuales, procedimentales y actitudinales. La memorización es una estrategia posible y carece de categoría propia en esta clasificación. (Temario: tema 3, pág. 6)"
   },
   {
    "id": "CCE-X058",
@@ -871,7 +928,8 @@
    "correcta": 3,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El término pasó del ámbito laboral al educativo. En su origen subrayaba la capacidad de utilizar la cualificación profesional en situaciones concretas. (Temario: tema 3, pág. 6)"
   },
   {
    "id": "CCE-X059",
@@ -886,7 +944,8 @@
    "correcta": 1,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "DeSeCo es el proyecto de la OCDE dedicado a definir y seleccionar competencias. La unidad lo distingue de CHEERS, centrado en las demandas del mundo laboral. (Temario: tema 3, pág. 7)"
   },
   {
    "id": "CCE-X060",
@@ -901,7 +960,8 @@
    "correcta": 2,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Lisboa fijó para 2010 una meta de competitividad basada en el conocimiento, vinculada también al crecimiento sostenible, al empleo y a la cohesión social. (Temario: tema 3, pág. 7)"
   },
   {
    "id": "CCE-X061",
@@ -916,7 +976,8 @@
    "correcta": 3,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las competencias clave son transferibles entre contextos y se desarrollan en varias materias. Esa amplitud explica su utilidad para el aprendizaje permanente. (Temario: tema 3, pág. 7)"
   },
   {
    "id": "CCE-X062",
@@ -931,7 +992,8 @@
    "correcta": 1,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La LOE incorporó expresamente las competencias al currículo español en el marco de los compromisos europeos para 2010. (Temario: tema 3, pág. 8)"
   },
   {
    "id": "CCE-X063",
@@ -946,7 +1008,8 @@
    "correcta": 2,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los libros de texto son recursos para trabajar el currículo. La enumeración de la unidad sí recoge los saberes básicos, las competencias específicas y las situaciones de aprendizaje. (Temario: tema 3, pág. 8)"
   },
   {
    "id": "CCE-X064",
@@ -961,7 +1024,8 @@
    "correcta": 0,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El uso competente de la tecnología exige valorar la fiabilidad de la información, actuar de manera responsable y proteger los datos personales. (Temario: tema 3, pág. 8)"
   },
   {
    "id": "CCE-X065",
@@ -976,7 +1040,8 @@
    "correcta": 3,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "STEM reúne ciencias, tecnología, ingeniería y matemáticas. En una investigación escolar combina razonamiento matemático, métodos científicos y soluciones técnicas. (Temario: tema 3, pág. 9)"
   },
   {
    "id": "CCE-X066",
@@ -991,7 +1056,8 @@
    "correcta": 1,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Rodríguez Laguía destaca la coordinación y la cooperación. El trabajo conjunto permite que el alumnado ejercite una misma competencia en actividades y materias diferentes. (Temario: tema 3, pág. 9)"
   },
   {
    "id": "CCE-X067",
@@ -1006,7 +1072,8 @@
    "correcta": 2,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Para Pérez Gómez, el alumnado debe elaborar esquemas propios que le ayuden a comprender y actuar. Eso exige interpretar y relacionar la información que recibe. (Temario: tema 3, pág. 10)"
   },
   {
    "id": "CCE-X068",
@@ -1021,7 +1088,8 @@
    "correcta": 0,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las competencias específicas precisan cómo se trabajan las competencias clave en cada materia. Orientan la selección de tareas y de evidencias de aprendizaje. (Temario: tema 3, pág. 11)"
   },
   {
    "id": "CCE-X069",
@@ -1036,7 +1104,8 @@
    "correcta": 1,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El listado incluye formar equipos, idear soluciones sostenibles y elaborar prototipos. La interpretación de textos clásicos no constituye una competencia específica de esa relación. (Temario: tema 3, pág. 11)"
   },
   {
    "id": "CCE-X070",
@@ -1051,7 +1120,8 @@
    "correcta": 2,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Se trata de la CE6 de Economía, Emprendimiento y Actividad Empresarial del Bachillerato General. La materia concreta importa porque la numeración cambia entre asignaturas. (Temario: tema 3, pág. 12)"
   },
   {
    "id": "CCE-X071",
@@ -1066,7 +1136,8 @@
    "correcta": 0,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El ODS 17 se refiere a las alianzas para lograr los objetivos. Cooperar y distribuir responsabilidades permite que distintos agentes contribuyan a un objetivo común. (Temario: tema 3, pág. 14)"
   },
   {
    "id": "CCE-X072",
@@ -1081,7 +1152,8 @@
    "correcta": 3,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario vincula la educación financiera con el ODS 1, fin de la pobreza, al destacar la utilidad de gestionar recursos y afrontar situaciones de vulnerabilidad. (Temario: tema 3, pág. 14)"
   },
   {
    "id": "CCE-X073",
@@ -1096,7 +1168,8 @@
    "correcta": 1,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La materia promueve la interpretación crítica de la economía contemporánea desde varias disciplinas. Permite, por ejemplo, estudiar una iniciativa empresarial y sus efectos sociales. (Temario: tema 3, pág. 15)"
   },
   {
    "id": "CCE-X074",
@@ -1111,7 +1184,8 @@
    "correcta": 2,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Fernández Enguita atribuye a la escuela una doble función histórica: contribuir a la construcción del Estado-nación y socializar para la sociedad industrial. (Temario: tema 3, pág. 16)"
   },
   {
    "id": "CCE-X075",
@@ -1126,7 +1200,8 @@
    "correcta": 0,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La crítica advierte del riesgo de orientar la educación hacia las demandas del mercado laboral relegando otras finalidades formativas. (Temario: tema 3, pág. 17)"
   },
   {
    "id": "CCE-X076",
@@ -1141,7 +1216,8 @@
    "correcta": 3,
    "origen": "TEST UD3 El Marco Europeo ok.pdf",
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Evaluar destrezas de forma aislada puede dificultar que el alumnado relacione conocimientos y comprenda un problema como un todo. (Temario: tema 3, pág. 17)"
   },
   {
    "id": "CCE-X077",
@@ -1156,7 +1232,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Concretar el currículo implica traducir las orientaciones generales en decisiones de enseñanza adecuadas al contexto de un centro y de su alumnado. (Temario: tema 4, pág. 3)"
   },
   {
    "id": "CCE-X078",
@@ -1171,7 +1248,8 @@
    "correcta": 3,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Definir metas, organizar contenidos y escoger estrategias son decisiones didácticas. Fijar cuotas de escolarización pertenece a otro ámbito de gestión. (Temario: tema 4, pág. 3)"
   },
   {
    "id": "CCE-X079",
@@ -1186,7 +1264,8 @@
    "correcta": 2,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El profesorado organiza la enseñanza de su materia mediante programaciones y unidades que especifican qué se trabajará con cada grupo. (Temario: tema 4, pág. 3)"
   },
   {
    "id": "CCE-X080",
@@ -1201,7 +1280,8 @@
    "correcta": 2,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El esquema diferencia cuatro niveles: diseño de base, documentos del centro, programación docente y adaptaciones curriculares. (Temario: tema 4, pág. 13)"
   },
   {
    "id": "CCE-X081",
@@ -1216,7 +1296,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El diseño curricular de base establece el marco común del que parten los centros y el profesorado al concretar la enseñanza. (Temario: tema 4, pág. 13)"
   },
   {
    "id": "CCE-X082",
@@ -1231,7 +1312,8 @@
    "correcta": 2,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El Estado fija las enseñanzas mínimas mediante reales decretos. Las comunidades autónomas completan ese marco al establecer sus currículos. (Temario: tema 4, pág. 5)"
   },
   {
    "id": "CCE-X083",
@@ -1246,7 +1328,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El RD 217/2022 establece la ordenación y las enseñanzas mínimas de la ESO. El RD 243/2022 corresponde a Bachillerato. (Temario: tema 4, pág. 5)"
   },
   {
    "id": "CCE-X084",
@@ -1261,7 +1344,8 @@
    "correcta": 0,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El centro expresa sus líneas educativas en el PEC y organiza las actuaciones de cada curso en la PGA. Ambos documentos pertenecen al segundo nivel. (Temario: tema 4, pág. 5)"
   },
   {
    "id": "CCE-X085",
@@ -1276,7 +1360,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El PEC identifica los principios y prioridades que orientan las decisiones del centro y dan continuidad a su actuación educativa. (Temario: tema 4, pág. 5)"
   },
   {
    "id": "CCE-X086",
@@ -1291,7 +1376,8 @@
    "correcta": 2,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La autonomía permite al centro tomar decisiones pedagógicas, organizar su funcionamiento y gestionar sus recursos económicos dentro del marco legal. (Temario: tema 4, pág. 5)"
   },
   {
    "id": "CCE-X087",
@@ -1306,7 +1392,8 @@
    "correcta": 2,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El PEC recoge la identidad y las prioridades estables del centro, de modo que orienta la práctica durante varios cursos. (Temario: tema 4, pág. 6)"
   },
   {
    "id": "CCE-X088",
@@ -1321,7 +1408,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El equipo directivo coordina la elaboración del PEC, en la que interviene la comunidad educativa. La pregunta distingue esa coordinación de otras funciones de participación. (Temario: tema 4, pág. 6)"
   },
   {
    "id": "CCE-X089",
@@ -1336,7 +1424,8 @@
    "correcta": 0,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El PEC incorpora las características socioculturales del entorno y las necesidades educativas que se derivan de ellas. La unidad las denomina variables contextuales. (Temario: tema 4, pág. 6)"
   },
   {
    "id": "CCE-X090",
@@ -1351,7 +1440,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La PGA traduce las prioridades del centro en objetivos, responsables y actuaciones para un curso académico concreto. (Temario: tema 4, pág. 6)"
   },
   {
    "id": "CCE-X091",
@@ -1366,7 +1456,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Se prepara al comienzo del curso para que las decisiones sobre organización, proyectos y actividades puedan orientar su desarrollo. (Temario: tema 4, pág. 6)"
   },
   {
    "id": "CCE-X092",
@@ -1381,7 +1472,8 @@
    "correcta": 2,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La PGA desarrolla el PEC durante un curso y permite hacer seguimiento de sus actuaciones. Ambos documentos tienen funciones y horizontes temporales distintos. (Temario: tema 4, pág. 6)"
   },
   {
    "id": "CCE-X093",
@@ -1396,7 +1488,8 @@
    "correcta": 0,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El profesorado contextualiza las decisiones curriculares de la Administración y del centro al planificar su materia para un grupo. (Temario: tema 4, pág. 7)"
   },
   {
    "id": "CCE-X094",
@@ -1411,7 +1504,8 @@
    "correcta": 3,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La programación didáctica concreta el trabajo de aula y se sitúa en el tercer nivel, junto con las unidades que la desarrollan. (Temario: tema 4, pág. 7)"
   },
   {
    "id": "CCE-X095",
@@ -1426,7 +1520,8 @@
    "correcta": 3,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La programación de aula incorpora metodología, evaluación y competencias. El presupuesto global del centro pertenece a su gestión económica. (Temario: tema 4, pág. 8)"
   },
   {
    "id": "CCE-X096",
@@ -1441,7 +1536,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Cada unidad didáctica organiza una parte de la programación y detalla una secuencia de contenidos, estrategias y actividades. (Temario: tema 4, pág. 8)"
   },
   {
    "id": "CCE-X097",
@@ -1456,7 +1552,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El cuarto nivel individualiza la respuesta educativa mediante adaptaciones curriculares que pueden concretarse en planes de trabajo individualizados (PTI). (Temario: tema 4, pág. 8)"
   },
   {
    "id": "CCE-X098",
@@ -1471,7 +1568,8 @@
    "correcta": 2,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las adaptaciones ajustan el currículo a las necesidades específicas de apoyo educativo para facilitar la participación y el aprendizaje. (Temario: tema 4, pág. 8)"
   },
   {
    "id": "CCE-X099",
@@ -1486,7 +1584,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El profesorado puede elaborar el plan individualizado con el departamento de Orientación, que aporta información sobre las necesidades del alumno y los apoyos adecuados. (Temario: tema 4, pág. 9)"
   },
   {
    "id": "CCE-X100",
@@ -1501,7 +1600,8 @@
    "correcta": 0,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los contenidos guían la planificación, la selección de materiales y el diseño de actividades. Así dan continuidad al aprendizaje entre sesiones. (Temario: tema 4, pág. 9)"
   },
   {
    "id": "CCE-X101",
@@ -1516,7 +1616,8 @@
    "correcta": 0,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario incluye la selección de recursos didácticos. El contenido que se pretende trabajar orienta, por ejemplo, la elección de gráficos, textos o simulaciones. (Temario: tema 4, pág. 9)"
   },
   {
    "id": "CCE-X102",
@@ -1531,7 +1632,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La orientación vocacional relaciona los intereses y capacidades del alumnado con sus opciones de estudio y sus posibles trayectorias profesionales. (Temario: tema 4, pág. 9)"
   },
   {
    "id": "CCE-X103",
@@ -1546,7 +1648,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La creatividad, el pensamiento crítico y la resolución de problemas se pueden ejercitar en distintas materias y transferir a contextos nuevos. (Temario: tema 4, pág. 9)"
   },
   {
    "id": "CCE-X104",
@@ -1561,7 +1664,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Se busca que el alumnado aprenda a buscar recursos y actualizar sus conocimientos de forma autónoma más allá de la etapa escolar. (Temario: tema 4, pág. 10)"
   },
   {
    "id": "CCE-X105",
@@ -1576,7 +1680,8 @@
    "correcta": 1,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El apartado «Conecta con el aula» propone debates, investigaciones y proyectos en grupo para que el alumnado aplique conceptos económicos y defienda sus conclusiones. (Temario: tema 4, pág. 12)"
   },
   {
    "id": "CCE-X106",
@@ -1588,10 +1693,11 @@
     "Google Earth.",
     "Canva."
    ],
-   "correcta": 0,
+   "correcta": 2,
    "origen": "TEST UD 4 LA CONCRECIÓN CURRICULAR.pdf",
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El ejemplo del temario propone herramientas como Google Earth, para analizar la situación geográfica del país investigado, o juegos educativos. Moodle no se menciona. (Temario: tema 4, pág. 13)"
   },
   {
    "id": "CCE-X107",
@@ -1606,7 +1712,8 @@
    "correcta": 1,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las competencias específicas conectan, por una parte, las competencias clave y, por otra, los saberes básicos de las materias y los criterios de evaluación. (Temario: tema 5, pág. 5)"
   },
   {
    "id": "CCE-X108",
@@ -1621,7 +1728,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los saberes básicos reúnen aquello que el estudiante necesita conocer, saber hacer y poner en práctica como actitud para desarrollar las competencias de la materia. (Temario: tema 5, pág. 20)"
   },
   {
    "id": "CCE-X109",
@@ -1636,7 +1744,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El porcentaje es del 60 % en comunidades sin lengua cooficial y del 50 % en aquellas que sí la tienen. La pregunta se refiere al primer supuesto. (Temario: tema 5, pág. 5)"
   },
   {
    "id": "CCE-X110",
@@ -1651,7 +1760,8 @@
    "correcta": 3,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El artículo 6 de la LOE atribuye al Gobierno, previa consulta a las comunidades autónomas, fijar los aspectos básicos del currículo. (Temario: tema 5, pág. 6)"
   },
   {
    "id": "CCE-X111",
@@ -1666,7 +1776,8 @@
    "correcta": 1,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La revisión permite incorporar avances del conocimiento y responder a cambios y necesidades del entorno local, español, europeo e internacional. (Temario: tema 5, pág. 6)"
   },
   {
    "id": "CCE-X112",
@@ -1681,7 +1792,8 @@
    "correcta": 1,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El listado de los tres primeros cursos incluye Tecnología y Digitalización, Física y Química y Música. Economía y Emprendimiento aparece entre las materias de elección de cuarto. (Temario: tema 5, págs. 6 y 7)"
   },
   {
    "id": "CCE-X113",
@@ -1696,7 +1808,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Cuarto de ESO ayuda a tomar decisiones sobre dos trayectorias posteriores: continuar estudios postobligatorios o incorporarse al trabajo. (Temario: tema 5, pág. 7)"
   },
   {
    "id": "CCE-X114",
@@ -1708,10 +1821,11 @@
     "Cultura Clásica.",
     "Iniciación Profesional."
    ],
-   "correcta": 2,
+   "correcta": 1,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Economía y Emprendimiento figura en la lista de materias entre las que el alumnado de 4.º de ESO elige tres. (Temario: tema 5, pág. 7)"
   },
   {
    "id": "CCE-X115",
@@ -1726,7 +1840,8 @@
    "correcta": 1,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Ferreres y González Soto destacan que los objetivos orientan las demás decisiones de diseño. Definir qué se espera conseguir ayuda a escoger actividades y evaluación. (Temario: tema 5, pág. 8)"
   },
   {
    "id": "CCE-X116",
@@ -1741,7 +1856,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El docente formula los objetivos didácticos a partir de las metas generales y los ajusta a su materia y a las características del grupo. (Temario: tema 5, pág. 9)"
   },
   {
    "id": "CCE-X117",
@@ -1756,7 +1872,8 @@
    "correcta": 1,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Conviene precisar qué se espera que el alumnado comprenda, sepa hacer y valore. Cada pregunta corresponde a una dimensión del contenido. (Temario: tema 5, pág. 9)"
   },
   {
    "id": "CCE-X118",
@@ -1771,7 +1888,8 @@
    "correcta": 3,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los contenidos se clasifican tradicionalmente en conceptuales, procedimentales y actitudinales. (Temario: tema 5, pág. 9)"
   },
   {
    "id": "CCE-X119",
@@ -1786,7 +1904,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Un procedimiento describe cómo realizar una tarea. Calcular una variación porcentual, por ejemplo, supone aplicar una secuencia de operaciones. (Temario: tema 5, pág. 9)"
   },
   {
    "id": "CCE-X120",
@@ -1801,7 +1920,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Distribuir los contenidos en el tiempo requiere conocer las sesiones disponibles. El calendario permite estimar cuántas clases se podrán dedicar a cada unidad. (Temario: tema 5, pág. 10)"
   },
   {
    "id": "CCE-X121",
@@ -1816,7 +1936,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En el índice del ejemplo, el flujo circular de la renta cierra la unidad «¿Qué es la economía?», después de los agentes económicos. (Temario: tema 5, pág. 10)"
   },
   {
    "id": "CCE-X122",
@@ -1831,7 +1952,8 @@
    "correcta": 1,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "«Análisis del riesgo» figura como segundo epígrafe de «Ahorro, riesgo y seguros», antes de su asunción y cálculo. (Temario: tema 5, pág. 11)"
   },
   {
    "id": "CCE-X123",
@@ -1846,7 +1968,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El ejemplo reparte nueve unidades en tres evaluaciones. El segundo tramo comprende la cuarta, quinta y sexta unidades. (Temario: tema 5, pág. 12)"
   },
   {
    "id": "CCE-X124",
@@ -1861,7 +1984,8 @@
    "correcta": 1,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las situaciones de aprendizaje plantean retos de la sociedad actual que requieren interpretar información económica y tomar decisiones fundamentadas. (Temario: tema 5, pág. 12)"
   },
   {
    "id": "CCE-X125",
@@ -1876,12 +2000,13 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La biblioteca escolar facilita el acceso a fuentes variadas y ofrece un espacio para aprender a buscar, seleccionar y contrastar información. (Temario: tema 5, pág. 12)"
   },
   {
    "id": "CCE-X126",
    "tema": 5,
-   "enunciado": "La metodología responde fundamentalmente a la pregunta: IMPORTANTE, SALE",
+   "enunciado": "La metodología responde fundamentalmente a la pregunta:",
    "opciones": [
     "¿Qué enseñamos?",
     "¿Qué evaluamos?",
@@ -1891,7 +2016,8 @@
    "correcta": 3,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La metodología precisa cómo se organizará la enseñanza: qué estrategias usará el docente y qué actividades realizará el alumnado para aprender. (Temario: tema 5, pág. 12)"
   },
   {
    "id": "CCE-X127",
@@ -1906,7 +2032,8 @@
    "correcta": 1,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El aprendizaje basado en problemas parte de una cuestión económica concreta y exige investigar y argumentar una solución. (Temario: tema 5, pág. 13)"
   },
   {
    "id": "CCE-X128",
@@ -1921,7 +2048,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La simulación sitúa a los equipos en el papel de empresas competidoras. Sus decisiones permiten observar cómo funciona un mercado. (Temario: tema 5, pág. 13)"
   },
   {
    "id": "CCE-X129",
@@ -1936,7 +2064,8 @@
    "correcta": 1,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La enseñanza personalizada adapta las tareas y los apoyos al punto de partida de cada estudiante. Por eso resulta adecuada cuando un grupo tiene conocimientos previos diversos. (Temario: tema 5, pág. 14)"
   },
   {
    "id": "CCE-X130",
@@ -1951,7 +2080,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Trabajar una noticia permite interpretar un hecho reciente con conceptos económicos y contrastar las afirmaciones que contiene con datos. (Temario: tema 5, pág. 14)"
   },
   {
    "id": "CCE-X131",
@@ -1966,7 +2096,8 @@
    "correcta": 1,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Al inicio de una unidad, una pregunta o una actividad breve permite detectar conocimientos previos e identificar qué aspectos necesitan más explicación. (Temario: tema 5, pág. 15)"
   },
   {
    "id": "CCE-X132",
@@ -1981,7 +2112,8 @@
    "correcta": 3,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario recomienda avanzar de lo general a lo particular. Por ejemplo, se puede presentar primero el presupuesto familiar y después analizar una partida concreta. (Temario: tema 5, pág. 15)"
   },
   {
    "id": "CCE-X133",
@@ -1996,7 +2128,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La información recogida durante la enseñanza permite ajustar las actividades y proporcionar retroalimentación mientras el alumnado aún puede mejorar. (Temario: tema 5, pág. 16)"
   },
   {
    "id": "CCE-X134",
@@ -2011,7 +2144,8 @@
    "correcta": 3,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El tema entiende la evaluación como un proceso informativo, formativo y orientado. La selección del alumnado queda fuera de esa concepción. (Temario: tema 5, pág. 16)"
   },
   {
    "id": "CCE-X135",
@@ -2026,7 +2160,8 @@
    "correcta": 3,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Un sesgo ideológico aparece cuando la valoración depende de la afinidad política o económica con la respuesta. Un criterio de corrección debe atender a la evidencia y a la calidad del razonamiento. (Temario: tema 5, pág. 17)"
   },
   {
    "id": "CCE-X136",
@@ -2041,7 +2176,8 @@
    "correcta": 2,
    "origen": "Test UD5 Contenidos y saberes básicos.docx",
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La relación de saberes de 4.º de ESO incluye un bloque sobre el entorno como fuente de ideas y oportunidades. Sirve de base para identificar necesidades y formular iniciativas emprendedoras. (Temario: tema 5, pág. 18)"
   },
   {
    "id": "CCE-X137",
@@ -2057,7 +2193,8 @@
    "origen": "Test UD6 La adaptación curricular.docx",
    "fijas": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Si la tarea se diseña desde el principio con características inclusivas, sin sesgos diferenciadores, hablamos de inclusión; si se adapta después para alguien, de integración. (Temario: tema 6, pág. 5)"
   },
   {
    "id": "CCE-X138",
@@ -2072,7 +2209,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En la segregación, las personas con discapacidad viven separadas del resto; el ejemplo del tema son los colegios específicos. (Temario: tema 6, pág. 4)"
   },
   {
    "id": "CCE-X139",
@@ -2087,7 +2225,8 @@
    "correcta": 1,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El tema atribuye el cambio de término a un cambio de paradigma sociocultural; la etimología de ambas palabras no lo explica. (Temario: tema 6, pág. 4)"
   },
   {
    "id": "CCE-X140",
@@ -2102,7 +2241,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El artículo 19 vincula las medidas a las necesidades educativas concretas, teniendo en cuenta las circunstancias y los ritmos de aprendizaje. (Temario: tema 6, pág. 5)"
   },
   {
    "id": "CCE-X141",
@@ -2117,7 +2257,8 @@
    "correcta": 3,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario contempla alternativas metodológicas para quienes tienen dificultades de comprensión o expresión en lengua extranjera. Utilizar una de esas adaptaciones no justifica rebajar la nota obtenida. (Temario: tema 6, pág. 6)"
   },
   {
    "id": "CCE-X142",
@@ -2132,7 +2273,8 @@
    "correcta": 0,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Entre las leyes propuestas, la unidad identifica la LOGSE de 1990 como la que incorporó el concepto. Lo relaciona con la prioridad que entonces se daba a la integración escolar. (Temario: tema 6, pág. 6)"
   },
   {
    "id": "CCE-X143",
@@ -2147,7 +2289,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La definición también precisa el origen de las barreras: discapacidad o trastornos graves de conducta, de la comunicación o del lenguaje. Para alcanzar sus objetivos, el estudiante necesita apoyos educativos específicos. (Temario: tema 6, pág. 6)"
   },
   {
    "id": "CCE-X144",
@@ -2162,7 +2305,8 @@
    "correcta": 1,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La normalización busca que el alumnado con necesidades educativas especiales acceda al currículo ordinario y permanezca en el sistema en condiciones de igualdad. Puede requerir recursos, tiempo o apoyos. (Temario: tema 6, pág. 6)"
   },
   {
    "id": "CCE-X145",
@@ -2177,7 +2321,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La LOMLOE se refiere al alumnado con trastornos de atención o de aprendizaje, desconocimiento de la lengua de aprendizaje o vulnerabilidad socioeducativa. (Temario: tema 6, pág. 7)"
   },
   {
    "id": "CCE-X146",
@@ -2192,7 +2337,8 @@
    "correcta": 3,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La identificación de las dificultades debe hacerse de la forma más temprana posible, en los términos que fijen las administraciones educativas. (Temario: tema 6, pág. 7)"
   },
   {
    "id": "CCE-X147",
@@ -2207,7 +2353,8 @@
    "correcta": 1,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La decisión combina cuatro datos: circunstancias personales, conocimientos, edad e historial académico. Considerarlos conjuntamente permite valorar el punto de partida del estudiante. (Temario: tema 6, pág. 7)"
   },
   {
    "id": "CCE-X148",
@@ -2222,7 +2369,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La atención lingüística se presta mientras el estudiante sigue escolarizado en un grupo ordinario, con el que comparte el mayor tiempo posible de su horario semanal. (Temario: tema 6, pág. 7)"
   },
   {
    "id": "CCE-X149",
@@ -2237,7 +2385,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Si existe el desfase curricular que justifica la medida, cabe la escolarización un curso por debajo del que corresponde por edad. La unidad contempla refuerzos y el retorno al curso correspondiente si se supera el desfase. (Temario: tema 6, pág. 8)"
   },
   {
    "id": "CCE-X150",
@@ -2252,7 +2401,8 @@
    "correcta": 3,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El tema indica que esta evaluación psicopedagógica es competencia del profesorado especialista en orientación educativa. (Temario: tema 6, pág. 8)"
   },
   {
    "id": "CCE-X151",
@@ -2267,7 +2417,8 @@
    "correcta": 0,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Se podrá anticipar la escolarización hasta un curso por etapa o reducir en un curso la duración de esta, atendiendo al equilibrio personal y la socialización. (Temario: tema 6, pág. 8)"
   },
   {
    "id": "CCE-X152",
@@ -2282,7 +2433,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El programa comienza ordinariamente en 3.º de ESO. La evaluación al terminar 2.º es el momento en que el equipo docente puede proponer la incorporación para el curso siguiente. (Temario: tema 6, pág. 8)"
   },
   {
    "id": "CCE-X153",
@@ -2297,7 +2449,8 @@
    "correcta": 1,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La diversificación organiza parte del currículo en ámbitos y propone actividades prácticas para facilitar que el alumnado adquiera las competencias y obtenga el título de Graduado en ESO. (Temario: tema 6, pág. 8)"
   },
   {
    "id": "CCE-X154",
@@ -2312,7 +2465,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los programas incluyen dos ámbitos específicos: el lingüístico-social y el científico-tecnológico. (Temario: tema 6, pág. 9)"
   },
   {
    "id": "CCE-X155",
@@ -2327,7 +2481,8 @@
    "correcta": 1,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario exige la conformidad del estudiante y de su familia o representantes legales. La propuesta del equipo docente inicia la valoración de esta vía. (Temario: tema 6, pág. 9)"
   },
   {
    "id": "CCE-X156",
@@ -2342,7 +2497,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El acceso exige tener entre 15 y 17 años y haber cursado 3.º de ESO o, excepcionalmente, 2.º. (Temario: tema 6, pág. 9)"
   },
   {
    "id": "CCE-X157",
@@ -2357,7 +2513,8 @@
    "correcta": 1,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las adaptaciones de acceso proporcionan los medios necesarios para participar. Incorporar personal de apoyo o facilitar un sistema de comunicación son dos ejemplos. (Temario: tema 6, pág. 10)"
   },
   {
    "id": "CCE-X158",
@@ -2372,7 +2529,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Son significativas cuando es necesario modificar los objetivos y las competencias de la programación. (Temario: tema 6, pág. 10)"
   },
   {
    "id": "CCE-X159",
@@ -2387,7 +2545,8 @@
    "correcta": 0,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El alumno debe presentar un desfase curricular de dos años o más, y hace falta un informe de evaluación psicopedagógica. (Temario: tema 6, págs. 10 y 11)"
   },
   {
    "id": "CCE-X160",
@@ -2402,7 +2561,8 @@
    "correcta": 1,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las adaptaciones significativas se hacen, como mínimo, dos cursos por debajo del que le corresponde al estudiante. En 3.º de ESO eso supone trabajar contenidos de 1.º. (Temario: tema 6, págs. 10 y 11)"
   },
   {
    "id": "CCE-X161",
@@ -2417,7 +2577,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El PAD recoge medidas generales aplicables al conjunto del centro. Las adaptaciones de aula y las individuales concretan la intervención para un grupo o un estudiante. (Temario: tema 6, pág. 11)"
   },
   {
    "id": "CCE-X162",
@@ -2432,7 +2593,8 @@
    "correcta": 3,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario atribuye al departamento la evaluación psicopedagógica, el asesoramiento a las familias y la coordinación de la orientación académica y profesional. Aprobar leyes no está entre sus funciones. (Temario: tema 6, pág. 12)"
   },
   {
    "id": "CCE-X163",
@@ -2447,7 +2609,8 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Dar más tiempo cambia las condiciones en las que el estudiante realiza la prueba y permite mantener los objetivos de aprendizaje. La unidad lo cita como ejemplo de adaptación no significativa. (Temario: tema 6, pág. 12)"
   },
   {
    "id": "CCE-X164",
@@ -2462,7 +2625,8 @@
    "correcta": 3,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El temario atribuye el desarrollo del DUA al Center for Applied Special Technology (CAST), que estudió cómo el diseño de materiales y métodos puede crear barreras al aprendizaje. (Temario: tema 6, pág. 12)"
   },
   {
    "id": "CCE-X165",
@@ -2477,7 +2641,8 @@
    "correcta": 3,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los principios del DUA son proporcionar múltiples formas de representación, de expresión y de implicación, que el manual llama también «aplicación». Una evaluación única estandarizada va en contra de esa flexibilidad. (Temario: tema 6, pág. 13)"
   },
   {
    "id": "CCE-X166",
@@ -2492,11 +2657,12 @@
    "correcta": 2,
    "origen": "Test UD6 La adaptación curricular.docx",
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En el TELI cada integrante sigue un plan ajustado a su nivel y recibe ayuda del equipo para alcanzar sus objetivos. La evaluación considera tanto el desempeño individual como los proyectos grupales. (Temario: tema 6, pág. 14)"
   },
   {
    "id": "CCE-X167",
-   "tema": 3,
+   "tema": 1,
    "enunciado": "¿Cuál es el objetivo principal de la educación económica en la sociedad actual?",
    "opciones": [
     "Transmitir conocimientos teóricos.",
@@ -2505,9 +2671,9 @@
    ],
    "correcta": 2,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
-   "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "tema_titulo": "Un recorrido historiográfico",
+   "origen_tipo": "real",
+   "explicacion": "La educación económica proporciona los conocimientos y habilidades para comprender y participar en la vida económica, más allá de transmitir teoría. (Temario: tema 1, pág. 3)"
   },
   {
    "id": "CCE-X168",
@@ -2520,9 +2686,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La educación económica va más allá de la teoría: fomenta el pensamiento crítico, la resolución de problemas y las habilidades prácticas. (Temario: tema 1, pág. 3)"
   },
   {
    "id": "CCE-X169",
@@ -2535,9 +2701,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El tema define la alfabetización financiera como un componente esencial de la educación económica. (Temario: tema 1, pág. 8)"
   },
   {
    "id": "CCE-X170",
@@ -2550,9 +2716,9 @@
    ],
    "correcta": 0,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El profesorado con sólidos conocimientos económicos plantea problemas reales que desarrollan el pensamiento crítico y el razonamiento lógico-matemático. (Temario: tema 1, pág. 10)"
   },
   {
    "id": "CCE-X171",
@@ -2565,9 +2731,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Johnson y Johnson (2013) indican que el aprendizaje cooperativo permite resolver problemas complejos en grupo, compartir ideas y alcanzar soluciones conjuntas. (Temario: tema 1, pág. 6)"
   },
   {
    "id": "CCE-X172",
@@ -2580,9 +2746,9 @@
    ],
    "correcta": 0,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La NAEE figura entre los programas recomendados: ofrece recursos y capacitación a profesores de economía. (Temario: tema 1, pág. 10)"
   },
   {
    "id": "CCE-X173",
@@ -2595,9 +2761,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El tema afirma que la formación especializada es fundamental para garantizar una enseñanza de calidad; Walstad (2016) añade que mantiene al profesorado actualizado. (Temario: tema 1, pág. 10)"
   },
   {
    "id": "CCE-X174",
@@ -2610,9 +2776,9 @@
    ],
    "correcta": 0,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Keynes (1936) señala que comprender el presupuesto, el ahorro y la inversión permite decidir de forma informada y responsable sobre el propio dinero. (Temario: tema 1, pág. 6)"
   },
   {
    "id": "CCE-X175",
@@ -2625,9 +2791,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El análisis de gráficos y tablas da una visión más clara de las relaciones y tendencias económicas, y permite identificar patrones y sacar conclusiones. (Temario: tema 1, pág. 7)"
   },
   {
    "id": "CCE-X176",
@@ -2640,9 +2806,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La primera ley educativa española fue la Ley de Instrucción Pública de 1857, conocida como Ley Moyano, aprobada en el reinado de Isabel II. (Temario: tema 2, pág. 3)"
   },
   {
    "id": "CCE-X177",
@@ -2655,9 +2821,9 @@
    ],
    "correcta": 2,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La Ley de Instrucción Pública o Ley Moyano se promulgó en 1857, durante el reinado de Isabel II. (Temario: tema 2, pág. 3)"
   },
   {
    "id": "CCE-X178",
@@ -2670,9 +2836,9 @@
    ],
    "correcta": 2,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La Ley Moyano hizo obligatoria la enseñanza primaria entre los 6 y los 9 años, y gratuita para quienes no pudieran costearla. (Temario: tema 2, pág. 6)"
   },
   {
    "id": "CCE-X179",
@@ -2685,24 +2851,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
-  },
-  {
-   "id": "CCE-X180",
-   "tema": 2,
-   "enunciado": "Según la LOGSE, la Formación Profesional es una enseñanza de educación:",
-   "opciones": [
-    "Primaria.",
-    "Secundaria.",
-    "Superior."
-   ],
-   "correcta": 2,
-   "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
-   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La LGE de 1970, o Ley Villar, estableció la enseñanza obligatoria hasta los 14 años. La Ley Moyano la fijaba de los 6 a los 9. (Temario: tema 2, pág. 10)"
   },
   {
    "id": "CCE-X181",
@@ -2715,9 +2866,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La ILE defendía la libertad de cátedra y apostó por un sistema educativo privado y laico, ajeno a cualquier dogma oficial. (Temario: tema 2, pág. 7)"
   },
   {
    "id": "CCE-X182",
@@ -2730,25 +2881,24 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los rasgos educativos de la posguerra fueron la confesionalidad, la politización de las materias y la subsidiariedad del Estado, con la educación controlada sobre todo por la Iglesia. (Temario: tema 2, pág. 8)"
   },
   {
    "id": "CCE-X183",
    "tema": 2,
    "enunciado": "¿Qué hecho provocó que se produjeran las reformas de Lora Tamayo?",
    "opciones": [
-    "La aparición del Reglamento General de Instrucción Pública",
-    "La publicación de un informe desfavorable por parte del Banco",
-    "Mundial.",
+    "La aparición del Reglamento General de Instrucción Pública.",
+    "La publicación de un informe desfavorable por parte del Banco Mundial.",
     "La firma del Acta de Reformulación de la Educación Básica."
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En los años sesenta, un informe del Banco Mundial señaló el analfabetismo, la baja cualificación profesional y la escasa calidad de la primaria; Lora Tamayo encabezó entonces intentos de reforma. (Temario: tema 2, pág. 10)"
   },
   {
    "id": "CCE-X184",
@@ -2761,9 +2911,9 @@
    ],
    "correcta": 2,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La LODE entró en vigor en 1985, desarrolló el artículo 27 de la Constitución y garantiza la libertad de enseñanza. (Temario: tema 2, pág. 11)"
   },
   {
    "id": "CCE-X185",
@@ -2776,9 +2926,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La LOGSE (1990) amplió la obligatoriedad hasta los 16 años y configuró la Educación Secundaria con ESO, Bachillerato y FP de grado medio. (Temario: tema 2, págs. 11 y 12)"
   },
   {
    "id": "CCE-X186",
@@ -2791,9 +2941,9 @@
    ],
    "correcta": 2,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En la posguerra se impuso una educación confesional; la Ley de Enseñanza Primaria de 1945 consolidó el control de la Iglesia católica sobre el sistema educativo. (Temario: tema 2, págs. 8 y 21)"
   },
   {
    "id": "CCE-X187",
@@ -2807,9 +2957,9 @@
    "correcta": 0,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
    "fijas": true,
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La LOCE de 2002 pretendía modificar las leyes anteriores, pero el cambio de gobierno la paralizó y no llegó a aplicarse. (Temario: tema 2, pág. 12)"
   },
   {
    "id": "CCE-X188",
@@ -2822,13 +2972,13 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Un grupo de catedráticos vinculados al krausismo, entre ellos Giner de los Ríos, dejó la universidad por defender la libertad de cátedra. (Temario: tema 2, pág. 7)"
   },
   {
    "id": "CCE-X189",
-   "tema": 6,
+   "tema": 2,
    "enunciado": "La aprobación de la LOMLOE implica la total derogación de la LOE.",
    "opciones": [
     "Verdadero",
@@ -2836,9 +2986,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
-   "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
+   "origen_tipo": "real",
+   "explicacion": "La LOMLOE no derogó la LOE, sino que la modificó: por eso se habla de LOE consolidada con las modificaciones de la LOMLOE. (Temario: presentación del tema 2, diap. 24)"
   },
   {
    "id": "CCE-X190",
@@ -2851,9 +3001,9 @@
    ],
    "correcta": 2,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las competencias específicas concretan las competencias clave en cada materia. (Temario: tema 3, pág. 11)"
   },
   {
    "id": "CCE-X191",
@@ -2866,9 +3016,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El informe Delors ya pedía «educar para vivir»; las competencias sirven para las variadas situaciones de la vida diaria. (Temario: tema 3, págs. 5 y 7)"
   },
   {
    "id": "CCE-X192",
@@ -2881,9 +3031,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La LOMLOE define las competencias clave como desempeños imprescindibles para progresar con garantías de éxito y afrontar los principales retos globales y locales. (Temario: tema 3, pág. 6)"
   },
   {
    "id": "CCE-X193",
@@ -2896,9 +3046,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La competencia plurilingüe implica utilizar distintas lenguas, orales o signadas, de forma apropiada y eficaz para aprender y comunicarse. (Temario: tema 3, pág. 8)"
   },
   {
    "id": "CCE-X194",
@@ -2911,13 +3061,13 @@
    ],
    "correcta": 0,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La competencia digital implica el uso seguro, saludable, sostenible, crítico y responsable de las tecnologías digitales. (Temario: tema 3, pág. 8)"
   },
   {
    "id": "CCE-X195",
-   "tema": 2,
+   "tema": 3,
    "enunciado": "¿Cuál es un reto que enfrentan las instituciones educativas respecto al enfoque competencial?",
    "opciones": [
     "Eliminar todas las normas",
@@ -2927,13 +3077,13 @@
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
    "fijas": true,
-   "tema_estimado": true,
-   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real",
+   "explicacion": "Formar en competencias suponía superar la enseñanza de contenidos y dar un enfoque competencial a la educación. (Temario: tema 3, pág. 5)"
   },
   {
    "id": "CCE-X196",
-   "tema": 5,
+   "tema": 3,
    "enunciado": "En la LOMLOE, ¿qué elemento del currículo implica la evaluación de los aprendizajes?",
    "opciones": [
     "Competencias específicas",
@@ -2942,9 +3092,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
-   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "origen_tipo": "real",
+   "explicacion": "Los criterios de evaluación indican los niveles de desempeño esperados en el alumnado, por lo que son el referente para evaluar. (Temario: tema 5, pág. 5)"
   },
   {
    "id": "CCE-X197",
@@ -2958,9 +3108,9 @@
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
    "fijas": true,
-   "tema_estimado": true,
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El Consejo de Lisboa de 2000 fijó como objetivo para 2010 ser la economía basada en el conocimiento más competitiva y dinámica del mundo. (Temario: tema 3, pág. 7)"
   },
   {
    "id": "CCE-X198",
@@ -2973,9 +3123,9 @@
    ],
    "correcta": 2,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El enfoque competencial supone superar la enseñanza de contenidos y poner el conocimiento en acción, no solo como representación. (Temario: tema 3, pág. 5)"
   },
   {
    "id": "CCE-X199",
@@ -2988,9 +3138,9 @@
    ],
    "correcta": 2,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las competencias son genéricas y multifuncionales: sirven para distintas áreas y para las variadas situaciones de la vida diaria. (Temario: tema 3, pág. 7)"
   },
   {
    "id": "CCE-X200",
@@ -3003,13 +3153,13 @@
    ],
    "correcta": 2,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Es el proceso de planificación y diseño de un currículo específico, adaptado a las necesidades y características de un grupo de estudiantes. (Temario: tema 4, pág. 3)"
   },
   {
    "id": "CCE-X201",
-   "tema": 2,
+   "tema": 4,
    "enunciado": "¿Quién elabora el diseño curricular de base?",
    "opciones": [
     "Los docentes.",
@@ -3018,9 +3168,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
-   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real",
+   "explicacion": "El primer nivel lo elaboran el Estado, mediante reales decretos, y las comunidades autónomas, mediante decretos de currículo. (Temario: tema 4, pág. 5)"
   },
   {
    "id": "CCE-X202",
@@ -3033,9 +3183,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El PEC recoge los valores, objetivos y prioridades de actuación, además de la concreción de los currículos. (Temario: tema 4, pág. 5)"
   },
   {
    "id": "CCE-X203",
@@ -3048,13 +3198,13 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La PGA es un documento anual que planifica el desarrollo de un curso académico a nivel de centro. (Temario: tema 4, pág. 6)"
   },
   {
    "id": "CCE-X204",
-   "tema": 5,
+   "tema": 4,
    "enunciado": "¿Qué se incluye en la programación didáctica de aula?",
    "opciones": [
     "Únicamente actividades de evaluación.",
@@ -3063,9 +3213,9 @@
    ],
    "correcta": 2,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
-   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real",
+   "explicacion": "Entre los elementos de la programación didáctica de aula figuran los objetivos, los saberes básicos o contenidos y la metodología, además de la evaluación. (Temario: tema 4, pág. 8)"
   },
   {
    "id": "CCE-X205",
@@ -3078,9 +3228,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La concreción adapta el currículo a la edad, los conocimientos previos, las habilidades, los intereses y las necesidades del alumnado. (Temario: tema 4, pág. 3)"
   },
   {
    "id": "CCE-X206",
@@ -3095,11 +3245,12 @@
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
    "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Son estrategias educativas que facilitan el proceso de enseñanza-aprendizaje del alumnado con necesidades específicas de apoyo educativo. (Temario: tema 4, pág. 8)"
   },
   {
    "id": "CCE-X207",
-   "tema": 5,
+   "tema": 4,
    "enunciado": "¿Dónde deben aplicarse los contenidos curriculares?",
    "opciones": [
     "Únicamente en evaluaciones.",
@@ -3108,9 +3259,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
-   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real",
+   "explicacion": "El tema afirma que los contenidos curriculares deben ser el eje central de la enseñanza y el aprendizaje en el aula. (Temario: tema 4, pág. 9)"
   },
   {
    "id": "CCE-X208",
@@ -3123,13 +3274,13 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El Real Decreto 217/2022 establece la ordenación y las enseñanzas mínimas de la ESO; el 243/2022 es el de Bachillerato. (Temario: tema 4, pág. 5)"
   },
   {
    "id": "CCE-X209",
-   "tema": 6,
+   "tema": 4,
    "enunciado": "¿Qué se considera una variable contextual en el PEC?",
    "opciones": [
     "La realidad socioeconómica de un alumno concreto.",
@@ -3138,9 +3289,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
-   "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real",
+   "explicacion": "Las variables contextuales del PEC reflejan la realidad sociocultural del entorno del centro y sus implicaciones en las necesidades educativas. (Temario: tema 4, pág. 6)"
   },
   {
    "id": "CCE-X210",
@@ -3153,9 +3304,9 @@
    ],
    "correcta": 2,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El PAD recoge las medidas y adaptaciones más generales para atender a la diversidad, aplicables a todo el centro. (Temario: tema 6, pág. 11)"
   },
   {
    "id": "CCE-X211",
@@ -3168,9 +3319,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El cuarto nivel está formado por las adaptaciones curriculares y sus planes de trabajo individualizados (PTI). (Temario: tema 4, pág. 8)"
   },
   {
    "id": "CCE-X212",
@@ -3183,9 +3334,9 @@
    ],
    "correcta": 1,
    "origen": "TEST DE REPASO UDs 1 a 4.docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Es una planificación del trabajo docente con un grupo, en un curso determinado y para una materia concreta. (Temario: tema 4, pág. 8)"
   },
   {
    "id": "CCE-X213",
@@ -3199,9 +3350,9 @@
    ],
    "correcta": 0,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Permite adaptar el currículo a las necesidades y características del grupo y promover un enfoque centrado en el alumnado. (Temario: tema 4, pág. 3)"
   },
   {
    "id": "CCE-X214",
@@ -3215,9 +3366,9 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En el primer nivel, el Estado elabora reales decretos y las comunidades autónomas, decretos de currículo. (Temario: tema 4, pág. 5)"
   },
   {
    "id": "CCE-X215",
@@ -3231,13 +3382,13 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El segundo nivel lo forman el PEC y la PGA, elaborados por los centros. (Temario: tema 4, pág. 5)"
   },
   {
    "id": "CCE-X216",
-   "tema": 3,
+   "tema": 4,
    "enunciado": "¿Cuál es una característica propia del PEC?",
    "opciones": [
     "Tiene carácter exclusivamente anual.",
@@ -3247,9 +3398,9 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real",
+   "explicacion": "El PEC es un documento marco pensado para el medio y largo plazo, con vocación de permanencia durante varios cursos. (Temario: tema 4, pág. 6)"
   },
   {
    "id": "CCE-X217",
@@ -3263,13 +3414,13 @@
    ],
    "correcta": 0,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La PGA es un instrumento de planificación a corto plazo: concreta el PEC para un curso, no lo sustituye. (Temario: tema 4, pág. 6)"
   },
   {
    "id": "CCE-X218",
-   "tema": 5,
+   "tema": 4,
    "enunciado": "¿Cuál de los siguientes elementos debe incluir una programación didáctica de aula?",
    "opciones": [
     "Únicamente los saberes básicos.",
@@ -3279,9 +3430,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real",
+   "explicacion": "La programación didáctica de aula incluye contextualización, objetivos, saberes básicos, competencias, metodología, atención a la diversidad, evaluación y unidades didácticas. (Temario: tema 4, pág. 8)"
   },
   {
    "id": "CCE-X219",
@@ -3295,9 +3446,9 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las unidades didácticas son divisiones en las que se concretan las programaciones didácticas de aula. (Temario: tema 4, pág. 8)"
   },
   {
    "id": "CCE-X220",
@@ -3311,13 +3462,13 @@
    ],
    "correcta": 3,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los planes de trabajo individualizados acompañan a las adaptaciones curriculares en el cuarto nivel. (Temario: tema 4, pág. 8)"
   },
   {
    "id": "CCE-X221",
-   "tema": 5,
+   "tema": 4,
    "enunciado": "Según la unidad, los contenidos curriculares sirven para:",
    "opciones": [
     "Diseñar únicamente exámenes.",
@@ -3327,9 +3478,9 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "tema_titulo": "La concreción curricular",
+   "origen_tipo": "real",
+   "explicacion": "Los contenidos curriculares deben ser la guía para seleccionar los recursos didácticos, incluidos los libros de texto. (Temario: tema 4, pág. 9)"
   },
   {
    "id": "CCE-X222",
@@ -3343,9 +3494,9 @@
    ],
    "correcta": 0,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los contenidos curriculares también sirven para orientar al alumnado en la elección de su futuro profesional. (Temario: tema 4, pág. 9)"
   },
   {
    "id": "CCE-X223",
@@ -3359,9 +3510,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los saberes básicos son los conocimientos, destrezas y actitudes propios de un área, necesarios para adquirir las competencias específicas. (Temario: tema 5, págs. 5 y 20)"
   },
   {
    "id": "CCE-X224",
@@ -3375,9 +3526,9 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las competencias específicas conectan las competencias clave con los saberes básicos y los criterios de evaluación. (Temario: tema 5, págs. 5 y 20)"
   },
   {
    "id": "CCE-X225",
@@ -3389,11 +3540,11 @@
     "60 %.",
     "70 %."
    ],
-   "correcta": 0,
+   "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las enseñanzas mínimas requieren el 50 % del horario escolar en las comunidades con lengua cooficial y el 60 % en las que no la tienen. (Temario: tema 5, págs. 5 y 6)"
   },
   {
    "id": "CCE-X226",
@@ -3405,11 +3556,11 @@
     "60 %.",
     "65 %."
    ],
-   "correcta": 3,
+   "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las enseñanzas mínimas requieren el 60 % del horario escolar en las comunidades sin lengua cooficial y el 50 % en las que sí la tienen. (Temario: tema 5, págs. 5 y 6)"
   },
   {
    "id": "CCE-X227",
@@ -3425,11 +3576,12 @@
    "origen": "Test difícil (50 preguntas).docx",
    "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En los tres primeros cursos se cursan, entre otras, Lengua Extranjera, Matemáticas, Música y Tecnología y Digitalización. Economía y Emprendimiento, Latín y Formación y Orientación se eligen en cuarto. (Temario: tema 5, págs. 6 y 7)"
   },
   {
    "id": "CCE-X228",
-   "tema": 6,
+   "tema": 5,
    "enunciado": "En cuarto de ESO, el alumnado debe cursar necesariamente:",
    "opciones": [
     "Economía y Emprendimiento.",
@@ -3439,9 +3591,9 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real",
+   "explicacion": "En 4.º de ESO todo el alumnado cursa Matemáticas A o B, según su elección. Latín, Tecnología o Economía y Emprendimiento están entre las materias que se eligen. (Temario: tema 5, pág. 7)"
   },
   {
    "id": "CCE-X229",
@@ -3455,9 +3607,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los objetivos definen qué se quiere conseguir con el alumnado y responden a la pregunta «¿Para qué enseñamos?». (Temario: tema 5, pág. 8)"
   },
   {
    "id": "CCE-X230",
@@ -3471,9 +3623,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los objetivos generales salen de la legislación; los didácticos los redacta el docente a partir de aquellos, para su grupo concreto. (Temario: tema 5, pág. 9)"
   },
   {
    "id": "CCE-X231",
@@ -3487,9 +3639,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los contenidos procedimentales son los metodológicos y prácticos de la materia, como aplicar una técnica de análisis. (Temario: tema 5, pág. 9)"
   },
   {
    "id": "CCE-X232",
@@ -3501,11 +3653,11 @@
     "El profesorado.",
     "El Ministerio."
    ],
-   "correcta": 1,
+   "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El tema indica que es labor del docente distribuir los saberes básicos en unidades didácticas o situaciones de aprendizaje y establecer su temporalidad. (Temario: tema 5, pág. 10)"
   },
   {
    "id": "CCE-X233",
@@ -3519,9 +3671,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La unidad 7 del ejemplo es «La salud de la economía: tipos de interés, inflación y desempleo». (Temario: tema 5, pág. 11)"
   },
   {
    "id": "CCE-X234",
@@ -3535,13 +3687,13 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las situaciones de aprendizaje entrenan al alumnado en estrategias que le permiten responder a los retos de la sociedad actual. (Temario: tema 5, pág. 12)"
   },
   {
    "id": "CCE-X235",
-   "tema": 6,
+   "tema": 5,
    "enunciado": "La biblioteca escolar se concibe como:",
    "opciones": [
     "Un almacén de libros.",
@@ -3551,13 +3703,13 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real",
+   "explicacion": "El tema describe la biblioteca escolar como pieza clave: espacio cultural, de indagación y de aprendizaje, y centro de recursos. (Temario: tema 5, pág. 12)"
   },
   {
    "id": "CCE-X236",
-   "tema": 2,
+   "tema": 5,
    "enunciado": "¿Cuál de estas estrategias metodológicas favorece especialmente la toma de decisiones en contextos simulados?",
    "opciones": [
     "Debate.",
@@ -3567,13 +3719,13 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real",
+   "explicacion": "En los juegos de simulación el alumnado prueba estrategias y comprueba cómo sus decisiones afectan al resultado global. (Temario: tema 5, pág. 13)"
   },
   {
    "id": "CCE-X237",
-   "tema": 1,
+   "tema": 5,
    "enunciado": "El análisis detallado de situaciones reales para aplicar conceptos económicos corresponde a:",
    "opciones": [
     "Aprendizaje basado en problemas.",
@@ -3583,9 +3735,9 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real",
+   "explicacion": "El tema define el estudio de casos como el análisis detallado de situaciones reales en las que se aplican conceptos económicos. (Temario: tema 5, pág. 13)"
   },
   {
    "id": "CCE-X238",
@@ -3599,13 +3751,13 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las actividades de introducción sirven para detectar los conocimientos previos al inicio de las unidades didácticas. (Temario: tema 5, pág. 15)"
   },
   {
    "id": "CCE-X239",
-   "tema": 6,
+   "tema": 5,
    "enunciado": "Las actividades de ampliación están dirigidas principalmente a:",
    "opciones": [
     "Alumnado con dificultades de aprendizaje.",
@@ -3615,13 +3767,13 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real",
+   "explicacion": "Las actividades de ampliación son para el alumnado especialmente motivado que ha adquirido los contenidos comunes con facilidad. (Temario: tema 5, pág. 15)"
   },
   {
    "id": "CCE-X240",
-   "tema": 6,
+   "tema": 5,
    "enunciado": "Actualmente la evaluación se concibe como un proceso:",
    "opciones": [
     "Sumativo exclusivamente.",
@@ -3631,13 +3783,13 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real",
+   "explicacion": "La evaluación se entiende hoy como un proceso informativo, formativo y orientador, más allá de calificar y clasificar. (Temario: tema 5, págs. 16 y 20)"
   },
   {
    "id": "CCE-X241",
-   "tema": 1,
+   "tema": 5,
    "enunciado": "¿Cuál NO aparece como dificultad para evaluar Economía?",
    "opciones": [
     "Complejidad disciplinar.",
@@ -3647,9 +3799,9 @@
    ],
    "correcta": 3,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
+   "origen_tipo": "real",
+   "explicacion": "El tema enumera dificultades como los sesgos ideológicos, la falta de datos o la subjetividad. La homogeneidad metodológica no aparece entre ellas. (Temario: tema 5, págs. 17 y 18)"
   },
   {
    "id": "CCE-X242",
@@ -3663,9 +3815,9 @@
    ],
    "correcta": 0,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El primer saber básico de la materia es «El perfil de la persona emprendedora, iniciativa y creatividad». (Temario: tema 5, pág. 18)"
   },
   {
    "id": "CCE-X243",
@@ -3679,9 +3831,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En la exclusión, las personas con discapacidad quedan fuera de la sociedad; por ejemplo, un colegio que rechaza a este alumnado. (Temario: tema 6, pág. 4)"
   },
   {
    "id": "CCE-X244",
@@ -3695,9 +3847,9 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En la segregación, las personas con discapacidad están en espacios separados del resto, como los colegios específicos. (Temario: tema 6, pág. 4)"
   },
   {
    "id": "CCE-X245",
@@ -3711,9 +3863,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "En la inclusión, las personas pueden participar en cualquier actividad en igualdad de oportunidades y reciben el apoyo que necesitan. (Temario: tema 6, pág. 4)"
   },
   {
    "id": "CCE-X246",
@@ -3727,13 +3879,13 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El artículo 19 pide responder a las necesidades del alumnado teniendo en cuenta sus circunstancias y sus diferentes ritmos de aprendizaje. (Temario: tema 6, pág. 5)"
   },
   {
    "id": "CCE-X247",
-   "tema": 2,
+   "tema": 6,
    "enunciado": "El concepto de necesidades educativas especiales se incorporó por primera vez en:",
    "opciones": [
     "LOE.",
@@ -3743,9 +3895,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real",
+   "explicacion": "El concepto se incluyó por primera vez en un texto legal educativo con la LOGSE, Ley Orgánica 1/1990. (Temario: tema 6, pág. 6)"
   },
   {
    "id": "CCE-X248",
@@ -3759,9 +3911,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La relación incluye los trastornos de atención o de aprendizaje, el desconocimiento de la lengua de aprendizaje y la vulnerabilidad socioeducativa. (Temario: tema 6, pág. 7)"
   },
   {
    "id": "CCE-X249",
@@ -3775,9 +3927,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Si hay desfase, se permite la escolarización solo un curso por debajo del que correspondería por edad, con medidas de refuerzo. (Temario: tema 6, pág. 8)"
   },
   {
    "id": "CCE-X250",
@@ -3791,9 +3943,9 @@
    ],
    "correcta": 3,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La evaluación psicopedagógica de este alumnado es competencia del profesorado especialista en orientación educativa. (Temario: tema 6, pág. 8)"
   },
   {
    "id": "CCE-X251",
@@ -3807,9 +3959,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Estos programas pueden aplicarse a partir de 3.º de ESO para facilitar la obtención del título de Graduado en ESO. (Temario: tema 6, pág. 8)"
   },
   {
    "id": "CCE-X252",
@@ -3823,9 +3975,9 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El tema fija su duración en dos años. (Temario: tema 6, pág. 8)"
   },
   {
    "id": "CCE-X253",
@@ -3839,13 +3991,13 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Hay que tener cumplidos quince años, o cumplirlos en el año natural en curso, y no superar los diecisiete al acceder. (Temario: tema 6, pág. 9)"
   },
   {
    "id": "CCE-X254",
-   "tema": 5,
+   "tema": 6,
    "enunciado": "Las adaptaciones curriculares de acceso suelen referirse a:",
    "opciones": [
     "Modificación de competencias específicas.",
@@ -3855,9 +4007,9 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
-   "tema_titulo": "Qué enseñamos. Contenidos y saberes básicos",
-   "origen_tipo": "real"
+   "tema_titulo": "La adaptación curricular",
+   "origen_tipo": "real",
+   "explicacion": "Las adaptaciones de acceso se refieren a los recursos personales, materiales o de comunicación. (Temario: tema 6, pág. 10)"
   },
   {
    "id": "CCE-X255",
@@ -3871,9 +4023,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Son significativas cuando hay que modificar los objetivos y las competencias. Si solo cambian la metodología, las actividades, la evaluación o los saberes básicos, son no significativas. (Temario: tema 6, pág. 10)"
   },
   {
    "id": "CCE-X256",
@@ -3887,9 +4039,9 @@
    ],
    "correcta": 0,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El tema exige un desfase curricular de dos años o más; la adaptación será de dos niveles inferiores al que se cursa. (Temario: tema 6, pág. 10)"
   },
   {
    "id": "CCE-X257",
@@ -3903,9 +4055,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Ampliar el tiempo para una tarea o una prueba figura entre los ejemplos de adaptación no significativa, porque no altera objetivos ni competencias. (Temario: tema 6, pág. 12)"
   },
   {
    "id": "CCE-X258",
@@ -3919,9 +4071,9 @@
    ],
    "correcta": 1,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Proporcionar múltiples formas de representación es el principio I del DUA; los otros dos se refieren a la expresión y a la implicación. (Temario: tema 6, pág. 13)"
   },
   {
    "id": "CCE-X259",
@@ -3935,9 +4087,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "TELI combina el trabajo en grupo con la enseñanza individual para respetar el ritmo de cada estudiante. (Temario: tema 6, pág. 14)"
   },
   {
    "id": "CCE-X260",
@@ -3951,9 +4103,9 @@
    ],
    "correcta": 2,
    "origen": "Test difícil (50 preguntas).docx",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Para obtener una calificación individual positiva, el alumno debe haber mejorado respecto al inicio del programa; de ahí la importancia de la evaluación diagnóstica inicial. (Temario: tema 6, pág. 15)"
   },
   {
    "id": "CCE-X261",
@@ -3967,9 +4119,9 @@
    ],
    "correcta": 0,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las necesidades del alumnado pueden aparecer en cualquier nivel; la orientación atiende a todos los niveles educativos no universitarios. (Temario: tema 6, pág. 12)"
   },
   {
    "id": "CCE-X262",
@@ -3983,9 +4135,9 @@
    ],
    "correcta": 3,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Aprender a aprender es aprender con autonomía, reflexionando sobre el propio proceso y adaptándose a situaciones nuevas. (Temario: tema 3, pág. 9)"
   },
   {
    "id": "CCE-X263",
@@ -3999,9 +4151,9 @@
    ],
    "correcta": 3,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El enfoque competencial busca aplicar conocimientos y destrezas en distintos contextos. (Temario: tema 3, pág. 6)"
   },
   {
    "id": "CCE-X264",
@@ -4015,9 +4167,9 @@
    ],
    "correcta": 2,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Las adaptaciones las elabora el profesorado de cada materia, guiado por el departamento de orientación. (Temario: tema 6, pág. 11)"
   },
   {
    "id": "CCE-X265",
@@ -4031,9 +4183,9 @@
    ],
    "correcta": 3,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El fin es ajustar el currículo a necesidades y capacidades para favorecer el aprendizaje y el desarrollo integral. (Temario: tema 6, pág. 10)"
   },
   {
    "id": "CCE-X266",
@@ -4047,9 +4199,9 @@
    ],
    "correcta": 1,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La adaptación parte de las necesidades educativas del alumno, no de sus gustos ni de su nivel socioeconómico. (Temario: tema 6, pág. 5)"
   },
   {
    "id": "CCE-X267",
@@ -4063,9 +4215,9 @@
    ],
    "correcta": 1,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La materia busca que el alumnado comprenda cómo funciona la economía en la sociedad. (Temario: tema 4, pág. 12)"
   },
   {
    "id": "CCE-X268",
@@ -4079,9 +4231,9 @@
    ],
    "correcta": 0,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "El tema pide fomentar la comprensión de los principios económicos básicos para decidir con información; no se trata de formar especialistas. (Temario: tema 1, pág. 4)"
   },
   {
    "id": "CCE-X269",
@@ -4095,9 +4247,9 @@
    ],
    "correcta": 2,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Permite entender y analizar los asuntos económicos de la vida diaria. (Temario: tema 4, pág. 12)"
   },
   {
    "id": "CCE-X270",
@@ -4111,9 +4263,9 @@
    ],
    "correcta": 1,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La educación financiera se basa en comprender conceptos como presupuesto, ahorro e inversión. (Temario: tema 1, págs. 5 y 8)"
   },
   {
    "id": "CCE-X271",
@@ -4127,9 +4279,9 @@
    ],
    "correcta": 0,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Los conocimientos económicos ayudan a comprender el mercado de trabajo, las condiciones de empleo, los salarios y las oportunidades profesionales. (Temario: tema 1, pág. 5)"
   },
   {
    "id": "CCE-X272",
@@ -4145,23 +4297,8 @@
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
    "tema_estimado": true,
    "tema_titulo": "El marco europeo, competencias y objetivos",
-   "origen_tipo": "real"
-  },
-  {
-   "id": "CCE-X273",
-   "tema": 2,
-   "enunciado": "La LOMLOE establece que en la Educación Secundaria Obligatoria, la materia de Economía se engloba dentro del área de:",
-   "opciones": [
-    "Educación Física y Deporte.",
-    "Ciencias Sociales y Humanidades.",
-    "Artes y Cultura.",
-    "Ciencias Naturales y Experimentales."
-   ],
-   "correcta": 1,
-   "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
-   "tema_titulo": "Las leyes educativas y la presencia curricular de la materia",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La competencia digital es una competencia clave, necesaria para seguir aprendiendo y para el empleo. (Temario: tema 3, pág. 8)"
   },
   {
    "id": "CCE-X274",
@@ -4173,11 +4310,11 @@
     "Proporcionar materiales y recursos adaptados al nivel de comprensión del estudiante.",
     "Permitir al estudiante elegir las actividades extracurriculares que más le interesen."
    ],
-   "correcta": 2,
+   "correcta": 1,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Es la única opción que toca elementos esenciales del currículo: las adaptaciones significativas modifican objetivos y competencias. Facilitar materiales o recursos adaptados es una adaptación de acceso. (Temario: tema 6, pág. 10)"
   },
   {
    "id": "CCE-X275",
@@ -4193,7 +4330,8 @@
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
    "tema_estimado": true,
    "tema_titulo": "La concreción curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La presencia principal de Economía está en Bachillerato, como materia de modalidad; en la ESO aparece en 4.º. (Temario: tema 2, págs. 15 y 16)"
   },
   {
    "id": "CCE-X276",
@@ -4207,9 +4345,9 @@
    ],
    "correcta": 0,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La economía motiva al alumnado a desarrollar ideas creativas, identificar oportunidades de negocio y emprender proyectos. (Temario: tema 1, pág. 5)"
   },
   {
    "id": "CCE-X277",
@@ -4223,9 +4361,9 @@
    ],
    "correcta": 0,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "Un recorrido historiográfico",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La ciudadanía informada es la primera razón del tema para incluir la economía en el currículo: forma parte de la vida cotidiana e influye en el bienestar. (Temario: tema 1, pág. 5)"
   },
   {
    "id": "CCE-X278",
@@ -4239,9 +4377,9 @@
    ],
    "correcta": 0,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "Adapta el currículo a las necesidades y características individuales del alumnado. (Temario: tema 6, págs. 10 y 12)"
   },
   {
    "id": "CCE-X279",
@@ -4255,9 +4393,9 @@
    ],
    "correcta": 2,
    "origen": "Test de Autoevaluación_ Revisión del intento _ UAX.pdf",
-   "tema_estimado": true,
    "tema_titulo": "La adaptación curricular",
-   "origen_tipo": "real"
+   "origen_tipo": "real",
+   "explicacion": "La no significativa introduce cambios que no alteran los objetivos ni las competencias. (Temario: tema 6, págs. 10 y 12)"
   },
   {
    "id": "CCE-X280",
@@ -4271,7 +4409,7 @@
     "Reforzar la especialización temprana del alumnado."
    ],
    "correcta": 1,
-   "explicacion": "El preámbulo señala como objetivo último reforzar la equidad y la capacidad inclusiva del sistema, con la educación comprensiva como eje vertebrador.",
+   "explicacion": "El preámbulo señala como objetivo último reforzar la equidad y la capacidad inclusiva del sistema, con la educación comprensiva como eje vertebrador. (Temario: presentación del tema 2, diap. 22)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4287,7 +4425,7 @@
     "2020"
    ],
    "correcta": 3,
-   "explicacion": "Es la Ley Orgánica 3/2020, de 29 de diciembre. La LOE es de 2006 y la LOMCE, de 2013.",
+   "explicacion": "Es la Ley Orgánica 3/2020, de 29 de diciembre. La LOE es de 2006 y la LOMCE, de 2013. (Temario: tema 2, pág. 12)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4303,7 +4441,7 @@
     "Artículo 125"
    ],
    "correcta": 0,
-   "explicacion": "Los principios figuran en el artículo 1 de la LOE. El artículo 27 es el de la Constitución, el 6 trata del currículo y el 125, de la PGA.",
+   "explicacion": "Los principios figuran en el artículo 1 de la LOE. El artículo 27 es el de la Constitución, el 6 trata del currículo y el 125, de la PGA. (Temario: presentación del tema 2, diap. 26)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4319,7 +4457,7 @@
     "19"
    ],
    "correcta": 2,
-   "explicacion": "La LOMLOE tiene un artículo único con noventa y nueve apartados que modifican setenta y siete artículos de la LOE.",
+   "explicacion": "La LOMLOE tiene un artículo único con noventa y nueve apartados que modifican setenta y siete artículos de la LOE. (Temario: presentación del tema 2, diap. 22)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4335,7 +4473,7 @@
     "La gratuidad de todas las enseñanzas no universitarias."
    ],
    "correcta": 1,
-   "explicacion": "El temario define la equidad como la que garantiza la igualdad de oportunidades para el pleno desarrollo de la personalidad.",
+   "explicacion": "El temario define la equidad como la que garantiza la igualdad de oportunidades para el pleno desarrollo de la personalidad. (Temario: presentación del tema 2, diap. 25)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4351,7 +4489,7 @@
     "La LOGSE."
    ],
    "correcta": 2,
-   "explicacion": "La LOMLOE, de 2020, deja sin efecto la LOMCE y modifica la LOE.",
+   "explicacion": "La LOMLOE, de 2020, deja sin efecto la LOMCE y modifica la LOE. (Temario: presentación del tema 2, diap. 21)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4367,7 +4505,7 @@
     "Un servicio reservado a la enseñanza pública."
    ],
    "correcta": 0,
-   "explicacion": "El artículo 1 de la LOE recoge «la concepción de la educación como un aprendizaje permanente».",
+   "explicacion": "El artículo 1 de la LOE recoge «la concepción de la educación como un aprendizaje permanente». (Temario: presentación del tema 2, diap. 25)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4383,7 +4521,7 @@
     "Como factor esencial de la calidad de la educación, con reconocimiento social y apoyo a su tarea."
    ],
    "correcta": 3,
-   "explicacion": "La letra m) del artículo 1 de la LOE incluye la función docente como factor esencial de la calidad, el reconocimiento social del profesorado y el apoyo a su tarea.",
+   "explicacion": "La letra m) del artículo 1 de la LOE incluye la función docente como factor esencial de la calidad, el reconocimiento social del profesorado y el apoyo a su tarea. (Temario: presentación del tema 2, diap. 26)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4399,7 +4537,7 @@
     "La cooperación entre el Estado y las comunidades autónomas."
    ],
    "correcta": 3,
-   "explicacion": "El artículo 1 recoge la cooperación entre el Estado y las comunidades autónomas, y también con las corporaciones locales.",
+   "explicacion": "El artículo 1 recoge la cooperación entre el Estado y las comunidades autónomas, y también con las corporaciones locales. (Temario: presentación del tema 2, diap. 27)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4415,7 +4553,7 @@
     "Se cursa únicamente en Bachillerato."
    ],
    "correcta": 1,
-   "explicacion": "Se cursa en uno de los cursos de la ESO, sin configurarse como alternativa directa a Religión.",
+   "explicacion": "Se cursa en uno de los cursos de la ESO, sin configurarse como alternativa directa a Religión. (Temario: tema 2, pág. 13)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4431,7 +4569,7 @@
     "El Informe Delors."
    ],
    "correcta": 2,
-   "explicacion": "Uno de los valores de la LOMLOE es el compromiso con el desarrollo sostenible, de acuerdo con la Agenda 2030.",
+   "explicacion": "Uno de los valores de la LOMLOE es el compromiso con el desarrollo sostenible, de acuerdo con la Agenda 2030. (Temario: tema 2, pág. 12)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4447,7 +4585,7 @@
     "Las enseñanzas mínimas."
    ],
    "correcta": 0,
-   "explicacion": "Se eliminan las pruebas finales o reválidas que había introducido la LOMCE. La diversificación y los ciclos de Primaria, en cambio, se recuperan.",
+   "explicacion": "Se eliminan las pruebas finales o reválidas que había introducido la LOMCE. La diversificación y los ciclos de Primaria, en cambio, se recuperan. (Temario: presentación del tema 2, diap. 30)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4463,7 +4601,7 @@
     "Para que cada centro decida qué etapas son obligatorias."
    ],
    "correcta": 0,
-   "explicacion": "La flexibilidad permite adecuar la educación a las aptitudes, intereses, expectativas y necesidades del alumnado, y a los cambios del alumnado y la sociedad.",
+   "explicacion": "La flexibilidad permite adecuar la educación a las aptitudes, intereses, expectativas y necesidades del alumnado, y a los cambios del alumnado y la sociedad. (Temario: presentación del tema 2, diap. 25)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4479,7 +4617,7 @@
     "El Real Decreto 217/2022."
    ],
    "correcta": 2,
-   "explicacion": "El artículo 1 de la LOE, modificado por la LOMLOE, se remite a la Convención sobre los Derechos del Niño.",
+   "explicacion": "El artículo 1 de la LOE, modificado por la LOMLOE, se remite a la Convención sobre los Derechos del Niño. (Temario: presentación del tema 2, diap. 25)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4495,7 +4633,7 @@
     "Siga un mismo itinerario hasta el Bachillerato."
    ],
    "correcta": 1,
-   "explicacion": "Se busca el éxito de todo el alumnado mediante la mejora continua de los centros y una mayor personalización del aprendizaje.",
+   "explicacion": "Se busca el éxito de todo el alumnado mediante la mejora continua de los centros y una mayor personalización del aprendizaje. (Temario: presentación del tema 2, diap. 21)",
    "origen": "Daypo - Currículos y complementos Tema 2 UAX",
    "origen_tipo": "real"
   },
@@ -4511,7 +4649,7 @@
     "La LOMCE."
    ],
    "correcta": 3,
-   "explicacion": "La Ley Orgánica 8/2013 (LOMCE) solo alteró algunos aspectos de la LOE, que siguió vigente.",
+   "explicacion": "La Ley Orgánica 8/2013 (LOMCE) solo alteró algunos aspectos de la LOE, que siguió vigente. (Temario: tema 2, pág. 12)",
    "origen": "Daypo - Currículos y complementos Tema 3 UAX",
    "origen_tipo": "real"
   },
@@ -4527,7 +4665,7 @@
     "6"
    ],
    "correcta": 2,
-   "explicacion": "Según el temario, con la LOMCE se pasa de 8 competencias básicas a 7 competencias clave.",
+   "explicacion": "Según el temario, con la LOMCE se pasa de 8 competencias básicas a 7 competencias clave. (Temario: presentación del tema 2, diap. 19)",
    "origen": "Daypo - Currículos y complementos Tema 3 UAX",
    "origen_tipo": "real"
   },
@@ -4543,7 +4681,7 @@
     "Aprender a aprender."
    ],
    "correcta": 0,
-   "explicacion": "La lista resultante tiene ocho competencias y no incluye ninguna competencia emocional.",
+   "explicacion": "La lista resultante tiene ocho competencias y no incluye ninguna competencia emocional. (Temario: tema 3, pág. 7)",
    "origen": "Daypo - Currículos y complementos Tema 3 UAX",
    "origen_tipo": "real"
   },
@@ -4559,7 +4697,7 @@
     "Comprender cómo se expresan las ideas en las manifestaciones artísticas de distintas culturas."
    ],
    "correcta": 1,
-   "explicacion": "Es la definición de la comunicación lingüística. El uso de distintas lenguas corresponde a la competencia plurilingüe.",
+   "explicacion": "Es la definición de la comunicación lingüística. El uso de distintas lenguas corresponde a la competencia plurilingüe. (Temario: tema 3, pág. 8)",
    "origen": "Daypo - Currículos y complementos Tema 3 UAX",
    "origen_tipo": "real"
   },
@@ -4575,7 +4713,7 @@
     "Valores sociales y culturales."
    ],
    "correcta": 3,
-   "explicacion": "La base actitudinal son los valores sociales y culturales; la conceptual, los conceptos y teorías; la procedimental, las destrezas.",
+   "explicacion": "La base actitudinal son los valores sociales y culturales; la conceptual, los conceptos y teorías; la procedimental, las destrezas. (Temario: tema 3, pág. 6)",
    "origen": "Daypo - Currículos y complementos Tema 3 UAX",
    "origen_tipo": "real"
   },
@@ -4591,7 +4729,7 @@
     "Aprender a conocer y aprender a competir."
    ],
    "correcta": 0,
-   "explicacion": "El componente actitudinal implica «aprender a convivir y aprender a ser». Aprender a conocer corresponde a la base conceptual y aprender a hacer, a la procedimental.",
+   "explicacion": "El componente actitudinal implica «aprender a convivir y aprender a ser». Aprender a conocer corresponde a la base conceptual y aprender a hacer, a la procedimental. (Temario: tema 3, pág. 6)",
    "origen": "Daypo - Currículos y complementos Tema 3 UAX",
    "origen_tipo": "real"
   },
@@ -4607,7 +4745,7 @@
     "Competencia en conciencia y expresión culturales."
    ],
    "correcta": 3,
-   "explicacion": "Es la competencia en conciencia y expresión culturales, que abarca las manifestaciones artísticas y culturales.",
+   "explicacion": "Es la competencia en conciencia y expresión culturales, que abarca las manifestaciones artísticas y culturales. (Temario: tema 3, pág. 9)",
    "origen": "Daypo - Currículos y complementos Tema 3 UAX",
    "origen_tipo": "real"
   },
@@ -4623,7 +4761,7 @@
     "Competir con otros sistemas educativos."
    ],
    "correcta": 2,
-   "explicacion": "La educación debía facilitar herramientas para desenvolverse en un mundo cambiante y seguir aprendiendo toda la vida.",
+   "explicacion": "La educación debía facilitar herramientas para desenvolverse en un mundo cambiante y seguir aprendiendo toda la vida. (Temario: tema 3, pág. 5)",
    "origen": "Daypo - Currículos y complementos Tema 3 UAX",
    "origen_tipo": "real"
   },
@@ -4639,7 +4777,7 @@
     "Aplicar los métodos de la ingeniería para transformar el entorno."
    ],
    "correcta": 1,
-   "explicacion": "Implica reflexionar sobre uno mismo para autoconocerse y crecer, y gestionar el tiempo y la información eficazmente.",
+   "explicacion": "Implica reflexionar sobre uno mismo para autoconocerse y crecer, y gestionar el tiempo y la información eficazmente. (Temario: tema 3, pág. 9)",
    "origen": "Daypo - Currículos y complementos Tema 3 UAX",
    "origen_tipo": "real"
   },
@@ -4655,7 +4793,7 @@
     "El consejo escolar del centro."
    ],
    "correcta": 0,
-   "explicacion": "A nivel macro existen el Consejo Escolar del Estado, los autonómicos y los municipales. Las otras opciones son órganos del centro.",
+   "explicacion": "A nivel macro existen el Consejo Escolar del Estado, los autonómicos y los municipales. Las otras opciones son órganos del centro. (Temario: presentación del tema 4, diap. 6)",
    "origen": "Daypo - Currículos y complementos Tema 4 UAX",
    "origen_tipo": "real"
   },
@@ -4671,7 +4809,7 @@
     "Redactar las unidades didácticas de cada materia."
    ],
    "correcta": 1,
-   "explicacion": "El Estado fija las enseñanzas mínimas por real decreto y cada comunidad autónoma las concreta en sus decretos de currículo.",
+   "explicacion": "El Estado fija las enseñanzas mínimas por real decreto y cada comunidad autónoma las concreta en sus decretos de currículo. (Temario: tema 4, pág. 5)",
    "origen": "Daypo - Currículos y complementos Tema 4 UAX",
    "origen_tipo": "real"
   },
@@ -4687,7 +4825,7 @@
     "Concretar y desarrollar, para un curso, los documentos de planificación de más largo plazo."
    ],
    "correcta": 3,
-   "explicacion": "La PGA concreta y desarrolla el PEC para un curso. La misión y la visión del centro se establecen en el PEC.",
+   "explicacion": "La PGA concreta y desarrolla el PEC para un curso. La misión y la visión del centro se establecen en el PEC. (Temario: tema 4, pág. 6)",
    "origen": "Daypo - Currículos y complementos Tema 4 UAX",
    "origen_tipo": "real"
   },
@@ -4703,7 +4841,7 @@
     "Adaptaciones curriculares; programación y unidades didácticas; diseño curricular base; PEC y PGA."
    ],
    "correcta": 2,
-   "explicacion": "Se va de lo general a lo particular: Administraciones, centro, aula y alumnado concreto.",
+   "explicacion": "Se va de lo general a lo particular: Administraciones, centro, aula y alumnado concreto. (Temario: tema 4, pág. 13)",
    "origen": "Daypo - Currículos y complementos Tema 4 UAX",
    "origen_tipo": "real"
   },
@@ -4719,7 +4857,7 @@
     "La forma de organización que adopta el centro."
    ],
    "correcta": 1,
-   "explicacion": "La realidad sociocultural corresponde a las variables contextuales; la forma de organización, al modelo organizativo; y el calendario de actuaciones, a la PGA.",
+   "explicacion": "La realidad sociocultural corresponde a las variables contextuales; la forma de organización, al modelo organizativo; y el calendario de actuaciones, a la PGA. (Temario: tema 4, pág. 6)",
    "origen": "Daypo - Currículos y complementos Tema 4 UAX",
    "origen_tipo": "real"
   },
@@ -4735,7 +4873,7 @@
     "La Ley Orgánica 3/2020."
    ],
    "correcta": 2,
-   "explicacion": "Es la Ley Orgánica 3/2022, de 31 de marzo, desarrollada por el Real Decreto 659/2023. Las otras son la LOMLOE, la LOE y la LOMCE.",
+   "explicacion": "Es la Ley Orgánica 3/2022, de 31 de marzo, desarrollada por el Real Decreto 659/2023. (Temario: tema 6, pág. 9)",
    "origen": "Daypo - Currículos y complementos Tema 6 UAX",
    "origen_tipo": "real"
   },
@@ -4751,7 +4889,7 @@
     "Artículo 27"
    ],
    "correcta": 0,
-   "explicacion": "El artículo 19 encarga a las administraciones educativas la regulación de estas medidas. El 21 trata las dificultades específicas de aprendizaje y el 22, la incorporación tardía.",
+   "explicacion": "El artículo 19 encarga a las administraciones educativas la regulación de estas medidas. El 21 trata las dificultades específicas de aprendizaje y el 22, la incorporación tardía. (Temario: tema 6, pág. 5)",
    "origen": "Daypo - Currículos y complementos Tema 6 UAX",
    "origen_tipo": "real"
   },
@@ -4767,7 +4905,7 @@
     "Porque pone el foco en una característica concreta y olvida otras particularidades del alumnado."
    ],
    "correcta": 3,
-   "explicacion": "El temario recuerda que habrá muchas otras particularidades que exigen desarrollar al máximo el potencial de cada estudiante.",
+   "explicacion": "El temario recuerda que habrá muchas otras particularidades que exigen desarrollar al máximo el potencial de cada estudiante. (Temario: tema 6, pág. 5)",
    "origen": "Daypo - Currículos y complementos Tema 6 UAX",
    "origen_tipo": "real"
   },
@@ -4783,7 +4921,7 @@
     "Uniformes, con los mismos materiales y tiempos para todos."
    ],
    "correcta": 1,
-   "explicacion": "El DUA fomenta procesos flexibles y accesibles que se ajusten a las necesidades, características y ritmos del alumnado.",
+   "explicacion": "El DUA fomenta procesos flexibles y accesibles que se ajusten a las necesidades, características y ritmos del alumnado. (Temario: tema 6, pág. 12)",
    "origen": "Daypo - Currículos y complementos Tema 6 UAX",
    "origen_tipo": "real"
   },
@@ -4799,7 +4937,7 @@
     "Técnico Especialista."
    ],
    "correcta": 2,
-   "explicacion": "La superación de la totalidad de los ámbitos conduce al título de Graduado en Educación Secundaria Obligatoria.",
+   "explicacion": "La superación de la totalidad de los ámbitos conduce al título de Graduado en Educación Secundaria Obligatoria. (Temario: tema 6, pág. 9)",
    "origen": "Daypo - Currículos y complementos Tema 6 UAX",
    "origen_tipo": "real"
   },
@@ -4815,8 +4953,56 @@
     "El desarrollo de su equilibrio personal y su socialización."
    ],
    "correcta": 3,
-   "explicacion": "Se atiende al equilibrio personal y la socialización. El desfase de dos años se exige para las adaptaciones significativas.",
+   "explicacion": "Se atiende al equilibrio personal y la socialización. El desfase de dos años se exige para las adaptaciones significativas. (Temario: tema 6, pág. 8)",
    "origen": "Daypo - Currículos y complementos Tema 6 UAX",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X315",
+   "tema": 3,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "enunciado": "¿Qué organismo promovió en el año 2000 el desarrollo de competencias en la educación a nivel internacional?",
+   "opciones": [
+    "Consejo de Europa.",
+    "UNESCO.",
+    "Banco Mundial.",
+    "OCDE."
+   ],
+   "correcta": 3,
+   "explicacion": "La OCDE impulsó la elaboración de un marco común para definir competencias. El enunciado se refiere a esa iniciativa internacional del año 2000. (Temario: tema 3, pág. 3)",
+   "origen": "CCD preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X316",
+   "tema": 3,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "enunciado": "La expresión «no vale educar para saber, sino educar para vivir» procede del informe:",
+   "opciones": [
+    "Informe CHEERS.",
+    "La educación encierra un tesoro.",
+    "PISA.",
+    "DeSeCo."
+   ],
+   "correcta": 1,
+   "explicacion": "El temario vincula la expresión al informe de la comisión presidida por Jacques Delors para la UNESCO. Su planteamiento amplía la finalidad de la educación a todas las dimensiones de la vida. (Temario: tema 3, pág. 5)",
+   "origen": "CCD preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "CCE-X317",
+   "tema": 3,
+   "tema_titulo": "El marco europeo, competencias y objetivos",
+   "enunciado": "¿Cuándo se dieron a conocer las competencias básicas acordadas tras los Consejos de Lisboa y Estocolmo?",
+   "opciones": [
+    "2004.",
+    "2010.",
+    "1997.",
+    "2001."
+   ],
+   "correcta": 0,
+   "explicacion": "El proceso empezó en Lisboa en 2000 y continuó en Estocolmo en 2001. La unidad sitúa la presentación de los resultados en 2004. (Temario: tema 3, pág. 7)",
+   "origen": "CCD preguntas resueltas",
    "origen_tipo": "real"
   }
  ]

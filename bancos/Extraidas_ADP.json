@@ -1,7 +1,7 @@
 {
  "asignatura": "ADP",
  "nombre": "Aprendizaje y desarrollo de la personalidad",
- "version": 1,
+ "version": 2,
  "preguntas": [
   {
    "id": "ADP-X003",
@@ -15,7 +15,7 @@
     "Es un constructo que es mejor trabajar desde la psicología clínica, y no desde la educación"
    ],
    "correcta": 0,
-   "explicacion": "El tema 1 recoge estrategias para los centros dirigidas a desarrollar el autoconocimiento y la identidad moral (Cortés, 2002).",
+   "explicacion": "El tema 1 recoge estrategias para los centros dirigidas a desarrollar el autoconocimiento y la identidad moral (Cortés, 2002). (Temario: tema 1, pág. 23)",
    "origen": "Daypo - ADP UAX Tema 1",
    "origen_tipo": "real"
   },
@@ -31,7 +31,7 @@
     "Etapa sensoriomotora"
    ],
    "correcta": 0,
-   "explicacion": "Según Piaget, el paso a las operaciones formales se da entre los 12 y los 18 años aproximadamente.",
+   "explicacion": "Según Piaget, el paso a las operaciones formales se da entre los 12 y los 18 años aproximadamente. (Temario: presentación del tema 1, diap. 8)",
    "origen": "Daypo - ADP UAX Tema 1",
    "origen_tipo": "real"
   },
@@ -47,7 +47,7 @@
     "Los de Vygotsky y Kohlberg"
    ],
    "correcta": 1,
-   "explicacion": "El tema 4 los presenta como los dos grandes autores del desarrollo cognitivo.",
+   "explicacion": "El tema 4 los presenta como los dos grandes autores del desarrollo cognitivo. (Temario: tema 4, pág. 12)",
    "origen": "Daypo - ADP UAX Tema 1",
    "origen_tipo": "real"
   },
@@ -63,7 +63,7 @@
     "Etapa sensoriomotora"
    ],
    "correcta": 3,
-   "explicacion": "El orden es: sensoriomotora, preoperacional, operaciones concretas y operaciones formales.",
+   "explicacion": "El orden es: sensoriomotora, preoperacional, operaciones concretas y operaciones formales. (Temario: presentación del tema 4, diap. 33)",
    "origen": "Daypo - ADP UAX Tema 1",
    "origen_tipo": "real"
   },
@@ -79,7 +79,7 @@
     "Actuar ante dilemas éticos de acuerdo con los principios de los derechos humanos fundamentales"
    ],
    "correcta": 3,
-   "explicacion": "En el nivel posconvencional el razonamiento se vincula a los principios universales de los derechos humanos.",
+   "explicacion": "En el nivel posconvencional el razonamiento se vincula a los principios universales de los derechos humanos. (Temario: tema 1, pág. 21)",
    "origen": "Daypo - ADP UAX Tema 1",
    "origen_tipo": "real"
   },
@@ -95,7 +95,7 @@
     "La paternidad negligente o no comprometida"
    ],
    "correcta": 2,
-   "explicacion": "El tema lo relaciona con menos problemas de conducta y emocionales y con mayor autoestima (Oliva Delgado).",
+   "explicacion": "El tema lo relaciona con menos problemas de conducta y emocionales y con mayor autoestima (Oliva Delgado). (Temario: tema 1, pág. 13)",
    "origen": "Daypo - ADP UAX Tema 1",
    "origen_tipo": "real"
   },
@@ -111,8 +111,1288 @@
     "Es el nuevo estadio de madurez cognitiva que alcanzará el niño sin apoyo de un adulto"
    ],
    "correcta": 1,
-   "explicacion": "Vygotsky la entiende como la potencialidad que se desarrolla gracias a la ayuda de otra persona.",
+   "explicacion": "Vygotsky la entiende como la potencialidad que se desarrolla gracias a la ayuda de otra persona. (Temario: tema 4, pág. 12)",
    "origen": "Daypo - ADP UAX Tema 1",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X108",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "Según Erikson, la crisis propia de la adolescencia es:",
+   "opciones": [
+    "Intimidad frente a aislamiento",
+    "Identidad frente a confusión de roles",
+    "Iniciativa frente a culpa",
+    "Integridad frente a desesperación"
+   ],
+   "correcta": 1,
+   "explicacion": "Para Erikson, la tarea de la adolescencia es lograr una identidad personal; si no se resuelve, aparece la confusión o difusión de identidad. (Temario: tema 1, pág. 8)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X109",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "El autoconcepto es:",
+   "opciones": [
+    "La valoración de uno mismo",
+    "La imagen corporal",
+    "El conjunto de percepciones sobre uno mismo",
+    "El nivel de autoestima"
+   ],
+   "correcta": 2,
+   "explicacion": "Luna (2013) define el autoconcepto como las percepciones del individuo sobre sí mismo. La valoración de esas percepciones es ya la autoestima. (Temario: tema 1, pág. 5)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X110",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "La autoestima se define como:",
+   "opciones": [
+    "Valoración de uno mismo",
+    "Inteligencia emocional",
+    "Imagen corporal",
+    "Identidad"
+   ],
+   "correcta": 0,
+   "explicacion": "Para cada dimensión del autoconcepto la persona emite un juicio valorativo; ese juicio es lo que determina su autoestima. (Temario: tema 1, pág. 5)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X111",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "La moratoria implica:",
+   "opciones": [
+    "Compromiso sin exploración",
+    "Exploración sin compromiso",
+    "Ausencia de ambos",
+    "Identidad lograda"
+   ],
+   "correcta": 1,
+   "explicacion": "Marcia define la moratoria como crisis sin ningún compromiso: la persona delibera sobre sus alternativas, pero todavía no se ha decidido por ninguna. (Temario: tema 1, pág. 9)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X112",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "El estilo educativo más favorable es:",
+   "opciones": [
+    "Autoritario",
+    "Democrático",
+    "Negligente",
+    "Permisivo"
+   ],
+   "correcta": 1,
+   "explicacion": "El estilo parental democrático se relaciona con menos problemas de conducta y emocionales y con mayor autoestima y satisfacción vital (Oliva Delgado). (Temario: tema 1, pág. 13)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X113",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "La moral autónoma fue propuesta por:",
+   "opciones": [
+    "Piaget",
+    "Gardner",
+    "Bandura",
+    "Marcia"
+   ],
+   "correcta": 0,
+   "explicacion": "Piaget describe el paso de una moralidad heterónoma, basada en la autoridad de los adultos (5 a 10 años), a una autónoma, basada en las propias reflexiones (desde los 10). (Temario: tema 1, pág. 17)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X114",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "El nivel preconvencional se basa en:",
+   "opciones": [
+    "Principios éticos",
+    "Aprobación social",
+    "Castigos y recompensas",
+    "Derechos humanos"
+   ],
+   "correcta": 2,
+   "explicacion": "En el nivel preconvencional las normas son externas: en el estadio 1 se respetan por miedo al castigo y en el 2, para obtener recompensas. (Temario: tema 1, pág. 19)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X115",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "La autonomía emocional supone:",
+   "opciones": [
+    "Dependencia familiar",
+    "Desarrollo de criterios propios",
+    "Aislamiento social",
+    "Independencia económica"
+   ],
+   "correcta": 1,
+   "explicacion": "Para Steinberg (1986), la autonomía emocional incluye desidealizar a los padres, verlos como personas con necesidades propias, y la independencia e individuación del chico o la chica. (Temario: tema 1, pág. 11)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X116",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "Un estado de identidad según Marcia es:",
+   "opciones": [
+    "Moratoria",
+    "Adaptación",
+    "Resiliencia",
+    "Vinculación"
+   ],
+   "correcta": 0,
+   "explicacion": "Marcia postula cuatro estados de identidad: logro, moratoria, exclusión y difusión. (Temario: tema 1, pág. 9)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X117",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "La autoimagen corporal influye especialmente en:",
+   "opciones": [
+    "Memoria",
+    "Autoestima",
+    "Lenguaje",
+    "Atención"
+   ],
+   "correcta": 1,
+   "explicacion": "El tema dedica un apartado a la autoimagen corporal: la pubertad aumenta el interés y la preocupación por el cuerpo, y la satisfacción con él influye en la autoestima. (Temario: tema 1, págs. 9 y 10)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X118",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "El TDAH incluye:",
+   "opciones": [
+    "Ansiedad y depresión",
+    "Inatención, hiperactividad e impulsividad",
+    "Conductas repetitivas",
+    "Dislexia"
+   ],
+   "correcta": 1,
+   "explicacion": "El tema describe tres componentes: déficit de atención o inatención, hiperactividad e impulsividad, que pueden darse juntos o no. (Temario: tema 2, pág. 4)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X119",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "Una característica del TEA es:",
+   "opciones": [
+    "Intereses restringidos",
+    "Discapacidad intelectual obligatoria",
+    "Déficit auditivo",
+    "Hiperactividad"
+   ],
+   "correcta": 0,
+   "explicacion": "El tema incluye entre los rasgos del TEA los patrones restrictivos y repetitivos, con intereses muy marcados sobre ciertos temas, como los trenes o los videojuegos. (Temario: tema 2, pág. 7)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X120",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "La dislexia afecta principalmente a:",
+   "opciones": [
+    "Escritura musical",
+    "Lectura",
+    "Motricidad",
+    "Visión"
+   ],
+   "correcta": 1,
+   "explicacion": "La dislexia es una dificultad grave para leer: va desde una lectura lenta y con errores hasta la ausencia de lectura. (Temario: tema 2, pág. 9)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X121",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "La inclusión educativa implica:",
+   "opciones": [
+    "Separar alumnado",
+    "Adaptar el contexto educativo",
+    "Reducir contenidos",
+    "Uniformar enseñanza"
+   ],
+   "correcta": 1,
+   "explicacion": "La enseñanza inclusiva trabaja con todo el alumnado y adapta el contexto y el proceso de enseñanza-aprendizaje a sus características individuales. (Temario: tema 2, pág. 3)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X122",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "La ansiedad se caracteriza por:",
+   "opciones": [
+    "Impulsividad",
+    "Euforia",
+    "Preocupación excesiva",
+    "Agresividad"
+   ],
+   "correcta": 2,
+   "explicacion": "La ansiedad no ajustada se presenta de manera excesivamente intensa, frecuente o duradera (Barlow, 2004). De las opciones, solo la preocupación excesiva encaja con ella. (Temario: tema 2, pág. 12)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X123",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "Los TCA se relacionan con:",
+   "opciones": [
+    "Imagen corporal distorsionada",
+    "Problemas de audición",
+    "Dislexia",
+    "Hiperactividad"
+   ],
+   "correcta": 0,
+   "explicacion": "Los TCA van acompañados de distorsiones sobre la silueta o el peso: la autopercepción no se corresponde con la realidad. (Temario: tema 2, pág. 13)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X124",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "Renzulli relaciona altas capacidades con:",
+   "opciones": [
+    "CI y memoria",
+    "Inteligencia, creatividad e implicación",
+    "Atención y memoria",
+    "Lenguaje y creatividad"
+   ],
+   "correcta": 1,
+   "explicacion": "Siguiendo a Renzulli, el tema señala tres rasgos: capacidad intelectual superior a la media, gran capacidad de trabajo o perseverancia y altos niveles de creatividad. (Temario: tema 2, pág. 18)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X125",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "La procrastinación consiste en:",
+   "opciones": [
+    "Adelantar tareas",
+    "Retrasar tareas",
+    "Memorizar",
+    "Cooperar"
+   ],
+   "correcta": 1,
+   "explicacion": "Procrastinar es aplazar las tareas hasta que resulta inevitable hacerlas, generalmente en el último momento. (Temario: tema 2, pág. 17)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X126",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "La autoeficacia se asocia a:",
+   "opciones": [
+    "Bandura",
+    "Piaget",
+    "Erikson",
+    "Kohlberg"
+   ],
+   "correcta": 0,
+   "explicacion": "Bandura define la autoeficacia como la creencia de que se puede dominar una situación y obtener resultados positivos. (Temario: tema 3, pág. 19)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X127",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "Una medida para alumnado TEA es:",
+   "opciones": [
+    "Cambios constantes",
+    "Entornos estructurados",
+    "Eliminar apoyos",
+    "Improvisación"
+   ],
+   "correcta": 1,
+   "explicacion": "Para el alumnado con TEA el tema recomienda un ambiente tranquilo y una clase estructurada y predecible, con un horario repetitivo. (Temario: tema 2, pág. 8)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X128",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "Honey y Mumford distinguen:",
+   "opciones": [
+    "2 estilos",
+    "3 estilos",
+    "4 estilos",
+    "5 estilos"
+   ],
+   "correcta": 2,
+   "explicacion": "Los cuatro estilos de la tabla 1 son activo, reflexivo, teórico y pragmático. (Temario: tema 3, pág. 6)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X129",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "El estilo reflexivo se caracteriza por:",
+   "opciones": [
+    "Analizar antes de actuar",
+    "Improvisar",
+    "Actuar rápidamente",
+    "Memorizar"
+   ],
+   "correcta": 0,
+   "explicacion": "El reflexivo aprende mejor cuando puede adoptar la postura del observador, analizar la situación y pensar antes de actuar. (Temario: tema 3, pág. 8)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X130",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "El estilo pragmático busca:",
+   "opciones": [
+    "Aplicación práctica",
+    "Observación",
+    "Teorización",
+    "Debate"
+   ],
+   "correcta": 0,
+   "explicacion": "El pragmático actúa rápidamente, es experimentador y práctico, y aprende mejor cuando puede poner en práctica de inmediato lo aprendido. (Temario: tema 3, págs. 6 y 8)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X131",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "VAK significa:",
+   "opciones": [
+    "Visual-Auditivo-Kinestésico",
+    "Verbal-Analítico-Kinético",
+    "Visual-Analítico-Kinestésico",
+    "Ninguna"
+   ],
+   "correcta": 0,
+   "explicacion": "Bandler y Grinder (1979) proponen que procesamos la información con un sentido dominante: visual, auditivo o kinestésico. (Temario: tema 3, pág. 9)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X132",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "La motivación intrínseca surge de:",
+   "opciones": [
+    "Premios externos",
+    "Interés personal",
+    "Castigos",
+    "Competición"
+   ],
+   "correcta": 1,
+   "explicacion": "La motivación intrínseca nace genuinamente del alumnado, que aprende porque le interesa la materia. (Temario: tema 3, págs. 16 y 17)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X133",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "La motivación extrínseca depende de:",
+   "opciones": [
+    "Curiosidad",
+    "Interés",
+    "Recompensas externas",
+    "Autorregulación"
+   ],
+   "correcta": 2,
+   "explicacion": "La motivación extrínseca se dirige a conseguir algo que no es consecuencia directa de la propia actividad. La intrínseca nace del propio alumnado. (Temario: tema 3, pág. 16)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X134",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "El estado de flujo fue propuesto por:",
+   "opciones": [
+    "Gardner",
+    "Erikson",
+    "Csikszentmihalyi",
+    "Piaget"
+   ],
+   "correcta": 2,
+   "explicacion": "Csikszentmihalyi llama afluencia (flow) a las experiencias óptimas, con placer intenso, sensación de dominio y concentración. (Temario: tema 3, pág. 17)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X135",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "El aprendizaje profundo implica:",
+   "opciones": [
+    "Comprensión significativa",
+    "Repetición mecánica",
+    "Memorización",
+    "Copia"
+   ],
+   "correcta": 0,
+   "explicacion": "En el aprendizaje profundo el alumnado se involucra y, como consecuencia, comprende, analiza críticamente y relaciona conceptos. (Temario: tema 3, pág. 20)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X136",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "El aprendizaje superficial implica:",
+   "opciones": [
+    "Comprender",
+    "Relacionar",
+    "Memorizar sin comprender",
+    "Investigar"
+   ],
+   "correcta": 2,
+   "explicacion": "La actitud superficial lleva a memorizar conceptos aislados sin contextualizarlos («cantidad sin calidad»). (Temario: tema 3, pág. 20)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X137",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "El docente funcional prioriza:",
+   "opciones": [
+    "Aplicación práctica",
+    "Teoría pura",
+    "Disciplina",
+    "Exámenes"
+   ],
+   "correcta": 0,
+   "explicacion": "El estilo funcional orienta la enseñanza al aprendizaje procedimental y prefiere enseñar haciendo; favorece el aprendizaje pragmático. (Temario: tema 3, pág. 15)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X138",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La teoría triárquica pertenece a:",
+   "opciones": [
+    "Gardner",
+    "Sternberg",
+    "Piaget",
+    "Bandura"
+   ],
+   "correcta": 1,
+   "explicacion": "Sternberg (1985, 1987, 1990) formuló la teoría triárquica, que distingue inteligencia analítica, práctica y creativa. (Temario: tema 4, pág. 5)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X139",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La inteligencia analítica permite:",
+   "opciones": [
+    "Resolver problemas",
+    "Regular emociones",
+    "Adaptación social",
+    "Crear arte"
+   ],
+   "correcta": 0,
+   "explicacion": "La analítica o componencial se asocia a analizar, inferir, comparar, justificar y relacionar. De las opciones, solo resolver problemas encaja con esos procesos. (Temario: tema 4, pág. 5)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X140",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La inteligencia práctica implica:",
+   "opciones": [
+    "Adaptación a situaciones reales",
+    "Memorización",
+    "Lectura",
+    "Percepción"
+   ],
+   "correcta": 0,
+   "explicacion": "La inteligencia práctica o contextual se relaciona con el mundo externo: cómo se desenvuelve la persona ante una situación real. (Temario: tema 4, pág. 5)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X141",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La inteligencia creativa consiste en:",
+   "opciones": [
+    "Aplicar rutinas",
+    "Generar respuestas novedosas",
+    "Repetir estrategias",
+    "Memorizar"
+   ],
+   "correcta": 1,
+   "explicacion": "La inteligencia creativa o experiencial incluye la habilidad para enfrentarse a la novedad; sus verbos son crear, inventar y diseñar. (Temario: tema 4, pág. 5)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X142",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "Gardner propone:",
+   "opciones": [
+    "Una inteligencia única",
+    "Inteligencias múltiples",
+    "Inteligencia emocional",
+    "Factor g exclusivamente"
+   ],
+   "correcta": 1,
+   "explicacion": "En 1983 Gardner propone que tenemos inteligencias múltiples, independientes entre sí; hoy se postulan ocho, con una más en investigación. (Temario: tema 4, pág. 6)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X143",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "No pertenece a Gardner:",
+   "opciones": [
+    "Musical",
+    "Naturalista",
+    "Mecánica",
+    "Interpersonal"
+   ],
+   "correcta": 2,
+   "explicacion": "La tabla del tema recoge las inteligencias lingüística, lógico-matemática, espacial, musical, corporal-cinestésica, intrapersonal, interpersonal, naturalista y existencial (en investigación). No hay una «mecánica». (Temario: tema 4, pág. 6)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X144",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La inteligencia emocional implica:",
+   "opciones": [
+    "Regular emociones",
+    "Resolver ecuaciones",
+    "Memorizar",
+    "Calcular"
+   ],
+   "correcta": 0,
+   "explicacion": "El tema 4 la define como la capacidad de conocer y gestionar nuestras emociones y las de los demás. (Temario: tema 4, pág. 8)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X145",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "Piaget sitúa en la adolescencia:",
+   "opciones": [
+    "Operaciones concretas",
+    "Pensamiento formal",
+    "Pensamiento intuitivo",
+    "Sensoriomotor"
+   ],
+   "correcta": 1,
+   "explicacion": "Inhelder y Piaget sitúan el paso de las operaciones concretas a las formales entre los 12 y los 18 años aproximadamente. (Temario: tema 4, pág. 10)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X146",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "Vigotsky formuló:",
+   "opciones": [
+    "Autoeficacia",
+    "ZDP",
+    "Inteligencias múltiples",
+    "Flow"
+   ],
+   "correcta": 1,
+   "explicacion": "Vygotsky denominó zona de desarrollo próximo a la distancia entre lo que el alumno hace solo y lo que logra con ayuda de otras personas. (Temario: tema 4, págs. 4 y 12)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X147",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La ZDP hace referencia a:",
+   "opciones": [
+    "Lo que se aprende con ayuda",
+    "Memoria",
+    "Maduración física",
+    "Personalidad"
+   ],
+   "correcta": 0,
+   "explicacion": "Vygotsky distingue lo que el alumno puede hacer por sí solo de lo que logra con ayuda de otra persona; esa distancia es la zona de desarrollo próximo. (Temario: tema 4, pág. 12)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X148",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La creatividad es:",
+   "opciones": [
+    "Innata e inmodificable",
+    "Una capacidad desarrollable",
+    "Exclusiva de artistas",
+    "Un tipo de memoria"
+   ],
+   "correcta": 1,
+   "explicacion": "El tema entiende la creatividad como un hábito que se fomenta dando oportunidades, alentando y recompensando (Sternberg, 2010). (Temario: tema 4, pág. 13)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X149",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La metacognición es:",
+   "opciones": [
+    "Pensar sobre el pensamiento",
+    "Emoción",
+    "Conducta",
+    "Atención"
+   ],
+   "correcta": 0,
+   "explicacion": "El tema define la metacognición como la capacidad de pensar en los procesos de pensamiento. (Temario: tema 4, pág. 11)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X150",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "El pensamiento crítico implica:",
+   "opciones": [
+    "Aceptar información",
+    "Analizar evidencias",
+    "Memorizar",
+    "Repetir"
+   ],
+   "correcta": 1,
+   "explicacion": "El pensamiento crítico sirve para recobrar, organizar y utilizar la información; exige formular preguntas de calidad y adoptar distintos puntos de vista. (Temario: tema 4, págs. 16 y 17)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X151",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "El estilo activo aprende mejor mediante:",
+   "opciones": [
+    "Experiencia directa",
+    "Observación pasiva",
+    "Lectura",
+    "Esquemas"
+   ],
+   "correcta": 0,
+   "explicacion": "El estilo activo corresponde a aprendices dispuestos a vivir nuevas experiencias, de mente abierta y que se entusiasman con las tareas nuevas. (Temario: tema 3, pág. 6)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X152",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "Un alumno visual aprende mejor con:",
+   "opciones": [
+    "Gráficos e imágenes",
+    "Movimiento",
+    "Debate",
+    "Música"
+   ],
+   "correcta": 0,
+   "explicacion": "El ejemplo del tema indica que un alumno visual necesita imágenes o gráficos; uno auditivo, instrucciones verbales, y uno kinestésico, movimiento y contacto. (Temario: tema 3, pág. 11)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X153",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "Un alumno auditivo aprende mejor mediante:",
+   "opciones": [
+    "Manipulación",
+    "Explicaciones verbales",
+    "Dibujos",
+    "Observación"
+   ],
+   "correcta": 1,
+   "explicacion": "El ejemplo del tema indica que el alumno con sistema dominante auditivo necesita instrucciones verbales. (Temario: tema 3, pág. 11)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X154",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "La depresión adolescente puede manifestarse con:",
+   "opciones": [
+    "Apatía",
+    "Hiperactividad",
+    "Euforia constante",
+    "Mejor atención"
+   ],
+   "correcta": 0,
+   "explicacion": "La depresión cursa con poca motivación y anhedonia, que en adolescentes puede mostrarse como aburrimiento o «pasotismo». (Temario: tema 2, págs. 10 y 11)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X155",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "Un riesgo del perfeccionismo es:",
+   "opciones": [
+    "Miedo al fracaso",
+    "Mayor creatividad siempre",
+    "Más autoestima",
+    "Mejor adaptación automática"
+   ],
+   "correcta": 0,
+   "explicacion": "El alumnado perfeccionista se preocupa tanto por su temor al fracaso que reduce sus niveles de energía (Santrock, 2012). (Temario: tema 2, pág. 13)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X156",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "La identidad lograda implica:",
+   "opciones": [
+    "Exploración y compromiso",
+    "Ninguno",
+    "Solo exploración",
+    "Solo compromiso"
+   ],
+   "correcta": 0,
+   "explicacion": "En la clasificación de Marcia, el logro de la identidad es una crisis resuelta que ha llevado a un compromiso firme. La moratoria es crisis sin compromiso y la exclusión, compromiso sin crisis. (Temario: tema 1, pág. 9)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X157",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "El nivel convencional de Kohlberg busca:",
+   "opciones": [
+    "Evitar castigos",
+    "Aprobación social y normas",
+    "Derechos universales",
+    "Beneficio económico"
+   ],
+   "correcta": 1,
+   "explicacion": "Las dos etapas del nivel convencional son la orientación hacia la aprobación de los demás y el mantenimiento del orden social. (Temario: tema 1, págs. 19 y 20)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X158",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "Las relaciones con iguales favorecen:",
+   "opciones": [
+    "Identidad y habilidades sociales",
+    "Dislexia",
+    "TDAH",
+    "Dependencia"
+   ],
+   "correcta": 0,
+   "explicacion": "Con los iguales se configuran la identidad, la pertenencia al grupo, el autoconcepto y las habilidades sociales. (Temario: tema 1, pág. 15)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X159",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "La corteza prefrontal está relacionada con:",
+   "opciones": [
+    "Planificación y control",
+    "Digestión",
+    "Audición exclusivamente",
+    "Visión"
+   ],
+   "correcta": 0,
+   "explicacion": "La corteza prefrontal se encarga de los procesos cognitivos de alto nivel: integrar información, tomar decisiones, planificar y controlar las emociones. (Temario: tema 1, pág. 5)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X160",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "La inclusión educativa se basa en:",
+   "opciones": [
+    "Perspectiva interaccionista",
+    "Segregación",
+    "Uniformidad",
+    "Exclusión"
+   ],
+   "correcta": 0,
+   "explicacion": "La perspectiva interaccionista tiene en cuenta las características del alumno, las del contexto y la interrelación entre ambas; de ella nace el modelo de enseñanza inclusiva. (Temario: tema 2, pág. 3)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X161",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "El pensamiento formal permite:",
+   "opciones": [
+    "Razonamiento hipotético",
+    "Solo observación",
+    "Imitación",
+    "Reflejos"
+   ],
+   "correcta": 0,
+   "explicacion": "El carácter hipotético-deductivo permite proponer hipótesis, deducir sus consecuencias y contrastarlas con la realidad. (Temario: tema 4, pág. 11)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X162",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La inteligencia interpersonal se relaciona con:",
+   "opciones": [
+    "Comprender a otros",
+    "Cálculo",
+    "Música",
+    "Naturaleza"
+   ],
+   "correcta": 0,
+   "explicacion": "En la teoría de Gardner, la inteligencia interpersonal permite determinar con precisión el estado de ánimo, los sentimientos y otros estados mentales de los demás. (Temario: tema 4, pág. 6)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X163",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La inteligencia intrapersonal se refiere a:",
+   "opciones": [
+    "Conocimiento de uno mismo",
+    "Orientación espacial",
+    "Motricidad",
+    "Lenguaje"
+   ],
+   "correcta": 0,
+   "explicacion": "La inteligencia intrapersonal representa el grado de conocimiento que cada persona tiene de sí misma. (Temario: tema 4, pág. 6)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X164",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La creatividad se favorece mediante:",
+   "opciones": [
+    "Exploración y retos abiertos",
+    "Respuestas únicas",
+    "Castigo al error",
+    "Repetición"
+   ],
+   "correcta": 0,
+   "explicacion": "El tema aconseja no estructurar en exceso los problemas, dejar que el alumnado pruebe y asuma pequeños riesgos, y tolerar la ambigüedad y los errores. (Temario: tema 4, pág. 15)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X165",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "La autoeficacia elevada suele producir:",
+   "opciones": [
+    "Mayor persistencia",
+    "Abandono",
+    "Desmotivación",
+    "Evitación"
+   ],
+   "correcta": 0,
+   "explicacion": "Según Schunk (2008), el alumnado con autoeficacia alta está más motivado y se esfuerza más en una tarea difícil que el de autoeficacia baja. (Temario: tema 3, pág. 19)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X166",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "El aprendizaje estratégico busca principalmente:",
+   "opciones": [
+    "Comprender",
+    "Obtener buenos resultados",
+    "Experimentar",
+    "Reflexionar"
+   ],
+   "correcta": 1,
+   "explicacion": "En el aprendizaje estratégico el estudiante busca calificaciones altas y destacar; es un aprendizaje superficial «organizado». (Temario: tema 3, pág. 20)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X167",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "La amistad en adolescencia contribuye al desarrollo de:",
+   "opciones": [
+    "Empatía e identidad",
+    "Dislexia",
+    "TEA",
+    "Hiperactividad"
+   ],
+   "correcta": 0,
+   "explicacion": "La presentación recoge, entre los efectos de la amistad, la identidad, el autoconcepto, la autoestima, las habilidades sociales y la empatía. (Temario: presentación del tema 1, diap. 46)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X168",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "Basándonos en la teoría de Erikson:",
+   "opciones": [
+    "Puede continuarse la vida sin haber resuelto adecuadamente la crisis de identidad en la adolescencia, lo que quiere decir que la persona no vivirá conforme a lo que quiere en su vida en la etapa adulta.",
+    "Las crisis sufridas en la adolescencia pueden mermar la identidad de nuestro alumnado.",
+    "Al final de la adolescencia se resuelve la crisis de identidad característica de esta etapa.",
+    "Los adolescentes con crisis de identidad son personas inestables en la edad adulta."
+   ],
+   "correcta": 0,
+   "explicacion": "Erikson admite que algunos jóvenes siguen sin adoptar compromisos (confusión o difusión de identidad), lo que supone el fracaso en esta etapa. La crisis, por tanto, no siempre queda resuelta al final de la adolescencia. (Temario: tema 1, pág. 8)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X169",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "El pensamiento formal:",
+   "opciones": [
+    "«Lo real es un subconjunto de lo posible» es una de las características funcionales más importantes de esta etapa.",
+    "Todas las respuestas son correctas.",
+    "Ha sido muy estudiado por autores que se consagraron como padres de la psicología evolutiva, como Jean Piaget.",
+    "Suele desarrollarse en la adolescencia, si se dan las condiciones ambientales adecuadas."
+   ],
+   "correcta": 1,
+   "explicacion": "Lo real como subconjunto de lo posible es la característica más importante del pensamiento formal, estudiado por Piaget y propio de la adolescencia (12 a 18 años aproximadamente). (Temario: tema 4, págs. 10 y 11)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X170",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "Si estuviésemos en una situación con conductas agresivas por parte de un alumno/a:",
+   "opciones": [
+    "No debemos mostrarnos cercanos a él/ella cuando estemos en clase, para que no interprete inadecuadamente nuestra conducta.",
+    "Es importante evitar la confrontación directa, ya que en ese momento no van a prestar atención a lo que les digamos, aunque sea en un tono calmado y relajado.",
+    "Pueden ser llamadas de atención, por lo que no hay que prestar especial atención a ellas, mientras no atenten contra nadie.",
+    "Una opción adecuada es recordarle inmediatamente qué debería estar haciendo en realidad en ese momento, con tono firme."
+   ],
+   "correcta": 1,
+   "explicacion": "En ese momento el adolescente no tiene capacidad de escucha ni de reflexión, así que conviene evitar la discusión directa y posponer la conversación. (Temario: tema 2, pág. 16)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X171",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "Un alumno/a con aprendizaje de tipo pragmático (Honey-Mumford, 1986), se preguntará:",
+   "opciones": [
+    "¿Aprenderé algo nuevo?",
+    "¿Habrá oportunidades de practicar y experimentar?",
+    "¿Habrá oportunidades de preguntar?",
+    "¿Tendré tiempo para analizar, asimilar y preparar?"
+   ],
+   "correcta": 1,
+   "explicacion": "«¿Habrá posibilidades de practicar y experimentar?» es una de las preguntas clave del estilo pragmático en la tabla 2. Las otras son del activo, el teórico y el reflexivo. (Temario: tema 3, pág. 8)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X172",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "En los casos en los que tengamos alumnado con TDAH en el aula:",
+   "opciones": [
+    "Debemos actuar en sinergia el departamento de orientación, el experto que trate al menor y su familia, con el conjunto de la comunidad educativa.",
+    "Puede ser necesario sentarlo en la parte trasera del aula, sobre todo si es de tipo hiperactivo.",
+    "Puede ser necesario sentarlo en la parte delantera del aula, sobre todo si es de tipo inatento.",
+    "Todas las respuestas son correctas."
+   ],
+   "correcta": 3,
+   "explicacion": "El tema pide colocar los pupitres según el tipo (cerca del profesor para el inatento; al fondo o junto al pasillo para el hiperactivo) y coordinarse con orientación, especialistas y familia. (Temario: tema 2, pág. 6)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X173",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La creatividad:",
+   "opciones": [
+    "Según Howard Gardner, cada inteligencia lleva asociada su creatividad.",
+    "No es algo que pueda aprenderse por aprendizaje observacional, ya que es una parte de la inteligencia del alumnado.",
+    "Todas las respuestas son correctas.",
+    "Según Howard Gardner, tenemos una amplia creatividad, que da lugar al desarrollo de los distintos tipos de inteligencia que este autor propone."
+   ],
+   "correcta": 0,
+   "explicacion": "Gardner explica que cada inteligencia múltiple lleva asociada su propia creatividad; hay tantas creatividades como inteligencias. (Temario: tema 4, pág. 14)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X174",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "En cuanto a los premios que podamos repartir en el aula:",
+   "opciones": [
+    "Siempre son positivos ya que todos los alumnos se esforzarán por conseguirlos.",
+    "Pueden potenciar la motivación extrínseca, por lo que debemos entregarlos a razón de sus capacidades o competencias.",
+    "Debemos intercalar premios y castigos para no caer en la monotonía.",
+    "No deben ser utilizados en el aula, es antipedagógico."
+   ],
+   "correcta": 1,
+   "explicacion": "Los premios funcionan cuando informan al alumnado sobre sus capacidades o competencias. El temario habla en ese caso de motivación intrínseca, así que el «extrínseca» de la opción parece una errata del test; aun así es la única que recoge la idea correcta. (Temario: tema 3, pág. 18)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X175",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "Con el alumnado con bajo rendimiento:",
+   "opciones": [
+    "Debemos imponer castigos a su falta de motivación, para que no incurran en ella.",
+    "En todos los casos se tratan de problemas de motivación con el estudio.",
+    "Debemos identificar las causas de que no rindan, para poder actuar eficazmente frente a esos motivos.",
+    "No es adecuado enseñarles estrategias de resolución de problemas, ya que estas son para otros trastornos."
+   ],
+   "correcta": 2,
+   "explicacion": "El bajo rendimiento puede deberse a baja autoeficacia, a la protección de la autoestima o a la procrastinación, y cada causa pide una actuación distinta. (Temario: tema 2, págs. 16 y 17)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X176",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "La amistad en la adolescencia:",
+   "opciones": [
+    "Es una fuente de conflictos para la familia.",
+    "Todas las opciones son correctas.",
+    "Podría influir muy negativamente en el desarrollo del adolescente normotípico, al alejarle de su núcleo familiar.",
+    "Es necesaria para aspectos tan básicos como la identidad, autoconcepto, inteligencia y autoestima."
+   ],
+   "correcta": 3,
+   "explicacion": "Con los iguales se configuran la identidad, el autoconcepto y las habilidades sociales; Piaget subraya su papel en la inteligencia y la moral autónomas, y Sullivan, en la autoestima. (Temario: tema 1, pág. 15)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X177",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "Si tenemos en el aula un alumno/a con depresión:",
+   "opciones": [
+    "Todas las respuestas son correctas.",
+    "Puede ser importante enseñarle habilidades de resolución de problemas.",
+    "Debemos ser igualitarios y no prestar más atención al alumno/a en concreto.",
+    "Debemos entender que no haga las tareas y ejercicios."
+   ],
+   "correcta": 1,
+   "explicacion": "Trabajar la resolución de problemas (identificar el problema, buscar alternativas, dar los pasos y valorar las consecuencias) es una de las pautas del tema ante la depresión. (Temario: tema 2, pág. 12)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X178",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "Un alumno/a con aprendizaje de tipo teórico (Honey-Mumford, 1986), tendrá más dificultades cuando:",
+   "opciones": [
+    "Las actividades no se relacionen con una finalidad aparente.",
+    "Deba adoptar un rol pasivo.",
+    "Lo que aprendan no se relacione con sus necesidades inmediatas.",
+    "Con actividades que impliquen ambigüedad e incertidumbre."
+   ],
+   "correcta": 3,
+   "explicacion": "Según la tabla 3, al teórico le cuestan las actividades que implican ambigüedad e incertidumbre. Que no haya finalidad aparente o relación con sus necesidades es dificultad del pragmático, y el papel pasivo, del activo. (Temario: tema 3, pág. 9)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X179",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "En cuanto a la teoría de las inteligencias múltiples:",
+   "opciones": [
+    "Todas las respuestas son correctas.",
+    "Uno de sus propósitos es tender puentes entre las inteligencias más desarrolladas y las más dificultosas.",
+    "No tienen una base científica en la que sustentarse, por lo que es criticada por muchos autores.",
+    "Su propósito es entender que los alumnos en los que detectemos una inteligencia elevada, van a tener otras muchas también elevadas."
+   ],
+   "correcta": 1,
+   "explicacion": "Tender puentes es usar las inteligencias más fuertes del alumno para potenciar las más débiles. (Temario: tema 4, pág. 7)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X180",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "La teoría triárquica de la inteligencia (Sternberg, 1985, 1987, 1990) establece que:",
+   "opciones": [
+    "Las personas con discapacidad intelectual no tienen desarrollada ninguna de las inteligencias propuestas por este autor.",
+    "El desarrollo en la inteligencia analítica o componencial determina nuestra relación con el ambiente y, por tanto, la inteligencia práctica.",
+    "La inteligencia está conformada por las inteligencias: analítica, práctica y creativa.",
+    "La inteligencia es un concepto relacionado con el cociente intelectual o capacidad general (g)."
+   ],
+   "correcta": 2,
+   "explicacion": "Sternberg distingue inteligencia analítica, práctica y creativa, que trabajan en conjunto y sin jerarquía. Su teoría explica también la inteligencia de personas con discapacidad. (Temario: tema 4, pág. 5)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X181",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "En relación a los estilos de enseñanza:",
+   "opciones": [
+    "Estos se vinculan con la metodología didáctica, interacción, método de evaluación y concepción de educación.",
+    "Todas las respuestas son correctas.",
+    "El estilo de enseñanza formal se vincula con el de aprendizaje reflexivo.",
+    "Siguiendo el estilo de enseñanza estructurado, se debe explicar sin contradicciones y con orden lógico."
+   ],
+   "correcta": 1,
+   "explicacion": "Los estilos de enseñanza engloban estrategias, interacción y evaluación; el formal favorece el aprendizaje reflexivo, y el estructurado explica con orden lógico y sin contradicciones. (Temario: tema 3, págs. 11, 13 y 15)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X182",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "Que discutan padres e hijos en la adolescencia:",
+   "opciones": [
+    "No es preocupante cuando se adoptan actitudes de diálogo, negociación y compromiso.",
+    "Puede conllevar la «autonomía emocional» tan ansiada en estas etapas.",
+    "Es algo natural e incluso deseable, según algunos autores.",
+    "Todas las opciones son correctas."
+   ],
+   "correcta": 3,
+   "explicacion": "Discrepar no es preocupante si se resuelve con diálogo, negociación y compromiso; Anna Freud y Blos ven natural y deseable el distanciamiento, y Steinberg lo llama autonomía emocional. (Temario: tema 1, págs. 11 y 13)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X183",
+   "tema": 3,
+   "tema_titulo": "Procesos psicopedagógicos de la enseñanza y aprendizaje",
+   "enunciado": "Entre las características o verbos relacionados con el aprendizaje profundo, podemos encontrar:",
+   "opciones": [
+    "Aplicar.",
+    "Reflexionar.",
+    "Analizar.",
+    "Todas las respuestas son correctas."
+   ],
+   "correcta": 3,
+   "explicacion": "El aprendizaje profundo requiere habilidades como analizar, sintetizar, aplicar y reflexionar; en el superficial la habilidad principal es conocer. (Temario: tema 3, pág. 20)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X184",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "Según Marcia (2001), basándose en la teoría de Erikson, postula cuatro estados de la identidad. ¿A qué se refiere con «Logro»?",
+   "opciones": [
+    "La persona todavía no se ha comprometido con decisiones que se derivan de la crisis de identidad.",
+    "En este estado, la persona ha adquirido su identidad a través de la resolución de la crisis o reconsideración de sus elecciones vitales, con las cuales ha establecido un fuerte sentido de compromiso.",
+    "La persona no ha adquirido ningún compromiso ni se encuentra en un periodo de crisis o considerando alternativas, por lo que este estado se caracteriza por una desorientación y confusión respecto a quién es y respecto a qué se desea o qué se quiere hacer en la vida.",
+    "En este estado, el individuo, sin existir una crisis o reconsideración previa, ha aceptado o se ha comprometido con valores y metas establecidas o elegidas por otras personas que suelen ser figuras de autoridad como los padres."
+   ],
+   "correcta": 1,
+   "explicacion": "En el logro, la persona ha resuelto la crisis y ha asumido un compromiso firme. Las demás opciones describen la moratoria, la difusión y la exclusión. (Temario: tema 1, pág. 9)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X185",
+   "tema": 4,
+   "tema_titulo": "Inteligencia, creatividad y aprendizaje",
+   "enunciado": "Entre los factores a potenciar en nuestro alumnado, para que alcancen el pensamiento crítico, están:",
+   "opciones": [
+    "La empatía intelectual.",
+    "Todas las respuestas son correctas.",
+    "La atención reflexiva.",
+    "La integridad intelectual."
+   ],
+   "correcta": 1,
+   "explicacion": "Atención reflexiva, empatía intelectual e integridad intelectual figuran entre las características del pensamiento crítico (Paul y Langer). (Temario: tema 4, pág. 17)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X186",
+   "tema": 2,
+   "tema_titulo": "Diversidad del desarrollo",
+   "enunciado": "En cuanto a la dislexia:",
+   "opciones": [
+    "Es una dificultad de lectura severa, que no está relacionada con la capacidad intelectual.",
+    "Presentan patrones restrictivos y repetitivos de comportamiento.",
+    "En el aula no debemos hacer distinciones entre alumnado con o sin trastornos y enfermedades.",
+    "Todas las respuestas son correctas."
+   ],
+   "correcta": 0,
+   "explicacion": "La dislexia es una dificultad grave para leer que no se relaciona con la inteligencia general. Los patrones restrictivos y repetitivos son propios del TEA. (Temario: tema 2, pág. 9)",
+   "origen": "ADP preguntas resueltas",
+   "origen_tipo": "real"
+  },
+  {
+   "id": "ADP-X187",
+   "tema": 1,
+   "tema_titulo": "Desarrollo evolutivo en la adolescencia",
+   "enunciado": "El razonamiento moral según Kohlberg:",
+   "opciones": [
+    "Todas las respuestas son correctas.",
+    "Cada nuevo estadio u organización alcanzada es superior a la anterior en la interacción organismo-ambiente.",
+    "Al principio de la adolescencia, y como comienzo de los estadios, creen en los derechos humanos y bienestar social.",
+    "Al final de los estadios, el adolescente consigue entender que la moralidad viene impuesta por la sociedad, la cual debemos asumir para vivir en armonía."
+   ],
+   "correcta": 1,
+   "explicacion": "En el enfoque de Kohlberg, las nuevas estructuras representan siempre formas de equilibrio superior en la interacción organismo-medio. (Temario: tema 1, pág. 18)",
+   "origen": "ADP preguntas resueltas",
    "origen_tipo": "real"
   }
  ]
